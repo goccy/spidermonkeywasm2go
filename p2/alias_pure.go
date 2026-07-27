@@ -7,1816 +7,1837 @@ import (
 	_ "unsafe"
 )
 
-//go:linkname Fn146 github.com/goccy/spidermonkeywasm2go/p7.Fn146
-func Fn146(m *base.Module)
+//go:linkname Fn161 github.com/goccy/spidermonkeywasm2go/p7.Fn161
+func Fn161(m *base.Module)
 
-//go:linkname Fn148 github.com/goccy/spidermonkeywasm2go/p0.Fn148
-func Fn148(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn163 github.com/goccy/spidermonkeywasm2go/p0.Fn163
+func Fn163(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn165 github.com/goccy/spidermonkeywasm2go/p7.Fn165
-func Fn165(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn181 github.com/goccy/spidermonkeywasm2go/p6.Fn181
+func Fn181(m *base.Module, l0 int32) int32
 
-//go:linkname Fn166 github.com/goccy/spidermonkeywasm2go/p7.Fn166
-func Fn166(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn167 github.com/goccy/spidermonkeywasm2go/p3.Fn167
-func Fn167(m *base.Module, l0 int32)
-
-//go:linkname Fn168 github.com/goccy/spidermonkeywasm2go/p3.Fn168
-func Fn168(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn171 github.com/goccy/spidermonkeywasm2go/p7.Fn171
-func Fn171(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn191 github.com/goccy/spidermonkeywasm2go/p7.Fn191
+func Fn191(m *base.Module, l0 int32, l1 int32, l2 int32)
 
 //go:linkname Fn192 github.com/goccy/spidermonkeywasm2go/p7.Fn192
-func Fn192(m *base.Module, l0 int32, l1 int32, l2 int32)
+func Fn192(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn198 github.com/goccy/spidermonkeywasm2go/p3.Fn198
-func Fn198(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn193 github.com/goccy/spidermonkeywasm2go/p3.Fn193
+func Fn193(m *base.Module, l0 int32)
 
-//go:linkname Fn205 github.com/goccy/spidermonkeywasm2go/p7.Fn205
-func Fn205(m *base.Module, l0 int32)
+//go:linkname Fn194 github.com/goccy/spidermonkeywasm2go/p3.Fn194
+func Fn194(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn221 github.com/goccy/spidermonkeywasm2go/p6.Fn221
-func Fn221(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn197 github.com/goccy/spidermonkeywasm2go/p7.Fn197
+func Fn197(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn227 github.com/goccy/spidermonkeywasm2go/p6.Fn227
-func Fn227(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn218 github.com/goccy/spidermonkeywasm2go/p7.Fn218
+func Fn218(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn229 github.com/goccy/spidermonkeywasm2go/p3.Fn229
-func Fn229(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn224 github.com/goccy/spidermonkeywasm2go/p3.Fn224
+func Fn224(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn230 github.com/goccy/spidermonkeywasm2go/p6.Fn230
-func Fn230(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn231 github.com/goccy/spidermonkeywasm2go/p4.Fn231
-func Fn231(m *base.Module, l0 int64) int64
-
-//go:linkname Fn232 github.com/goccy/spidermonkeywasm2go/p3.Fn232
-func Fn232(m *base.Module, l0 int32, l1 int64)
-
-//go:linkname Fn233 github.com/goccy/spidermonkeywasm2go/p4.Fn233
-func Fn233(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int64)
-
-//go:linkname Fn234 github.com/goccy/spidermonkeywasm2go/p6.Fn234
-func Fn234(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn235 github.com/goccy/spidermonkeywasm2go/p5.Fn235
-func Fn235(m *base.Module, l0 int64) int64
-
-//go:linkname Fn236 github.com/goccy/spidermonkeywasm2go/p3.Fn236
-func Fn236(m *base.Module, l0 int32, l1 int64)
-
-//go:linkname Fn237 github.com/goccy/spidermonkeywasm2go/p4.Fn237
-func Fn237(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int64)
+//go:linkname Fn231 github.com/goccy/spidermonkeywasm2go/p7.Fn231
+func Fn231(m *base.Module, l0 int32)
 
 //go:linkname Fn247 github.com/goccy/spidermonkeywasm2go/p6.Fn247
-func Fn247(m *base.Module, l0 int32)
+func Fn247(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn248 github.com/goccy/spidermonkeywasm2go/p7.Fn248
-func Fn248(m *base.Module, l0 int32)
+//go:linkname Fn253 github.com/goccy/spidermonkeywasm2go/p6.Fn253
+func Fn253(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn251 github.com/goccy/spidermonkeywasm2go/p6.Fn251
-func Fn251(m *base.Module, l0 int32)
+//go:linkname Fn255 github.com/goccy/spidermonkeywasm2go/p3.Fn255
+func Fn255(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn254 github.com/goccy/spidermonkeywasm2go/p6.Fn254
-func Fn254(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn256 github.com/goccy/spidermonkeywasm2go/p6.Fn256
+func Fn256(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn257 github.com/goccy/spidermonkeywasm2go/p4.Fn257
+func Fn257(m *base.Module, l0 int64) int64
+
+//go:linkname Fn258 github.com/goccy/spidermonkeywasm2go/p3.Fn258
+func Fn258(m *base.Module, l0 int32, l1 int64)
+
+//go:linkname Fn259 github.com/goccy/spidermonkeywasm2go/p4.Fn259
+func Fn259(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int64)
+
+//go:linkname Fn260 github.com/goccy/spidermonkeywasm2go/p6.Fn260
+func Fn260(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn261 github.com/goccy/spidermonkeywasm2go/p5.Fn261
+func Fn261(m *base.Module, l0 int64) int64
+
+//go:linkname Fn262 github.com/goccy/spidermonkeywasm2go/p3.Fn262
+func Fn262(m *base.Module, l0 int32, l1 int64)
+
+//go:linkname Fn263 github.com/goccy/spidermonkeywasm2go/p4.Fn263
+func Fn263(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int64)
 
 //go:linkname Fn273 github.com/goccy/spidermonkeywasm2go/p6.Fn273
-func Fn273(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+func Fn273(m *base.Module, l0 int32)
 
-//go:linkname Fn279 github.com/goccy/spidermonkeywasm2go/p7.Fn279
-func Fn279(m *base.Module, l0 int32)
+//go:linkname Fn274 github.com/goccy/spidermonkeywasm2go/p7.Fn274
+func Fn274(m *base.Module, l0 int32)
+
+//go:linkname Fn277 github.com/goccy/spidermonkeywasm2go/p6.Fn277
+func Fn277(m *base.Module, l0 int32)
 
 //go:linkname Fn280 github.com/goccy/spidermonkeywasm2go/p6.Fn280
-func Fn280(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+func Fn280(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn282 github.com/goccy/spidermonkeywasm2go/p3.Fn282
-func Fn282(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn299 github.com/goccy/spidermonkeywasm2go/p6.Fn299
+func Fn299(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn283 github.com/goccy/spidermonkeywasm2go/p4.Fn283
-func Fn283(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn305 github.com/goccy/spidermonkeywasm2go/p7.Fn305
+func Fn305(m *base.Module, l0 int32)
 
-//go:linkname Fn284 github.com/goccy/spidermonkeywasm2go/p4.Fn284
-func Fn284(m *base.Module, l0 int32)
-
-//go:linkname Fn291 github.com/goccy/spidermonkeywasm2go/p4.Fn291
-func Fn291(m *base.Module, l0 int32, l1 int32, l2 int32)
-
-//go:linkname Fn295 github.com/goccy/spidermonkeywasm2go/p7.Fn295
-func Fn295(m *base.Module, l0 int32)
-
-//go:linkname Fn296 github.com/goccy/spidermonkeywasm2go/p7.Fn296
-func Fn296(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
-
-//go:linkname Fn297 github.com/goccy/spidermonkeywasm2go/p3.Fn297
-func Fn297(m *base.Module, l0 int32, l1 int32, l2 int32)
-
-//go:linkname Fn300 github.com/goccy/spidermonkeywasm2go/p4.Fn300
-func Fn300(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
-
-//go:linkname Fn301 github.com/goccy/spidermonkeywasm2go/p5.Fn301
-func Fn301(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
-
-//go:linkname Fn303 github.com/goccy/spidermonkeywasm2go/p7.Fn303
-func Fn303(m *base.Module, l0 int32)
-
-//go:linkname Fn305 github.com/goccy/spidermonkeywasm2go/p3.Fn305
-func Fn305(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32)
-
-//go:linkname Fn307 github.com/goccy/spidermonkeywasm2go/p6.Fn307
-func Fn307(m *base.Module, l0 int32)
+//go:linkname Fn306 github.com/goccy/spidermonkeywasm2go/p6.Fn306
+func Fn306(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
 //go:linkname Fn308 github.com/goccy/spidermonkeywasm2go/p3.Fn308
-func Fn308(m *base.Module, l0 int32, l1 int32)
+func Fn308(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn310 github.com/goccy/spidermonkeywasm2go/p5.Fn310
-func Fn310(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn309 github.com/goccy/spidermonkeywasm2go/p4.Fn309
+func Fn309(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn374 github.com/goccy/spidermonkeywasm2go/p7.Fn374
-func Fn374(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn310 github.com/goccy/spidermonkeywasm2go/p4.Fn310
+func Fn310(m *base.Module, l0 int32)
 
-//go:linkname Fn375 github.com/goccy/spidermonkeywasm2go/p4.Fn375
-func Fn375(m *base.Module, l0 int32) int32
+//go:linkname Fn317 github.com/goccy/spidermonkeywasm2go/p4.Fn317
+func Fn317(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn376 github.com/goccy/spidermonkeywasm2go/p7.Fn376
-func Fn376(m *base.Module)
+//go:linkname Fn321 github.com/goccy/spidermonkeywasm2go/p7.Fn321
+func Fn321(m *base.Module, l0 int32)
 
-//go:linkname Fn385 github.com/goccy/spidermonkeywasm2go/p6.Fn385
-func Fn385(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn322 github.com/goccy/spidermonkeywasm2go/p7.Fn322
+func Fn322(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn388 github.com/goccy/spidermonkeywasm2go/p6.Fn388
-func Fn388(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn323 github.com/goccy/spidermonkeywasm2go/p3.Fn323
+func Fn323(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn391 github.com/goccy/spidermonkeywasm2go/p5.Fn391
-func Fn391(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn326 github.com/goccy/spidermonkeywasm2go/p4.Fn326
+func Fn326(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn393 github.com/goccy/spidermonkeywasm2go/p7.Fn393
-func Fn393(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn327 github.com/goccy/spidermonkeywasm2go/p5.Fn327
+func Fn327(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn434 github.com/goccy/spidermonkeywasm2go/p7.Fn434
-func Fn434(m *base.Module)
+//go:linkname Fn329 github.com/goccy/spidermonkeywasm2go/p7.Fn329
+func Fn329(m *base.Module, l0 int32)
 
-//go:linkname Fn567 github.com/goccy/spidermonkeywasm2go/p6.Fn567
-func Fn567(m *base.Module, l0 int32)
+//go:linkname Fn331 github.com/goccy/spidermonkeywasm2go/p3.Fn331
+func Fn331(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32)
 
-//go:linkname Fn574 github.com/goccy/spidermonkeywasm2go/p7.Fn574
-func Fn574(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn333 github.com/goccy/spidermonkeywasm2go/p6.Fn333
+func Fn333(m *base.Module, l0 int32)
 
-//go:linkname Fn661 github.com/goccy/spidermonkeywasm2go/p7.Fn661
-func Fn661(m *base.Module)
+//go:linkname Fn334 github.com/goccy/spidermonkeywasm2go/p3.Fn334
+func Fn334(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn662 github.com/goccy/spidermonkeywasm2go/p7.Fn662
-func Fn662(m *base.Module, l0 int32) int32
+//go:linkname Fn336 github.com/goccy/spidermonkeywasm2go/p5.Fn336
+func Fn336(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn663 github.com/goccy/spidermonkeywasm2go/p7.Fn663
-func Fn663(m *base.Module, l0 int32)
+//go:linkname Fn400 github.com/goccy/spidermonkeywasm2go/p7.Fn400
+func Fn400(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn667 github.com/goccy/spidermonkeywasm2go/p6.Fn667
-func Fn667(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn401 github.com/goccy/spidermonkeywasm2go/p4.Fn401
+func Fn401(m *base.Module, l0 int32) int32
 
-//go:linkname Fn677 github.com/goccy/spidermonkeywasm2go/p7.Fn677
-func Fn677(m *base.Module, l0 int32) int32
+//go:linkname Fn402 github.com/goccy/spidermonkeywasm2go/p7.Fn402
+func Fn402(m *base.Module)
 
-//go:linkname Fn678 github.com/goccy/spidermonkeywasm2go/p7.Fn678
-func Fn678(m *base.Module, l0 int32) int32
+//go:linkname Fn410 github.com/goccy/spidermonkeywasm2go/p6.Fn410
+func Fn410(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn680 github.com/goccy/spidermonkeywasm2go/p7.Fn680
-func Fn680(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn414 github.com/goccy/spidermonkeywasm2go/p6.Fn414
+func Fn414(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn691 github.com/goccy/spidermonkeywasm2go/p7.Fn691
-func Fn691(m *base.Module, l0 int32) int32
+//go:linkname Fn417 github.com/goccy/spidermonkeywasm2go/p5.Fn417
+func Fn417(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn692 github.com/goccy/spidermonkeywasm2go/p7.Fn692
-func Fn692(m *base.Module, l0 int32)
+//go:linkname Fn419 github.com/goccy/spidermonkeywasm2go/p7.Fn419
+func Fn419(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn705 github.com/goccy/spidermonkeywasm2go/p7.Fn705
-func Fn705(m *base.Module, l0 int32)
+//go:linkname Fn460 github.com/goccy/spidermonkeywasm2go/p7.Fn460
+func Fn460(m *base.Module)
 
-//go:linkname Fn714 github.com/goccy/spidermonkeywasm2go/p5.Fn714
-func Fn714(m *base.Module) int32
+//go:linkname Fn593 github.com/goccy/spidermonkeywasm2go/p6.Fn593
+func Fn593(m *base.Module, l0 int32)
 
-//go:linkname Fn732 github.com/goccy/spidermonkeywasm2go/p7.Fn732
-func Fn732(m *base.Module, l0 int32)
+//go:linkname Fn600 github.com/goccy/spidermonkeywasm2go/p7.Fn600
+func Fn600(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn746 github.com/goccy/spidermonkeywasm2go/p7.Fn746
-func Fn746(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn687 github.com/goccy/spidermonkeywasm2go/p7.Fn687
+func Fn687(m *base.Module)
 
-//go:linkname Fn747 github.com/goccy/spidermonkeywasm2go/p7.Fn747
-func Fn747(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn688 github.com/goccy/spidermonkeywasm2go/p7.Fn688
+func Fn688(m *base.Module, l0 int32) int32
 
-//go:linkname Fn753 github.com/goccy/spidermonkeywasm2go/p7.Fn753
-func Fn753(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn689 github.com/goccy/spidermonkeywasm2go/p7.Fn689
+func Fn689(m *base.Module, l0 int32)
 
-//go:linkname Fn754 github.com/goccy/spidermonkeywasm2go/p6.Fn754
-func Fn754(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn693 github.com/goccy/spidermonkeywasm2go/p6.Fn693
+func Fn693(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn759 github.com/goccy/spidermonkeywasm2go/p7.Fn759
-func Fn759(m *base.Module, l0 int32)
+//go:linkname Fn703 github.com/goccy/spidermonkeywasm2go/p7.Fn703
+func Fn703(m *base.Module, l0 int32) int32
 
-//go:linkname Fn774 github.com/goccy/spidermonkeywasm2go/p5.Fn774
-func Fn774(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn704 github.com/goccy/spidermonkeywasm2go/p7.Fn704
+func Fn704(m *base.Module, l0 int32) int32
 
-//go:linkname Fn777 github.com/goccy/spidermonkeywasm2go/p7.Fn777
-func Fn777(m *base.Module, l0 int32) int32
+//go:linkname Fn706 github.com/goccy/spidermonkeywasm2go/p7.Fn706
+func Fn706(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn779 github.com/goccy/spidermonkeywasm2go/p7.Fn779
-func Fn779(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn717 github.com/goccy/spidermonkeywasm2go/p7.Fn717
+func Fn717(m *base.Module, l0 int32) int32
 
-//go:linkname Fn789 github.com/goccy/spidermonkeywasm2go/p7.Fn789
-func Fn789(m *base.Module, l0 int32) int32
+//go:linkname Fn718 github.com/goccy/spidermonkeywasm2go/p7.Fn718
+func Fn718(m *base.Module, l0 int32)
 
-//go:linkname Fn792 github.com/goccy/spidermonkeywasm2go/p7.Fn792
-func Fn792(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn733 github.com/goccy/spidermonkeywasm2go/p7.Fn733
+func Fn733(m *base.Module, l0 int32)
 
-//go:linkname Fn804 github.com/goccy/spidermonkeywasm2go/p7.Fn804
-func Fn804(m *base.Module, l0 int32) int32
+//go:linkname Fn742 github.com/goccy/spidermonkeywasm2go/p5.Fn742
+func Fn742(m *base.Module) int32
+
+//go:linkname Fn760 github.com/goccy/spidermonkeywasm2go/p7.Fn760
+func Fn760(m *base.Module, l0 int32)
+
+//go:linkname Fn774 github.com/goccy/spidermonkeywasm2go/p7.Fn774
+func Fn774(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn775 github.com/goccy/spidermonkeywasm2go/p7.Fn775
+func Fn775(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn781 github.com/goccy/spidermonkeywasm2go/p7.Fn781
+func Fn781(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn782 github.com/goccy/spidermonkeywasm2go/p6.Fn782
+func Fn782(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn787 github.com/goccy/spidermonkeywasm2go/p7.Fn787
+func Fn787(m *base.Module, l0 int32)
+
+//go:linkname Fn802 github.com/goccy/spidermonkeywasm2go/p5.Fn802
+func Fn802(m *base.Module, l0 int32, l1 int32)
 
 //go:linkname Fn805 github.com/goccy/spidermonkeywasm2go/p7.Fn805
 func Fn805(m *base.Module, l0 int32) int32
 
-//go:linkname Fn811 github.com/goccy/spidermonkeywasm2go/p7.Fn811
-func Fn811(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn807 github.com/goccy/spidermonkeywasm2go/p7.Fn807
+func Fn807(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn814 github.com/goccy/spidermonkeywasm2go/p6.Fn814
-func Fn814(m *base.Module, l0 int32) int32
+//go:linkname Fn817 github.com/goccy/spidermonkeywasm2go/p7.Fn817
+func Fn817(m *base.Module, l0 int32) int32
 
-//go:linkname Fn816 github.com/goccy/spidermonkeywasm2go/p6.Fn816
-func Fn816(m *base.Module, l0 int32) int32
+//go:linkname Fn820 github.com/goccy/spidermonkeywasm2go/p7.Fn820
+func Fn820(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn821 github.com/goccy/spidermonkeywasm2go/p7.Fn821
-func Fn821(m *base.Module, l0 float64, l1 int32) float64
+//go:linkname Fn832 github.com/goccy/spidermonkeywasm2go/p7.Fn832
+func Fn832(m *base.Module, l0 int32) int32
 
-//go:linkname Fn824 github.com/goccy/spidermonkeywasm2go/p6.Fn824
-func Fn824(m *base.Module, l0 int32, l1 int32, l2 int32)
-
-//go:linkname Fn825 github.com/goccy/spidermonkeywasm2go/p7.Fn825
-func Fn825(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
-
-//go:linkname Fn828 github.com/goccy/spidermonkeywasm2go/p6.Fn828
-func Fn828(m *base.Module, l0 int32, l1 int32) int64
-
-//go:linkname Fn829 github.com/goccy/spidermonkeywasm2go/p7.Fn829
-func Fn829(m *base.Module, l0 int32, l1 int32) float64
-
-//go:linkname Fn830 github.com/goccy/spidermonkeywasm2go/p7.Fn830
-func Fn830(m *base.Module)
-
-//go:linkname Fn831 github.com/goccy/spidermonkeywasm2go/p7.Fn831
-func Fn831(m *base.Module, l0 int32) int32
-
-//go:linkname Fn833 github.com/goccy/spidermonkeywasm2go/p4.Fn833
-func Fn833(m *base.Module, l0 int32)
-
-//go:linkname Fn834 github.com/goccy/spidermonkeywasm2go/p7.Fn834
-func Fn834(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn835 github.com/goccy/spidermonkeywasm2go/p5.Fn835
-func Fn835(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn838 github.com/goccy/spidermonkeywasm2go/p6.Fn838
-func Fn838(m *base.Module, l0 int32) int32
+//go:linkname Fn833 github.com/goccy/spidermonkeywasm2go/p7.Fn833
+func Fn833(m *base.Module, l0 int32) int32
 
 //go:linkname Fn839 github.com/goccy/spidermonkeywasm2go/p7.Fn839
-func Fn839(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+func Fn839(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn840 github.com/goccy/spidermonkeywasm2go/p0.Fn840
-func Fn840(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn843 github.com/goccy/spidermonkeywasm2go/p6.Fn843
+func Fn843(m *base.Module, l0 int32) int32
 
-//go:linkname Fn841 github.com/goccy/spidermonkeywasm2go/p0.Fn841
-func Fn841(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32, l5 int32) int32
+//go:linkname Fn845 github.com/goccy/spidermonkeywasm2go/p6.Fn845
+func Fn845(m *base.Module, l0 int32) int32
 
-//go:linkname Fn842 github.com/goccy/spidermonkeywasm2go/p5.Fn842
-func Fn842(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn850 github.com/goccy/spidermonkeywasm2go/p7.Fn850
+func Fn850(m *base.Module, l0 float64, l1 int32) float64
 
-//go:linkname Fn851 github.com/goccy/spidermonkeywasm2go/p0.Fn851
-func Fn851(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn853 github.com/goccy/spidermonkeywasm2go/p6.Fn853
+func Fn853(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn855 github.com/goccy/spidermonkeywasm2go/p7.Fn855
-func Fn855(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname Fn854 github.com/goccy/spidermonkeywasm2go/p7.Fn854
+func Fn854(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn858 github.com/goccy/spidermonkeywasm2go/p0.Fn858
-func Fn858(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn857 github.com/goccy/spidermonkeywasm2go/p6.Fn857
+func Fn857(m *base.Module, l0 int32, l1 int32) int64
 
-//go:linkname Fn859 github.com/goccy/spidermonkeywasm2go/p0.Fn859
-func Fn859(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn858 github.com/goccy/spidermonkeywasm2go/p7.Fn858
+func Fn858(m *base.Module, l0 int32, l1 int32) float64
 
-//go:linkname Fn860 github.com/goccy/spidermonkeywasm2go/p0.Fn860
-func Fn860(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn859 github.com/goccy/spidermonkeywasm2go/p7.Fn859
+func Fn859(m *base.Module)
 
-//go:linkname Fn864 github.com/goccy/spidermonkeywasm2go/p6.Fn864
-func Fn864(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn860 github.com/goccy/spidermonkeywasm2go/p7.Fn860
+func Fn860(m *base.Module, l0 int32) int32
 
-//go:linkname Fn875 github.com/goccy/spidermonkeywasm2go/p6.Fn875
-func Fn875(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn862 github.com/goccy/spidermonkeywasm2go/p4.Fn862
+func Fn862(m *base.Module, l0 int32)
 
-//go:linkname Fn876 github.com/goccy/spidermonkeywasm2go/p6.Fn876
-func Fn876(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn863 github.com/goccy/spidermonkeywasm2go/p7.Fn863
+func Fn863(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn879 github.com/goccy/spidermonkeywasm2go/p0.Fn879
-func Fn879(m *base.Module, l0 int32, l1 int32, l2 int64) int32
+//go:linkname Fn864 github.com/goccy/spidermonkeywasm2go/p5.Fn864
+func Fn864(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn883 github.com/goccy/spidermonkeywasm2go/p0.Fn883
-func Fn883(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn867 github.com/goccy/spidermonkeywasm2go/p6.Fn867
+func Fn867(m *base.Module, l0 int32) int32
 
-//go:linkname Fn894 github.com/goccy/spidermonkeywasm2go/p0.Fn894
-func Fn894(m *base.Module, l0 int32) int32
+//go:linkname Fn868 github.com/goccy/spidermonkeywasm2go/p7.Fn868
+func Fn868(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn895 github.com/goccy/spidermonkeywasm2go/p0.Fn895
-func Fn895(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn869 github.com/goccy/spidermonkeywasm2go/p0.Fn869
+func Fn869(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn896 github.com/goccy/spidermonkeywasm2go/p6.Fn896
-func Fn896(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn870 github.com/goccy/spidermonkeywasm2go/p0.Fn870
+func Fn870(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32, l5 int32) int32
 
-//go:linkname Fn900 github.com/goccy/spidermonkeywasm2go/p5.Fn900
-func Fn900(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn871 github.com/goccy/spidermonkeywasm2go/p5.Fn871
+func Fn871(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn912 github.com/goccy/spidermonkeywasm2go/p6.Fn912
-func Fn912(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn880 github.com/goccy/spidermonkeywasm2go/p0.Fn880
+func Fn880(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn920 github.com/goccy/spidermonkeywasm2go/p5.Fn920
-func Fn920(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn884 github.com/goccy/spidermonkeywasm2go/p7.Fn884
+func Fn884(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
 
-//go:linkname Fn921 github.com/goccy/spidermonkeywasm2go/p5.Fn921
-func Fn921(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn887 github.com/goccy/spidermonkeywasm2go/p0.Fn887
+func Fn887(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn924 github.com/goccy/spidermonkeywasm2go/p6.Fn924
-func Fn924(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn888 github.com/goccy/spidermonkeywasm2go/p0.Fn888
+func Fn888(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn940 github.com/goccy/spidermonkeywasm2go/p7.Fn940
-func Fn940(m *base.Module, l0 int32) int32
+//go:linkname Fn889 github.com/goccy/spidermonkeywasm2go/p0.Fn889
+func Fn889(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1036 github.com/goccy/spidermonkeywasm2go/p5.Fn1036
-func Fn1036(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn893 github.com/goccy/spidermonkeywasm2go/p6.Fn893
+func Fn893(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1049 github.com/goccy/spidermonkeywasm2go/p6.Fn1049
-func Fn1049(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn904 github.com/goccy/spidermonkeywasm2go/p6.Fn904
+func Fn904(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1050 github.com/goccy/spidermonkeywasm2go/p6.Fn1050
-func Fn1050(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn905 github.com/goccy/spidermonkeywasm2go/p6.Fn905
+func Fn905(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn1094 github.com/goccy/spidermonkeywasm2go/p0.Fn1094
-func Fn1094(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn908 github.com/goccy/spidermonkeywasm2go/p0.Fn908
+func Fn908(m *base.Module, l0 int32, l1 int32, l2 int64) int32
 
-//go:linkname Fn1095 github.com/goccy/spidermonkeywasm2go/p0.Fn1095
-func Fn1095(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname Fn912 github.com/goccy/spidermonkeywasm2go/p0.Fn912
+func Fn912(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn1096 github.com/goccy/spidermonkeywasm2go/p0.Fn1096
-func Fn1096(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn923 github.com/goccy/spidermonkeywasm2go/p0.Fn923
+func Fn923(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1117 github.com/goccy/spidermonkeywasm2go/p0.Fn1117
-func Fn1117(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn924 github.com/goccy/spidermonkeywasm2go/p0.Fn924
+func Fn924(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn925 github.com/goccy/spidermonkeywasm2go/p6.Fn925
+func Fn925(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname Fn929 github.com/goccy/spidermonkeywasm2go/p5.Fn929
+func Fn929(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn941 github.com/goccy/spidermonkeywasm2go/p6.Fn941
+func Fn941(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname Fn949 github.com/goccy/spidermonkeywasm2go/p5.Fn949
+func Fn949(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn950 github.com/goccy/spidermonkeywasm2go/p5.Fn950
+func Fn950(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn953 github.com/goccy/spidermonkeywasm2go/p6.Fn953
+func Fn953(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname Fn969 github.com/goccy/spidermonkeywasm2go/p7.Fn969
+func Fn969(m *base.Module, l0 int32) int32
+
+//go:linkname Fn1065 github.com/goccy/spidermonkeywasm2go/p5.Fn1065
+func Fn1065(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn1078 github.com/goccy/spidermonkeywasm2go/p6.Fn1078
+func Fn1078(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname Fn1079 github.com/goccy/spidermonkeywasm2go/p6.Fn1079
+func Fn1079(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn1123 github.com/goccy/spidermonkeywasm2go/p0.Fn1123
+func Fn1123(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
 //go:linkname Fn1124 github.com/goccy/spidermonkeywasm2go/p0.Fn1124
-func Fn1124(m *base.Module, l0 int32, l1 int32)
+func Fn1124(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
 //go:linkname Fn1125 github.com/goccy/spidermonkeywasm2go/p0.Fn1125
-func Fn1125(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+func Fn1125(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1131 github.com/goccy/spidermonkeywasm2go/p0.Fn1131
-func Fn1131(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn1146 github.com/goccy/spidermonkeywasm2go/p0.Fn1146
+func Fn1146(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1132 github.com/goccy/spidermonkeywasm2go/p0.Fn1132
-func Fn1132(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn1153 github.com/goccy/spidermonkeywasm2go/p0.Fn1153
+func Fn1153(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn1137 github.com/goccy/spidermonkeywasm2go/p6.Fn1137
-func Fn1137(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn1154 github.com/goccy/spidermonkeywasm2go/p0.Fn1154
+func Fn1154(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn1140 github.com/goccy/spidermonkeywasm2go/p0.Fn1140
-func Fn1140(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn1160 github.com/goccy/spidermonkeywasm2go/p0.Fn1160
+func Fn1160(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn1144 github.com/goccy/spidermonkeywasm2go/p6.Fn1144
-func Fn1144(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn1161 github.com/goccy/spidermonkeywasm2go/p0.Fn1161
+func Fn1161(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn1151 github.com/goccy/spidermonkeywasm2go/p6.Fn1151
-func Fn1151(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn1166 github.com/goccy/spidermonkeywasm2go/p6.Fn1166
+func Fn1166(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn1156 github.com/goccy/spidermonkeywasm2go/p5.Fn1156
-func Fn1156(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn1169 github.com/goccy/spidermonkeywasm2go/p0.Fn1169
+func Fn1169(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1157 github.com/goccy/spidermonkeywasm2go/p5.Fn1157
-func Fn1157(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn1173 github.com/goccy/spidermonkeywasm2go/p6.Fn1173
+func Fn1173(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1158 github.com/goccy/spidermonkeywasm2go/p5.Fn1158
-func Fn1158(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn1180 github.com/goccy/spidermonkeywasm2go/p6.Fn1180
+func Fn1180(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1159 github.com/goccy/spidermonkeywasm2go/p5.Fn1159
-func Fn1159(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn1185 github.com/goccy/spidermonkeywasm2go/p5.Fn1185
+func Fn1185(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn1170 github.com/goccy/spidermonkeywasm2go/p6.Fn1170
-func Fn1170(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn1186 github.com/goccy/spidermonkeywasm2go/p5.Fn1186
+func Fn1186(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn1172 github.com/goccy/spidermonkeywasm2go/p6.Fn1172
-func Fn1172(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn1187 github.com/goccy/spidermonkeywasm2go/p5.Fn1187
+func Fn1187(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn1281 github.com/goccy/spidermonkeywasm2go/p6.Fn1281
-func Fn1281(m *base.Module, l0 int32) int32
+//go:linkname Fn1188 github.com/goccy/spidermonkeywasm2go/p5.Fn1188
+func Fn1188(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn1288 github.com/goccy/spidermonkeywasm2go/p4.Fn1288
-func Fn1288(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn1199 github.com/goccy/spidermonkeywasm2go/p6.Fn1199
+func Fn1199(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn1289 github.com/goccy/spidermonkeywasm2go/p4.Fn1289
-func Fn1289(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn1201 github.com/goccy/spidermonkeywasm2go/p6.Fn1201
+func Fn1201(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn1291 github.com/goccy/spidermonkeywasm2go/p0.Fn1291
-func Fn1291(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn1310 github.com/goccy/spidermonkeywasm2go/p6.Fn1310
+func Fn1310(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1292 github.com/goccy/spidermonkeywasm2go/p5.Fn1292
-func Fn1292(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn1317 github.com/goccy/spidermonkeywasm2go/p4.Fn1317
+func Fn1317(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1299 github.com/goccy/spidermonkeywasm2go/p6.Fn1299
-func Fn1299(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn1318 github.com/goccy/spidermonkeywasm2go/p4.Fn1318
+func Fn1318(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1302 github.com/goccy/spidermonkeywasm2go/p6.Fn1302
-func Fn1302(m *base.Module, l0 int32)
+//go:linkname Fn1320 github.com/goccy/spidermonkeywasm2go/p0.Fn1320
+func Fn1320(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1310 github.com/goccy/spidermonkeywasm2go/p5.Fn1310
-func Fn1310(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn1321 github.com/goccy/spidermonkeywasm2go/p6.Fn1321
+func Fn1321(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1311 github.com/goccy/spidermonkeywasm2go/p4.Fn1311
-func Fn1311(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn1328 github.com/goccy/spidermonkeywasm2go/p6.Fn1328
+func Fn1328(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn1315 github.com/goccy/spidermonkeywasm2go/p0.Fn1315
-func Fn1315(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn1331 github.com/goccy/spidermonkeywasm2go/p6.Fn1331
+func Fn1331(m *base.Module, l0 int32)
 
-//go:linkname Fn1322 github.com/goccy/spidermonkeywasm2go/p6.Fn1322
-func Fn1322(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn1339 github.com/goccy/spidermonkeywasm2go/p5.Fn1339
+func Fn1339(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1323 github.com/goccy/spidermonkeywasm2go/p6.Fn1323
-func Fn1323(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn1340 github.com/goccy/spidermonkeywasm2go/p4.Fn1340
+func Fn1340(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn1360 github.com/goccy/spidermonkeywasm2go/p3.Fn1360
-func Fn1360(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn1344 github.com/goccy/spidermonkeywasm2go/p0.Fn1344
+func Fn1344(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1382 github.com/goccy/spidermonkeywasm2go/p4.Fn1382
-func Fn1382(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn1351 github.com/goccy/spidermonkeywasm2go/p6.Fn1351
+func Fn1351(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn1412 github.com/goccy/spidermonkeywasm2go/p0.Fn1412
-func Fn1412(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn1352 github.com/goccy/spidermonkeywasm2go/p6.Fn1352
+func Fn1352(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1418 github.com/goccy/spidermonkeywasm2go/p5.Fn1418
-func Fn1418(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn1389 github.com/goccy/spidermonkeywasm2go/p3.Fn1389
+func Fn1389(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn1433 github.com/goccy/spidermonkeywasm2go/p7.Fn1433
-func Fn1433(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn1411 github.com/goccy/spidermonkeywasm2go/p4.Fn1411
+func Fn1411(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1442 github.com/goccy/spidermonkeywasm2go/p6.Fn1442
-func Fn1442(m *base.Module, l0 int32, l1 int32) int64
+//go:linkname Fn1441 github.com/goccy/spidermonkeywasm2go/p0.Fn1441
+func Fn1441(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1444 github.com/goccy/spidermonkeywasm2go/p0.Fn1444
-func Fn1444(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn1447 github.com/goccy/spidermonkeywasm2go/p5.Fn1447
+func Fn1447(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1451 github.com/goccy/spidermonkeywasm2go/p0.Fn1451
-func Fn1451(m *base.Module, l0 int32, l1 int32, l2 int32)
-
-//go:linkname Fn1452 github.com/goccy/spidermonkeywasm2go/p6.Fn1452
-func Fn1452(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn1457 github.com/goccy/spidermonkeywasm2go/p0.Fn1457
-func Fn1457(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
-
-//go:linkname Fn1465 github.com/goccy/spidermonkeywasm2go/p6.Fn1465
-func Fn1465(m *base.Module, l0 int32, l1 int32, l2 int64) int32
-
-//go:linkname Fn1467 github.com/goccy/spidermonkeywasm2go/p6.Fn1467
-func Fn1467(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn1468 github.com/goccy/spidermonkeywasm2go/p5.Fn1468
-func Fn1468(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn1469 github.com/goccy/spidermonkeywasm2go/p6.Fn1469
-func Fn1469(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn1470 github.com/goccy/spidermonkeywasm2go/p7.Fn1470
-func Fn1470(m *base.Module, l0 int32)
+//go:linkname Fn1462 github.com/goccy/spidermonkeywasm2go/p7.Fn1462
+func Fn1462(m *base.Module, l0 int32, l1 int32)
 
 //go:linkname Fn1471 github.com/goccy/spidermonkeywasm2go/p6.Fn1471
-func Fn1471(m *base.Module, l0 int32)
+func Fn1471(m *base.Module, l0 int32, l1 int32) int64
 
-//go:linkname Fn1472 github.com/goccy/spidermonkeywasm2go/p5.Fn1472
-func Fn1472(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn1473 github.com/goccy/spidermonkeywasm2go/p6.Fn1473
-func Fn1473(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn1475 github.com/goccy/spidermonkeywasm2go/p5.Fn1475
-func Fn1475(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn1476 github.com/goccy/spidermonkeywasm2go/p6.Fn1476
-func Fn1476(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn1473 github.com/goccy/spidermonkeywasm2go/p0.Fn1473
+func Fn1473(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
 //go:linkname Fn1480 github.com/goccy/spidermonkeywasm2go/p0.Fn1480
-func Fn1480(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+func Fn1480(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn1481 github.com/goccy/spidermonkeywasm2go/p0.Fn1481
-func Fn1481(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn1481 github.com/goccy/spidermonkeywasm2go/p6.Fn1481
+func Fn1481(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn1503 github.com/goccy/spidermonkeywasm2go/p0.Fn1503
-func Fn1503(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn1486 github.com/goccy/spidermonkeywasm2go/p0.Fn1486
+func Fn1486(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn1505 github.com/goccy/spidermonkeywasm2go/p7.Fn1505
-func Fn1505(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn1494 github.com/goccy/spidermonkeywasm2go/p6.Fn1494
+func Fn1494(m *base.Module, l0 int32, l1 int32, l2 int64) int32
 
-//go:linkname Fn1506 github.com/goccy/spidermonkeywasm2go/p0.Fn1506
-func Fn1506(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn1496 github.com/goccy/spidermonkeywasm2go/p6.Fn1496
+func Fn1496(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn1518 github.com/goccy/spidermonkeywasm2go/p7.Fn1518
-func Fn1518(m *base.Module, l0 int32) int32
+//go:linkname Fn1497 github.com/goccy/spidermonkeywasm2go/p5.Fn1497
+func Fn1497(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1621 github.com/goccy/spidermonkeywasm2go/p4.Fn1621
-func Fn1621(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn1498 github.com/goccy/spidermonkeywasm2go/p6.Fn1498
+func Fn1498(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn1624 github.com/goccy/spidermonkeywasm2go/p6.Fn1624
-func Fn1624(m *base.Module, l0 int32)
+//go:linkname Fn1499 github.com/goccy/spidermonkeywasm2go/p7.Fn1499
+func Fn1499(m *base.Module, l0 int32)
 
-//go:linkname Fn1626 github.com/goccy/spidermonkeywasm2go/p6.Fn1626
-func Fn1626(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn1500 github.com/goccy/spidermonkeywasm2go/p6.Fn1500
+func Fn1500(m *base.Module, l0 int32)
 
-//go:linkname Fn1628 github.com/goccy/spidermonkeywasm2go/p4.Fn1628
-func Fn1628(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn1501 github.com/goccy/spidermonkeywasm2go/p5.Fn1501
+func Fn1501(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1629 github.com/goccy/spidermonkeywasm2go/p0.Fn1629
-func Fn1629(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn1502 github.com/goccy/spidermonkeywasm2go/p6.Fn1502
+func Fn1502(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1632 github.com/goccy/spidermonkeywasm2go/p6.Fn1632
-func Fn1632(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn1504 github.com/goccy/spidermonkeywasm2go/p5.Fn1504
+func Fn1504(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn1635 github.com/goccy/spidermonkeywasm2go/p6.Fn1635
-func Fn1635(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn1505 github.com/goccy/spidermonkeywasm2go/p6.Fn1505
+func Fn1505(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn1636 github.com/goccy/spidermonkeywasm2go/p7.Fn1636
-func Fn1636(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn1509 github.com/goccy/spidermonkeywasm2go/p0.Fn1509
+func Fn1509(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn1639 github.com/goccy/spidermonkeywasm2go/p6.Fn1639
-func Fn1639(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn1510 github.com/goccy/spidermonkeywasm2go/p0.Fn1510
+func Fn1510(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn1641 github.com/goccy/spidermonkeywasm2go/p0.Fn1641
-func Fn1641(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn1536 github.com/goccy/spidermonkeywasm2go/p0.Fn1536
+func Fn1536(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn1651 github.com/goccy/spidermonkeywasm2go/p6.Fn1651
-func Fn1651(m *base.Module, l0 int32, l1 float64, l2 int32) int32
+//go:linkname Fn1538 github.com/goccy/spidermonkeywasm2go/p7.Fn1538
+func Fn1538(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn1539 github.com/goccy/spidermonkeywasm2go/p0.Fn1539
+func Fn1539(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn1551 github.com/goccy/spidermonkeywasm2go/p7.Fn1551
+func Fn1551(m *base.Module, l0 int32) int32
+
+//go:linkname Fn1654 github.com/goccy/spidermonkeywasm2go/p4.Fn1654
+func Fn1654(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn1657 github.com/goccy/spidermonkeywasm2go/p6.Fn1657
+func Fn1657(m *base.Module, l0 int32)
 
 //go:linkname Fn1659 github.com/goccy/spidermonkeywasm2go/p6.Fn1659
-func Fn1659(m *base.Module, l0 int32, l1 int32) int32
+func Fn1659(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn1661 github.com/goccy/spidermonkeywasm2go/p0.Fn1661
-func Fn1661(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn1661 github.com/goccy/spidermonkeywasm2go/p4.Fn1661
+func Fn1661(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1663 github.com/goccy/spidermonkeywasm2go/p6.Fn1663
-func Fn1663(m *base.Module, l0 int32, l1 int32, l2 int32) float64
+//go:linkname Fn1662 github.com/goccy/spidermonkeywasm2go/p0.Fn1662
+func Fn1662(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
 //go:linkname Fn1665 github.com/goccy/spidermonkeywasm2go/p6.Fn1665
-func Fn1665(m *base.Module, l0 int32, l1 int32, l2 int32) float64
+func Fn1665(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn1669 github.com/goccy/spidermonkeywasm2go/p0.Fn1669
-func Fn1669(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn1668 github.com/goccy/spidermonkeywasm2go/p6.Fn1668
+func Fn1668(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1753 github.com/goccy/spidermonkeywasm2go/p0.Fn1753
-func Fn1753(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn1669 github.com/goccy/spidermonkeywasm2go/p7.Fn1669
+func Fn1669(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1815 github.com/goccy/spidermonkeywasm2go/p6.Fn1815
-func Fn1815(m *base.Module, l0 int32) int32
+//go:linkname Fn1672 github.com/goccy/spidermonkeywasm2go/p6.Fn1672
+func Fn1672(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1816 github.com/goccy/spidermonkeywasm2go/p6.Fn1816
-func Fn1816(m *base.Module, l0 int32) int32
+//go:linkname Fn1674 github.com/goccy/spidermonkeywasm2go/p0.Fn1674
+func Fn1674(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1817 github.com/goccy/spidermonkeywasm2go/p6.Fn1817
-func Fn1817(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn1684 github.com/goccy/spidermonkeywasm2go/p6.Fn1684
+func Fn1684(m *base.Module, l0 int32, l1 float64, l2 int32) int32
 
-//go:linkname Fn1857 github.com/goccy/spidermonkeywasm2go/p5.Fn1857
-func Fn1857(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn1692 github.com/goccy/spidermonkeywasm2go/p6.Fn1692
+func Fn1692(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1858 github.com/goccy/spidermonkeywasm2go/p0.Fn1858
-func Fn1858(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn1694 github.com/goccy/spidermonkeywasm2go/p0.Fn1694
+func Fn1694(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1880 github.com/goccy/spidermonkeywasm2go/p6.Fn1880
-func Fn1880(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn1696 github.com/goccy/spidermonkeywasm2go/p6.Fn1696
+func Fn1696(m *base.Module, l0 int32, l1 int32, l2 int32) float64
 
-//go:linkname Fn1892 github.com/goccy/spidermonkeywasm2go/p6.Fn1892
-func Fn1892(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn1698 github.com/goccy/spidermonkeywasm2go/p6.Fn1698
+func Fn1698(m *base.Module, l0 int32, l1 int32, l2 int32) float64
 
-//go:linkname Fn1893 github.com/goccy/spidermonkeywasm2go/p7.Fn1893
-func Fn1893(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn1702 github.com/goccy/spidermonkeywasm2go/p0.Fn1702
+func Fn1702(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1900 github.com/goccy/spidermonkeywasm2go/p7.Fn1900
-func Fn1900(m *base.Module, l0 int32) int32
+//go:linkname Fn1786 github.com/goccy/spidermonkeywasm2go/p0.Fn1786
+func Fn1786(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn1901 github.com/goccy/spidermonkeywasm2go/p7.Fn1901
-func Fn1901(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn1848 github.com/goccy/spidermonkeywasm2go/p6.Fn1848
+func Fn1848(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1902 github.com/goccy/spidermonkeywasm2go/p5.Fn1902
-func Fn1902(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn1849 github.com/goccy/spidermonkeywasm2go/p6.Fn1849
+func Fn1849(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1903 github.com/goccy/spidermonkeywasm2go/p6.Fn1903
-func Fn1903(m *base.Module, l0 int32) int32
+//go:linkname Fn1850 github.com/goccy/spidermonkeywasm2go/p6.Fn1850
+func Fn1850(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1905 github.com/goccy/spidermonkeywasm2go/p6.Fn1905
-func Fn1905(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn1890 github.com/goccy/spidermonkeywasm2go/p5.Fn1890
+func Fn1890(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn1914 github.com/goccy/spidermonkeywasm2go/p5.Fn1914
-func Fn1914(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn1891 github.com/goccy/spidermonkeywasm2go/p0.Fn1891
+func Fn1891(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn1915 github.com/goccy/spidermonkeywasm2go/p6.Fn1915
-func Fn1915(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn1913 github.com/goccy/spidermonkeywasm2go/p6.Fn1913
+func Fn1913(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1916 github.com/goccy/spidermonkeywasm2go/p5.Fn1916
-func Fn1916(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn1925 github.com/goccy/spidermonkeywasm2go/p6.Fn1925
+func Fn1925(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1917 github.com/goccy/spidermonkeywasm2go/p6.Fn1917
-func Fn1917(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn1926 github.com/goccy/spidermonkeywasm2go/p7.Fn1926
+func Fn1926(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1947 github.com/goccy/spidermonkeywasm2go/p0.Fn1947
-func Fn1947(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn1933 github.com/goccy/spidermonkeywasm2go/p7.Fn1933
+func Fn1933(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1962 github.com/goccy/spidermonkeywasm2go/p0.Fn1962
-func Fn1962(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn1934 github.com/goccy/spidermonkeywasm2go/p7.Fn1934
+func Fn1934(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn1963 github.com/goccy/spidermonkeywasm2go/p0.Fn1963
-func Fn1963(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn1935 github.com/goccy/spidermonkeywasm2go/p5.Fn1935
+func Fn1935(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1986 github.com/goccy/spidermonkeywasm2go/p0.Fn1986
-func Fn1986(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn1936 github.com/goccy/spidermonkeywasm2go/p6.Fn1936
+func Fn1936(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1988 github.com/goccy/spidermonkeywasm2go/p0.Fn1988
-func Fn1988(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn1938 github.com/goccy/spidermonkeywasm2go/p6.Fn1938
+func Fn1938(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn2031 github.com/goccy/spidermonkeywasm2go/p6.Fn2031
-func Fn2031(m *base.Module, l0 int32) int32
+//go:linkname Fn1947 github.com/goccy/spidermonkeywasm2go/p5.Fn1947
+func Fn1947(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2038 github.com/goccy/spidermonkeywasm2go/p6.Fn2038
-func Fn2038(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn1948 github.com/goccy/spidermonkeywasm2go/p6.Fn1948
+func Fn1948(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2039 github.com/goccy/spidermonkeywasm2go/p6.Fn2039
-func Fn2039(m *base.Module, l0 int32)
+//go:linkname Fn1949 github.com/goccy/spidermonkeywasm2go/p5.Fn1949
+func Fn1949(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2043 github.com/goccy/spidermonkeywasm2go/p6.Fn2043
-func Fn2043(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn1950 github.com/goccy/spidermonkeywasm2go/p6.Fn1950
+func Fn1950(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2044 github.com/goccy/spidermonkeywasm2go/p5.Fn2044
-func Fn2044(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn1980 github.com/goccy/spidermonkeywasm2go/p0.Fn1980
+func Fn1980(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2047 github.com/goccy/spidermonkeywasm2go/p6.Fn2047
-func Fn2047(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn1995 github.com/goccy/spidermonkeywasm2go/p0.Fn1995
+func Fn1995(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2048 github.com/goccy/spidermonkeywasm2go/p6.Fn2048
-func Fn2048(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn1996 github.com/goccy/spidermonkeywasm2go/p0.Fn1996
+func Fn1996(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2059 github.com/goccy/spidermonkeywasm2go/p6.Fn2059
-func Fn2059(m *base.Module, l0 int32)
+//go:linkname Fn2019 github.com/goccy/spidermonkeywasm2go/p0.Fn2019
+func Fn2019(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2061 github.com/goccy/spidermonkeywasm2go/p5.Fn2061
-func Fn2061(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2021 github.com/goccy/spidermonkeywasm2go/p0.Fn2021
+func Fn2021(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2062 github.com/goccy/spidermonkeywasm2go/p5.Fn2062
-func Fn2062(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2064 github.com/goccy/spidermonkeywasm2go/p6.Fn2064
+func Fn2064(m *base.Module, l0 int32) int32
 
-//go:linkname Fn2069 github.com/goccy/spidermonkeywasm2go/p0.Fn2069
-func Fn2069(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn2071 github.com/goccy/spidermonkeywasm2go/p6.Fn2071
+func Fn2071(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn2074 github.com/goccy/spidermonkeywasm2go/p6.Fn2074
-func Fn2074(m *base.Module, l0 int32) int32
+//go:linkname Fn2072 github.com/goccy/spidermonkeywasm2go/p6.Fn2072
+func Fn2072(m *base.Module, l0 int32)
+
+//go:linkname Fn2076 github.com/goccy/spidermonkeywasm2go/p6.Fn2076
+func Fn2076(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname Fn2077 github.com/goccy/spidermonkeywasm2go/p5.Fn2077
+func Fn2077(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn2080 github.com/goccy/spidermonkeywasm2go/p6.Fn2080
+func Fn2080(m *base.Module, l0 int32, l1 int32, l2 int32)
 
 //go:linkname Fn2081 github.com/goccy/spidermonkeywasm2go/p6.Fn2081
-func Fn2081(m *base.Module, l0 int32) int32
+func Fn2081(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn2084 github.com/goccy/spidermonkeywasm2go/p6.Fn2084
-func Fn2084(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2092 github.com/goccy/spidermonkeywasm2go/p6.Fn2092
+func Fn2092(m *base.Module, l0 int32)
 
-//go:linkname Fn2089 github.com/goccy/spidermonkeywasm2go/p0.Fn2089
-func Fn2089(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn2094 github.com/goccy/spidermonkeywasm2go/p5.Fn2094
+func Fn2094(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2093 github.com/goccy/spidermonkeywasm2go/p7.Fn2093
-func Fn2093(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2095 github.com/goccy/spidermonkeywasm2go/p5.Fn2095
+func Fn2095(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2095 github.com/goccy/spidermonkeywasm2go/p6.Fn2095
-func Fn2095(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn2102 github.com/goccy/spidermonkeywasm2go/p0.Fn2102
+func Fn2102(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2116 github.com/goccy/spidermonkeywasm2go/p6.Fn2116
-func Fn2116(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn2107 github.com/goccy/spidermonkeywasm2go/p6.Fn2107
+func Fn2107(m *base.Module, l0 int32) int32
 
-//go:linkname Fn2143 github.com/goccy/spidermonkeywasm2go/p6.Fn2143
-func Fn2143(m *base.Module, l0 int32)
+//go:linkname Fn2114 github.com/goccy/spidermonkeywasm2go/p6.Fn2114
+func Fn2114(m *base.Module, l0 int32) int32
 
-//go:linkname Fn2153 github.com/goccy/spidermonkeywasm2go/p0.Fn2153
-func Fn2153(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn2115 github.com/goccy/spidermonkeywasm2go/p7.Fn2115
+func Fn2115(m *base.Module, l0 int32) int32
 
-//go:linkname Fn2171 github.com/goccy/spidermonkeywasm2go/p0.Fn2171
-func Fn2171(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn2117 github.com/goccy/spidermonkeywasm2go/p6.Fn2117
+func Fn2117(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2196 github.com/goccy/spidermonkeywasm2go/p0.Fn2196
-func Fn2196(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn2122 github.com/goccy/spidermonkeywasm2go/p0.Fn2122
+func Fn2122(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2198 github.com/goccy/spidermonkeywasm2go/p6.Fn2198
-func Fn2198(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn2126 github.com/goccy/spidermonkeywasm2go/p7.Fn2126
+func Fn2126(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2215 github.com/goccy/spidermonkeywasm2go/p5.Fn2215
-func Fn2215(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn2128 github.com/goccy/spidermonkeywasm2go/p6.Fn2128
+func Fn2128(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2222 github.com/goccy/spidermonkeywasm2go/p6.Fn2222
-func Fn2222(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2149 github.com/goccy/spidermonkeywasm2go/p6.Fn2149
+func Fn2149(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn2230 github.com/goccy/spidermonkeywasm2go/p6.Fn2230
-func Fn2230(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn2176 github.com/goccy/spidermonkeywasm2go/p6.Fn2176
+func Fn2176(m *base.Module, l0 int32)
 
-//go:linkname Fn2233 github.com/goccy/spidermonkeywasm2go/p4.Fn2233
-func Fn2233(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn2186 github.com/goccy/spidermonkeywasm2go/p0.Fn2186
+func Fn2186(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn2246 github.com/goccy/spidermonkeywasm2go/p6.Fn2246
-func Fn2246(m *base.Module, l0 int32)
+//go:linkname Fn2204 github.com/goccy/spidermonkeywasm2go/p0.Fn2204
+func Fn2204(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn2256 github.com/goccy/spidermonkeywasm2go/p0.Fn2256
-func Fn2256(m *base.Module, l0 int32) int32
+//go:linkname Fn2229 github.com/goccy/spidermonkeywasm2go/p0.Fn2229
+func Fn2229(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2261 github.com/goccy/spidermonkeywasm2go/p0.Fn2261
-func Fn2261(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn2231 github.com/goccy/spidermonkeywasm2go/p6.Fn2231
+func Fn2231(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2262 github.com/goccy/spidermonkeywasm2go/p0.Fn2262
-func Fn2262(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn2248 github.com/goccy/spidermonkeywasm2go/p5.Fn2248
+func Fn2248(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn2263 github.com/goccy/spidermonkeywasm2go/p0.Fn2263
-func Fn2263(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn2255 github.com/goccy/spidermonkeywasm2go/p6.Fn2255
+func Fn2255(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2278 github.com/goccy/spidermonkeywasm2go/p6.Fn2278
-func Fn2278(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2263 github.com/goccy/spidermonkeywasm2go/p6.Fn2263
+func Fn2263(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2301 github.com/goccy/spidermonkeywasm2go/p0.Fn2301
-func Fn2301(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2266 github.com/goccy/spidermonkeywasm2go/p4.Fn2266
+func Fn2266(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn2305 github.com/goccy/spidermonkeywasm2go/p6.Fn2305
-func Fn2305(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn2279 github.com/goccy/spidermonkeywasm2go/p6.Fn2279
+func Fn2279(m *base.Module, l0 int32)
 
-//go:linkname Fn2308 github.com/goccy/spidermonkeywasm2go/p6.Fn2308
-func Fn2308(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn2289 github.com/goccy/spidermonkeywasm2go/p0.Fn2289
+func Fn2289(m *base.Module, l0 int32) int32
 
-//go:linkname Fn2309 github.com/goccy/spidermonkeywasm2go/p0.Fn2309
-func Fn2309(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname Fn2294 github.com/goccy/spidermonkeywasm2go/p0.Fn2294
+func Fn2294(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2315 github.com/goccy/spidermonkeywasm2go/p7.Fn2315
-func Fn2315(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn2295 github.com/goccy/spidermonkeywasm2go/p0.Fn2295
+func Fn2295(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2329 github.com/goccy/spidermonkeywasm2go/p0.Fn2329
-func Fn2329(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn2296 github.com/goccy/spidermonkeywasm2go/p0.Fn2296
+func Fn2296(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn2331 github.com/goccy/spidermonkeywasm2go/p0.Fn2331
-func Fn2331(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn2298 github.com/goccy/spidermonkeywasm2go/p6.Fn2298
+func Fn2298(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2332 github.com/goccy/spidermonkeywasm2go/p0.Fn2332
-func Fn2332(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn2311 github.com/goccy/spidermonkeywasm2go/p6.Fn2311
+func Fn2311(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2335 github.com/goccy/spidermonkeywasm2go/p0.Fn2335
-func Fn2335(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn2334 github.com/goccy/spidermonkeywasm2go/p0.Fn2334
+func Fn2334(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2336 github.com/goccy/spidermonkeywasm2go/p0.Fn2336
-func Fn2336(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2338 github.com/goccy/spidermonkeywasm2go/p6.Fn2338
+func Fn2338(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2338 github.com/goccy/spidermonkeywasm2go/p0.Fn2338
-func Fn2338(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2341 github.com/goccy/spidermonkeywasm2go/p6.Fn2341
+func Fn2341(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2339 github.com/goccy/spidermonkeywasm2go/p7.Fn2339
-func Fn2339(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2342 github.com/goccy/spidermonkeywasm2go/p0.Fn2342
+func Fn2342(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn2341 github.com/goccy/spidermonkeywasm2go/p5.Fn2341
-func Fn2341(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn2348 github.com/goccy/spidermonkeywasm2go/p7.Fn2348
+func Fn2348(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn2344 github.com/goccy/spidermonkeywasm2go/p7.Fn2344
-func Fn2344(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2362 github.com/goccy/spidermonkeywasm2go/p0.Fn2362
+func Fn2362(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2345 github.com/goccy/spidermonkeywasm2go/p0.Fn2345
-func Fn2345(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn2364 github.com/goccy/spidermonkeywasm2go/p0.Fn2364
+func Fn2364(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn2350 github.com/goccy/spidermonkeywasm2go/p6.Fn2350
-func Fn2350(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn2365 github.com/goccy/spidermonkeywasm2go/p0.Fn2365
+func Fn2365(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2353 github.com/goccy/spidermonkeywasm2go/p5.Fn2353
-func Fn2353(m *base.Module, l0 int32)
+//go:linkname Fn2368 github.com/goccy/spidermonkeywasm2go/p0.Fn2368
+func Fn2368(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2360 github.com/goccy/spidermonkeywasm2go/p6.Fn2360
-func Fn2360(m *base.Module, l0 int32) int32
+//go:linkname Fn2369 github.com/goccy/spidermonkeywasm2go/p0.Fn2369
+func Fn2369(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2361 github.com/goccy/spidermonkeywasm2go/p6.Fn2361
-func Fn2361(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn2371 github.com/goccy/spidermonkeywasm2go/p0.Fn2371
+func Fn2371(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2373 github.com/goccy/spidermonkeywasm2go/p6.Fn2373
-func Fn2373(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn2372 github.com/goccy/spidermonkeywasm2go/p7.Fn2372
+func Fn2372(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2436 github.com/goccy/spidermonkeywasm2go/p6.Fn2436
-func Fn2436(m *base.Module, l0 int32)
+//go:linkname Fn2374 github.com/goccy/spidermonkeywasm2go/p5.Fn2374
+func Fn2374(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2437 github.com/goccy/spidermonkeywasm2go/p6.Fn2437
-func Fn2437(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2377 github.com/goccy/spidermonkeywasm2go/p7.Fn2377
+func Fn2377(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2439 github.com/goccy/spidermonkeywasm2go/p5.Fn2439
-func Fn2439(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn2378 github.com/goccy/spidermonkeywasm2go/p0.Fn2378
+func Fn2378(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2446 github.com/goccy/spidermonkeywasm2go/p6.Fn2446
-func Fn2446(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2383 github.com/goccy/spidermonkeywasm2go/p6.Fn2383
+func Fn2383(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2447 github.com/goccy/spidermonkeywasm2go/p6.Fn2447
-func Fn2447(m *base.Module, l0 int32) int32
+//go:linkname Fn2386 github.com/goccy/spidermonkeywasm2go/p5.Fn2386
+func Fn2386(m *base.Module, l0 int32)
 
-//go:linkname Fn2451 github.com/goccy/spidermonkeywasm2go/p6.Fn2451
-func Fn2451(m *base.Module, l0 int32)
+//go:linkname Fn2393 github.com/goccy/spidermonkeywasm2go/p6.Fn2393
+func Fn2393(m *base.Module, l0 int32) int32
 
-//go:linkname Fn2454 github.com/goccy/spidermonkeywasm2go/p5.Fn2454
-func Fn2454(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2394 github.com/goccy/spidermonkeywasm2go/p6.Fn2394
+func Fn2394(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2458 github.com/goccy/spidermonkeywasm2go/p0.Fn2458
-func Fn2458(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn2406 github.com/goccy/spidermonkeywasm2go/p6.Fn2406
+func Fn2406(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn2461 github.com/goccy/spidermonkeywasm2go/p5.Fn2461
-func Fn2461(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn2469 github.com/goccy/spidermonkeywasm2go/p6.Fn2469
+func Fn2469(m *base.Module, l0 int32)
 
-//go:linkname Fn2489 github.com/goccy/spidermonkeywasm2go/p4.Fn2489
-func Fn2489(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn2470 github.com/goccy/spidermonkeywasm2go/p6.Fn2470
+func Fn2470(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2495 github.com/goccy/spidermonkeywasm2go/p4.Fn2495
-func Fn2495(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn2472 github.com/goccy/spidermonkeywasm2go/p5.Fn2472
+func Fn2472(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2497 github.com/goccy/spidermonkeywasm2go/p4.Fn2497
-func Fn2497(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn2479 github.com/goccy/spidermonkeywasm2go/p6.Fn2479
+func Fn2479(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2507 github.com/goccy/spidermonkeywasm2go/p6.Fn2507
-func Fn2507(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn2480 github.com/goccy/spidermonkeywasm2go/p6.Fn2480
+func Fn2480(m *base.Module, l0 int32) int32
 
-//go:linkname Fn2516 github.com/goccy/spidermonkeywasm2go/p6.Fn2516
-func Fn2516(m *base.Module, l0 int32) int32
+//go:linkname Fn2484 github.com/goccy/spidermonkeywasm2go/p6.Fn2484
+func Fn2484(m *base.Module, l0 int32)
 
-//go:linkname Fn2534 github.com/goccy/spidermonkeywasm2go/p0.Fn2534
-func Fn2534(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2487 github.com/goccy/spidermonkeywasm2go/p5.Fn2487
+func Fn2487(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2538 github.com/goccy/spidermonkeywasm2go/p6.Fn2538
-func Fn2538(m *base.Module, l0 int32)
+//go:linkname Fn2491 github.com/goccy/spidermonkeywasm2go/p0.Fn2491
+func Fn2491(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2541 github.com/goccy/spidermonkeywasm2go/p0.Fn2541
-func Fn2541(m *base.Module, l0 int32) int32
+//go:linkname Fn2494 github.com/goccy/spidermonkeywasm2go/p5.Fn2494
+func Fn2494(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn2545 github.com/goccy/spidermonkeywasm2go/p0.Fn2545
-func Fn2545(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn2522 github.com/goccy/spidermonkeywasm2go/p4.Fn2522
+func Fn2522(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn2547 github.com/goccy/spidermonkeywasm2go/p7.Fn2547
-func Fn2547(m *base.Module, l0 int32)
+//go:linkname Fn2528 github.com/goccy/spidermonkeywasm2go/p4.Fn2528
+func Fn2528(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn2557 github.com/goccy/spidermonkeywasm2go/p0.Fn2557
-func Fn2557(m *base.Module, l0 int32)
+//go:linkname Fn2530 github.com/goccy/spidermonkeywasm2go/p4.Fn2530
+func Fn2530(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn2559 github.com/goccy/spidermonkeywasm2go/p0.Fn2559
-func Fn2559(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2540 github.com/goccy/spidermonkeywasm2go/p6.Fn2540
+func Fn2540(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn2562 github.com/goccy/spidermonkeywasm2go/p0.Fn2562
-func Fn2562(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2549 github.com/goccy/spidermonkeywasm2go/p6.Fn2549
+func Fn2549(m *base.Module, l0 int32) int32
 
-//go:linkname Fn2563 github.com/goccy/spidermonkeywasm2go/p0.Fn2563
-func Fn2563(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn2567 github.com/goccy/spidermonkeywasm2go/p0.Fn2567
+func Fn2567(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2568 github.com/goccy/spidermonkeywasm2go/p4.Fn2568
-func Fn2568(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn2571 github.com/goccy/spidermonkeywasm2go/p6.Fn2571
+func Fn2571(m *base.Module, l0 int32)
 
-//go:linkname Fn2570 github.com/goccy/spidermonkeywasm2go/p5.Fn2570
-func Fn2570(m *base.Module, l0 int32)
-
-//go:linkname Fn2576 github.com/goccy/spidermonkeywasm2go/p6.Fn2576
-func Fn2576(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn2577 github.com/goccy/spidermonkeywasm2go/p0.Fn2577
-func Fn2577(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn2574 github.com/goccy/spidermonkeywasm2go/p0.Fn2574
+func Fn2574(m *base.Module, l0 int32) int32
 
 //go:linkname Fn2578 github.com/goccy/spidermonkeywasm2go/p0.Fn2578
 func Fn2578(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2581 github.com/goccy/spidermonkeywasm2go/p0.Fn2581
-func Fn2581(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn2580 github.com/goccy/spidermonkeywasm2go/p7.Fn2580
+func Fn2580(m *base.Module, l0 int32)
 
-//go:linkname Fn2582 github.com/goccy/spidermonkeywasm2go/p0.Fn2582
-func Fn2582(m *base.Module, l0 int32, l1 int64, l2 int32) int32
+//go:linkname Fn2590 github.com/goccy/spidermonkeywasm2go/p0.Fn2590
+func Fn2590(m *base.Module, l0 int32)
 
-//go:linkname Fn2584 github.com/goccy/spidermonkeywasm2go/p0.Fn2584
-func Fn2584(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn2592 github.com/goccy/spidermonkeywasm2go/p0.Fn2592
+func Fn2592(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2588 github.com/goccy/spidermonkeywasm2go/p0.Fn2588
-func Fn2588(m *base.Module, l0 int32)
+//go:linkname Fn2595 github.com/goccy/spidermonkeywasm2go/p0.Fn2595
+func Fn2595(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2589 github.com/goccy/spidermonkeywasm2go/p0.Fn2589
-func Fn2589(m *base.Module, l0 int32)
+//go:linkname Fn2596 github.com/goccy/spidermonkeywasm2go/p0.Fn2596
+func Fn2596(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2590 github.com/goccy/spidermonkeywasm2go/p4.Fn2590
-func Fn2590(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn2601 github.com/goccy/spidermonkeywasm2go/p4.Fn2601
+func Fn2601(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn2600 github.com/goccy/spidermonkeywasm2go/p0.Fn2600
-func Fn2600(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2603 github.com/goccy/spidermonkeywasm2go/p5.Fn2603
+func Fn2603(m *base.Module, l0 int32)
 
-//go:linkname Fn2631 github.com/goccy/spidermonkeywasm2go/p0.Fn2631
-func Fn2631(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
+//go:linkname Fn2609 github.com/goccy/spidermonkeywasm2go/p6.Fn2609
+func Fn2609(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2643 github.com/goccy/spidermonkeywasm2go/p0.Fn2643
-func Fn2643(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn2610 github.com/goccy/spidermonkeywasm2go/p0.Fn2610
+func Fn2610(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2709 github.com/goccy/spidermonkeywasm2go/p0.Fn2709
-func Fn2709(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn2611 github.com/goccy/spidermonkeywasm2go/p0.Fn2611
+func Fn2611(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2711 github.com/goccy/spidermonkeywasm2go/p6.Fn2711
-func Fn2711(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn2614 github.com/goccy/spidermonkeywasm2go/p0.Fn2614
+func Fn2614(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2712 github.com/goccy/spidermonkeywasm2go/p6.Fn2712
-func Fn2712(m *base.Module, l0 int32, l1 float64) int32
+//go:linkname Fn2615 github.com/goccy/spidermonkeywasm2go/p0.Fn2615
+func Fn2615(m *base.Module, l0 int32, l1 int64, l2 int32) int32
 
-//go:linkname Fn2713 github.com/goccy/spidermonkeywasm2go/p7.Fn2713
-func Fn2713(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn2617 github.com/goccy/spidermonkeywasm2go/p0.Fn2617
+func Fn2617(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2714 github.com/goccy/spidermonkeywasm2go/p6.Fn2714
-func Fn2714(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn2621 github.com/goccy/spidermonkeywasm2go/p0.Fn2621
+func Fn2621(m *base.Module, l0 int32)
 
-//go:linkname Fn2715 github.com/goccy/spidermonkeywasm2go/p6.Fn2715
-func Fn2715(m *base.Module, l0 int32, l1 float64) int32
+//go:linkname Fn2622 github.com/goccy/spidermonkeywasm2go/p0.Fn2622
+func Fn2622(m *base.Module, l0 int32)
 
-//go:linkname Fn2716 github.com/goccy/spidermonkeywasm2go/p7.Fn2716
-func Fn2716(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn2623 github.com/goccy/spidermonkeywasm2go/p4.Fn2623
+func Fn2623(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn2720 github.com/goccy/spidermonkeywasm2go/p0.Fn2720
-func Fn2720(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn2633 github.com/goccy/spidermonkeywasm2go/p0.Fn2633
+func Fn2633(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2721 github.com/goccy/spidermonkeywasm2go/p7.Fn2721
-func Fn2721(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn2664 github.com/goccy/spidermonkeywasm2go/p0.Fn2664
+func Fn2664(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
 
-//go:linkname Fn2731 github.com/goccy/spidermonkeywasm2go/p0.Fn2731
-func Fn2731(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn2676 github.com/goccy/spidermonkeywasm2go/p0.Fn2676
+func Fn2676(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn2732 github.com/goccy/spidermonkeywasm2go/p0.Fn2732
-func Fn2732(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
-
-//go:linkname Fn2733 github.com/goccy/spidermonkeywasm2go/p0.Fn2733
-func Fn2733(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
-
-//go:linkname Fn2735 github.com/goccy/spidermonkeywasm2go/p0.Fn2735
-func Fn2735(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn2742 github.com/goccy/spidermonkeywasm2go/p4.Fn2742
-func Fn2742(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
-
-//go:linkname Fn2743 github.com/goccy/spidermonkeywasm2go/p4.Fn2743
-func Fn2743(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn2742 github.com/goccy/spidermonkeywasm2go/p0.Fn2742
+func Fn2742(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
 //go:linkname Fn2744 github.com/goccy/spidermonkeywasm2go/p6.Fn2744
-func Fn2744(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+func Fn2744(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2745 github.com/goccy/spidermonkeywasm2go/p7.Fn2745
-func Fn2745(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn2745 github.com/goccy/spidermonkeywasm2go/p6.Fn2745
+func Fn2745(m *base.Module, l0 int32, l1 float64) int32
 
-//go:linkname Fn2749 github.com/goccy/spidermonkeywasm2go/p0.Fn2749
-func Fn2749(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn2746 github.com/goccy/spidermonkeywasm2go/p7.Fn2746
+func Fn2746(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn2752 github.com/goccy/spidermonkeywasm2go/p0.Fn2752
-func Fn2752(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn2747 github.com/goccy/spidermonkeywasm2go/p6.Fn2747
+func Fn2747(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2754 github.com/goccy/spidermonkeywasm2go/p0.Fn2754
-func Fn2754(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2748 github.com/goccy/spidermonkeywasm2go/p6.Fn2748
+func Fn2748(m *base.Module, l0 int32, l1 float64) int32
 
-//go:linkname Fn2763 github.com/goccy/spidermonkeywasm2go/p5.Fn2763
-func Fn2763(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn2749 github.com/goccy/spidermonkeywasm2go/p7.Fn2749
+func Fn2749(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn2764 github.com/goccy/spidermonkeywasm2go/p4.Fn2764
+//go:linkname Fn2753 github.com/goccy/spidermonkeywasm2go/p0.Fn2753
+func Fn2753(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname Fn2754 github.com/goccy/spidermonkeywasm2go/p7.Fn2754
+func Fn2754(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname Fn2764 github.com/goccy/spidermonkeywasm2go/p0.Fn2764
 func Fn2764(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
+//go:linkname Fn2765 github.com/goccy/spidermonkeywasm2go/p0.Fn2765
+func Fn2765(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+
 //go:linkname Fn2766 github.com/goccy/spidermonkeywasm2go/p0.Fn2766
-func Fn2766(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+func Fn2766(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn2767 github.com/goccy/spidermonkeywasm2go/p5.Fn2767
-func Fn2767(m *base.Module, l0 int32)
+//go:linkname Fn2768 github.com/goccy/spidermonkeywasm2go/p0.Fn2768
+func Fn2768(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2768 github.com/goccy/spidermonkeywasm2go/p6.Fn2768
-func Fn2768(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn2775 github.com/goccy/spidermonkeywasm2go/p4.Fn2775
+func Fn2775(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn2769 github.com/goccy/spidermonkeywasm2go/p5.Fn2769
-func Fn2769(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2776 github.com/goccy/spidermonkeywasm2go/p4.Fn2776
+func Fn2776(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2799 github.com/goccy/spidermonkeywasm2go/p5.Fn2799
-func Fn2799(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2777 github.com/goccy/spidermonkeywasm2go/p6.Fn2777
+func Fn2777(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2818 github.com/goccy/spidermonkeywasm2go/p6.Fn2818
-func Fn2818(m *base.Module, l0 int32)
+//go:linkname Fn2778 github.com/goccy/spidermonkeywasm2go/p7.Fn2778
+func Fn2778(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2842 github.com/goccy/spidermonkeywasm2go/p0.Fn2842
-func Fn2842(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2782 github.com/goccy/spidermonkeywasm2go/p0.Fn2782
+func Fn2782(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2844 github.com/goccy/spidermonkeywasm2go/p5.Fn2844
-func Fn2844(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2785 github.com/goccy/spidermonkeywasm2go/p0.Fn2785
+func Fn2785(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2852 github.com/goccy/spidermonkeywasm2go/p3.Fn2852
-func Fn2852(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn2787 github.com/goccy/spidermonkeywasm2go/p0.Fn2787
+func Fn2787(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2853 github.com/goccy/spidermonkeywasm2go/p3.Fn2853
-func Fn2853(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname Fn2796 github.com/goccy/spidermonkeywasm2go/p5.Fn2796
+func Fn2796(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn2854 github.com/goccy/spidermonkeywasm2go/p5.Fn2854
-func Fn2854(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn2797 github.com/goccy/spidermonkeywasm2go/p4.Fn2797
+func Fn2797(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2862 github.com/goccy/spidermonkeywasm2go/p0.Fn2862
-func Fn2862(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn2799 github.com/goccy/spidermonkeywasm2go/p0.Fn2799
+func Fn2799(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2866 github.com/goccy/spidermonkeywasm2go/p5.Fn2866
-func Fn2866(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn2800 github.com/goccy/spidermonkeywasm2go/p5.Fn2800
+func Fn2800(m *base.Module, l0 int32)
 
-//go:linkname Fn2867 github.com/goccy/spidermonkeywasm2go/p5.Fn2867
-func Fn2867(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn2801 github.com/goccy/spidermonkeywasm2go/p6.Fn2801
+func Fn2801(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn2868 github.com/goccy/spidermonkeywasm2go/p6.Fn2868
-func Fn2868(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn2802 github.com/goccy/spidermonkeywasm2go/p5.Fn2802
+func Fn2802(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2870 github.com/goccy/spidermonkeywasm2go/p6.Fn2870
-func Fn2870(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn2832 github.com/goccy/spidermonkeywasm2go/p5.Fn2832
+func Fn2832(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2886 github.com/goccy/spidermonkeywasm2go/p4.Fn2886
+//go:linkname Fn2851 github.com/goccy/spidermonkeywasm2go/p6.Fn2851
+func Fn2851(m *base.Module, l0 int32)
+
+//go:linkname Fn2875 github.com/goccy/spidermonkeywasm2go/p0.Fn2875
+func Fn2875(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn2878 github.com/goccy/spidermonkeywasm2go/p5.Fn2878
+func Fn2878(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn2886 github.com/goccy/spidermonkeywasm2go/p3.Fn2886
 func Fn2886(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2887 github.com/goccy/spidermonkeywasm2go/p0.Fn2887
-func Fn2887(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn2887 github.com/goccy/spidermonkeywasm2go/p3.Fn2887
+func Fn2887(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn2891 github.com/goccy/spidermonkeywasm2go/p4.Fn2891
-func Fn2891(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn2888 github.com/goccy/spidermonkeywasm2go/p5.Fn2888
+func Fn2888(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn2893 github.com/goccy/spidermonkeywasm2go/p0.Fn2893
-func Fn2893(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname Fn2896 github.com/goccy/spidermonkeywasm2go/p0.Fn2896
+func Fn2896(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname Fn2900 github.com/goccy/spidermonkeywasm2go/p5.Fn2900
+func Fn2900(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname Fn2901 github.com/goccy/spidermonkeywasm2go/p5.Fn2901
+func Fn2901(m *base.Module, l0 int32, l1 int32, l2 int32)
 
 //go:linkname Fn2902 github.com/goccy/spidermonkeywasm2go/p6.Fn2902
-func Fn2902(m *base.Module, l0 int32, l1 int32) int32
+func Fn2902(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2904 github.com/goccy/spidermonkeywasm2go/p4.Fn2904
+//go:linkname Fn2904 github.com/goccy/spidermonkeywasm2go/p6.Fn2904
 func Fn2904(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2911 github.com/goccy/spidermonkeywasm2go/p6.Fn2911
-func Fn2911(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn2920 github.com/goccy/spidermonkeywasm2go/p4.Fn2920
+func Fn2920(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2921 github.com/goccy/spidermonkeywasm2go/p5.Fn2921
-func Fn2921(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn2921 github.com/goccy/spidermonkeywasm2go/p0.Fn2921
+func Fn2921(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2940 github.com/goccy/spidermonkeywasm2go/p0.Fn2940
-func Fn2940(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2925 github.com/goccy/spidermonkeywasm2go/p4.Fn2925
+func Fn2925(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2942 github.com/goccy/spidermonkeywasm2go/p0.Fn2942
-func Fn2942(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn2927 github.com/goccy/spidermonkeywasm2go/p0.Fn2927
+func Fn2927(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn2953 github.com/goccy/spidermonkeywasm2go/p7.Fn2953
-func Fn2953(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn2936 github.com/goccy/spidermonkeywasm2go/p6.Fn2936
+func Fn2936(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2958 github.com/goccy/spidermonkeywasm2go/p0.Fn2958
-func Fn2958(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn2938 github.com/goccy/spidermonkeywasm2go/p4.Fn2938
+func Fn2938(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2961 github.com/goccy/spidermonkeywasm2go/p6.Fn2961
-func Fn2961(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn2945 github.com/goccy/spidermonkeywasm2go/p6.Fn2945
+func Fn2945(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2984 github.com/goccy/spidermonkeywasm2go/p6.Fn2984
-func Fn2984(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn2955 github.com/goccy/spidermonkeywasm2go/p5.Fn2955
+func Fn2955(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn3004 github.com/goccy/spidermonkeywasm2go/p6.Fn3004
-func Fn3004(m *base.Module, l0 int32)
+//go:linkname Fn2974 github.com/goccy/spidermonkeywasm2go/p0.Fn2974
+func Fn2974(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3005 github.com/goccy/spidermonkeywasm2go/p3.Fn3005
-func Fn3005(m *base.Module, l0 int32) int32
+//go:linkname Fn2976 github.com/goccy/spidermonkeywasm2go/p0.Fn2976
+func Fn2976(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3051 github.com/goccy/spidermonkeywasm2go/p6.Fn3051
-func Fn3051(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn2987 github.com/goccy/spidermonkeywasm2go/p7.Fn2987
+func Fn2987(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn3055 github.com/goccy/spidermonkeywasm2go/p6.Fn3055
-func Fn3055(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn2992 github.com/goccy/spidermonkeywasm2go/p0.Fn2992
+func Fn2992(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3145 github.com/goccy/spidermonkeywasm2go/p6.Fn3145
-func Fn3145(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2995 github.com/goccy/spidermonkeywasm2go/p6.Fn2995
+func Fn2995(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn3146 github.com/goccy/spidermonkeywasm2go/p6.Fn3146
-func Fn3146(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int32, l11 int32, l12 int32) int32
+//go:linkname Fn3018 github.com/goccy/spidermonkeywasm2go/p6.Fn3018
+func Fn3018(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn3147 github.com/goccy/spidermonkeywasm2go/p6.Fn3147
-func Fn3147(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int32, l11 int32, l12 int32) int32
+//go:linkname Fn3038 github.com/goccy/spidermonkeywasm2go/p6.Fn3038
+func Fn3038(m *base.Module, l0 int32)
 
-//go:linkname Fn3159 github.com/goccy/spidermonkeywasm2go/p6.Fn3159
-func Fn3159(m *base.Module, l0 float64) float64
+//go:linkname Fn3039 github.com/goccy/spidermonkeywasm2go/p3.Fn3039
+func Fn3039(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3161 github.com/goccy/spidermonkeywasm2go/p6.Fn3161
-func Fn3161(m *base.Module, l0 int32) int32
+//go:linkname Fn3085 github.com/goccy/spidermonkeywasm2go/p6.Fn3085
+func Fn3085(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3164 github.com/goccy/spidermonkeywasm2go/p0.Fn3164
-func Fn3164(m *base.Module, l0 int32) int32
+//go:linkname Fn3089 github.com/goccy/spidermonkeywasm2go/p6.Fn3089
+func Fn3089(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn3167 github.com/goccy/spidermonkeywasm2go/p7.Fn3167
-func Fn3167(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn3179 github.com/goccy/spidermonkeywasm2go/p6.Fn3179
+func Fn3179(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3170 github.com/goccy/spidermonkeywasm2go/p5.Fn3170
-func Fn3170(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn3177 github.com/goccy/spidermonkeywasm2go/p0.Fn3177
-func Fn3177(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname Fn3180 github.com/goccy/spidermonkeywasm2go/p6.Fn3180
+func Fn3180(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int32, l11 int32, l12 int32) int32
 
 //go:linkname Fn3181 github.com/goccy/spidermonkeywasm2go/p6.Fn3181
-func Fn3181(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+func Fn3181(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int32, l11 int32, l12 int32) int32
 
 //go:linkname Fn3193 github.com/goccy/spidermonkeywasm2go/p6.Fn3193
-func Fn3193(m *base.Module, l0 int32, l1 int32)
+func Fn3193(m *base.Module, l0 float64) float64
 
-//go:linkname Fn3218 github.com/goccy/spidermonkeywasm2go/p0.Fn3218
-func Fn3218(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname Fn3195 github.com/goccy/spidermonkeywasm2go/p6.Fn3195
+func Fn3195(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3223 github.com/goccy/spidermonkeywasm2go/p6.Fn3223
-func Fn3223(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn3198 github.com/goccy/spidermonkeywasm2go/p0.Fn3198
+func Fn3198(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3224 github.com/goccy/spidermonkeywasm2go/p4.Fn3224
-func Fn3224(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn3201 github.com/goccy/spidermonkeywasm2go/p7.Fn3201
+func Fn3201(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn3239 github.com/goccy/spidermonkeywasm2go/p0.Fn3239
-func Fn3239(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn3204 github.com/goccy/spidermonkeywasm2go/p5.Fn3204
+func Fn3204(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn3242 github.com/goccy/spidermonkeywasm2go/p5.Fn3242
-func Fn3242(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn3211 github.com/goccy/spidermonkeywasm2go/p0.Fn3211
+func Fn3211(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn3243 github.com/goccy/spidermonkeywasm2go/p6.Fn3243
-func Fn3243(m *base.Module, l0 int32)
+//go:linkname Fn3215 github.com/goccy/spidermonkeywasm2go/p6.Fn3215
+func Fn3215(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn3258 github.com/goccy/spidermonkeywasm2go/p0.Fn3258
-func Fn3258(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn3227 github.com/goccy/spidermonkeywasm2go/p6.Fn3227
+func Fn3227(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn3531 github.com/goccy/spidermonkeywasm2go/p6.Fn3531
-func Fn3531(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn3252 github.com/goccy/spidermonkeywasm2go/p0.Fn3252
+func Fn3252(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn3539 github.com/goccy/spidermonkeywasm2go/p7.Fn3539
-func Fn3539(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn3257 github.com/goccy/spidermonkeywasm2go/p6.Fn3257
+func Fn3257(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3544 github.com/goccy/spidermonkeywasm2go/p7.Fn3544
-func Fn3544(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn3258 github.com/goccy/spidermonkeywasm2go/p4.Fn3258
+func Fn3258(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3551 github.com/goccy/spidermonkeywasm2go/p0.Fn3551
-func Fn3551(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn3273 github.com/goccy/spidermonkeywasm2go/p0.Fn3273
+func Fn3273(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn3552 github.com/goccy/spidermonkeywasm2go/p0.Fn3552
-func Fn3552(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn3276 github.com/goccy/spidermonkeywasm2go/p5.Fn3276
+func Fn3276(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3558 github.com/goccy/spidermonkeywasm2go/p0.Fn3558
-func Fn3558(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn3277 github.com/goccy/spidermonkeywasm2go/p6.Fn3277
+func Fn3277(m *base.Module, l0 int32)
 
-//go:linkname Fn3561 github.com/goccy/spidermonkeywasm2go/p0.Fn3561
-func Fn3561(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn3292 github.com/goccy/spidermonkeywasm2go/p0.Fn3292
+func Fn3292(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn3562 github.com/goccy/spidermonkeywasm2go/p0.Fn3562
-func Fn3562(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn3565 github.com/goccy/spidermonkeywasm2go/p6.Fn3565
+func Fn3565(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn3564 github.com/goccy/spidermonkeywasm2go/p5.Fn3564
-func Fn3564(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn3573 github.com/goccy/spidermonkeywasm2go/p7.Fn3573
+func Fn3573(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3565 github.com/goccy/spidermonkeywasm2go/p4.Fn3565
-func Fn3565(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn3578 github.com/goccy/spidermonkeywasm2go/p7.Fn3578
+func Fn3578(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3566 github.com/goccy/spidermonkeywasm2go/p0.Fn3566
-func Fn3566(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn3585 github.com/goccy/spidermonkeywasm2go/p0.Fn3585
+func Fn3585(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3574 github.com/goccy/spidermonkeywasm2go/p6.Fn3574
-func Fn3574(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn3586 github.com/goccy/spidermonkeywasm2go/p0.Fn3586
+func Fn3586(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn3576 github.com/goccy/spidermonkeywasm2go/p0.Fn3576
-func Fn3576(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn3592 github.com/goccy/spidermonkeywasm2go/p0.Fn3592
+func Fn3592(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3580 github.com/goccy/spidermonkeywasm2go/p6.Fn3580
-func Fn3580(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn3595 github.com/goccy/spidermonkeywasm2go/p0.Fn3595
+func Fn3595(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3581 github.com/goccy/spidermonkeywasm2go/p5.Fn3581
-func Fn3581(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn3596 github.com/goccy/spidermonkeywasm2go/p0.Fn3596
+func Fn3596(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3582 github.com/goccy/spidermonkeywasm2go/p6.Fn3582
-func Fn3582(m *base.Module, l0 int32)
+//go:linkname Fn3598 github.com/goccy/spidermonkeywasm2go/p5.Fn3598
+func Fn3598(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3583 github.com/goccy/spidermonkeywasm2go/p6.Fn3583
-func Fn3583(m *base.Module, l0 int32)
+//go:linkname Fn3599 github.com/goccy/spidermonkeywasm2go/p4.Fn3599
+func Fn3599(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3584 github.com/goccy/spidermonkeywasm2go/p6.Fn3584
-func Fn3584(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn3600 github.com/goccy/spidermonkeywasm2go/p0.Fn3600
+func Fn3600(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3585 github.com/goccy/spidermonkeywasm2go/p1.Fn3585
-func Fn3585(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn3608 github.com/goccy/spidermonkeywasm2go/p6.Fn3608
+func Fn3608(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3586 github.com/goccy/spidermonkeywasm2go/p5.Fn3586
-func Fn3586(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn3610 github.com/goccy/spidermonkeywasm2go/p0.Fn3610
+func Fn3610(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3587 github.com/goccy/spidermonkeywasm2go/p6.Fn3587
-func Fn3587(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn3614 github.com/goccy/spidermonkeywasm2go/p6.Fn3614
+func Fn3614(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn3588 github.com/goccy/spidermonkeywasm2go/p5.Fn3588
-func Fn3588(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn3615 github.com/goccy/spidermonkeywasm2go/p5.Fn3615
+func Fn3615(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3590 github.com/goccy/spidermonkeywasm2go/p4.Fn3590
-func Fn3590(m *base.Module, l0 int32) int32
+//go:linkname Fn3616 github.com/goccy/spidermonkeywasm2go/p6.Fn3616
+func Fn3616(m *base.Module, l0 int32)
 
-//go:linkname Fn3591 github.com/goccy/spidermonkeywasm2go/p4.Fn3591
-func Fn3591(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn3592 github.com/goccy/spidermonkeywasm2go/p1.Fn3592
-func Fn3592(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn3593 github.com/goccy/spidermonkeywasm2go/p6.Fn3593
-func Fn3593(m *base.Module, l0 int32) int32
-
-//go:linkname Fn3601 github.com/goccy/spidermonkeywasm2go/p6.Fn3601
-func Fn3601(m *base.Module, l0 int32)
+//go:linkname Fn3617 github.com/goccy/spidermonkeywasm2go/p6.Fn3617
+func Fn3617(m *base.Module, l0 int32)
 
 //go:linkname Fn3618 github.com/goccy/spidermonkeywasm2go/p6.Fn3618
 func Fn3618(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3619 github.com/goccy/spidermonkeywasm2go/p6.Fn3619
-func Fn3619(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn3619 github.com/goccy/spidermonkeywasm2go/p1.Fn3619
+func Fn3619(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3631 github.com/goccy/spidermonkeywasm2go/p5.Fn3631
-func Fn3631(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn3620 github.com/goccy/spidermonkeywasm2go/p5.Fn3620
+func Fn3620(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3632 github.com/goccy/spidermonkeywasm2go/p6.Fn3632
-func Fn3632(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn3621 github.com/goccy/spidermonkeywasm2go/p6.Fn3621
+func Fn3621(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3633 github.com/goccy/spidermonkeywasm2go/p5.Fn3633
-func Fn3633(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn3622 github.com/goccy/spidermonkeywasm2go/p5.Fn3622
+func Fn3622(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn3654 github.com/goccy/spidermonkeywasm2go/p3.Fn3654
-func Fn3654(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn3624 github.com/goccy/spidermonkeywasm2go/p4.Fn3624
+func Fn3624(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3661 github.com/goccy/spidermonkeywasm2go/p0.Fn3661
-func Fn3661(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn3625 github.com/goccy/spidermonkeywasm2go/p4.Fn3625
+func Fn3625(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn3721 github.com/goccy/spidermonkeywasm2go/p0.Fn3721
-func Fn3721(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn3626 github.com/goccy/spidermonkeywasm2go/p1.Fn3626
+func Fn3626(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3734 github.com/goccy/spidermonkeywasm2go/p6.Fn3734
-func Fn3734(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn3627 github.com/goccy/spidermonkeywasm2go/p6.Fn3627
+func Fn3627(m *base.Module, l0 int32) int32
 
-//go:linkname Fn3767 github.com/goccy/spidermonkeywasm2go/p0.Fn3767
-func Fn3767(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int64, l4 int32) int32
+//go:linkname Fn3635 github.com/goccy/spidermonkeywasm2go/p6.Fn3635
+func Fn3635(m *base.Module, l0 int32)
 
-//go:linkname Fn3863 github.com/goccy/spidermonkeywasm2go/p0.Fn3863
-func Fn3863(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn3652 github.com/goccy/spidermonkeywasm2go/p6.Fn3652
+func Fn3652(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3880 github.com/goccy/spidermonkeywasm2go/p5.Fn3880
-func Fn3880(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int64, l4 int32) int32
+//go:linkname Fn3653 github.com/goccy/spidermonkeywasm2go/p6.Fn3653
+func Fn3653(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn3909 github.com/goccy/spidermonkeywasm2go/p7.Fn3909
-func Fn3909(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn3665 github.com/goccy/spidermonkeywasm2go/p5.Fn3665
+func Fn3665(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn4060 github.com/goccy/spidermonkeywasm2go/p5.Fn4060
-func Fn4060(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn3666 github.com/goccy/spidermonkeywasm2go/p6.Fn3666
+func Fn3666(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn4065 github.com/goccy/spidermonkeywasm2go/p1.Fn4065
-func Fn4065(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn3667 github.com/goccy/spidermonkeywasm2go/p5.Fn3667
+func Fn3667(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4099 github.com/goccy/spidermonkeywasm2go/p5.Fn4099
+//go:linkname Fn3688 github.com/goccy/spidermonkeywasm2go/p3.Fn3688
+func Fn3688(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn3695 github.com/goccy/spidermonkeywasm2go/p0.Fn3695
+func Fn3695(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn3730 github.com/goccy/spidermonkeywasm2go/p6.Fn3730
+func Fn3730(m *base.Module, l0 int32)
+
+//go:linkname Fn3755 github.com/goccy/spidermonkeywasm2go/p0.Fn3755
+func Fn3755(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn3768 github.com/goccy/spidermonkeywasm2go/p6.Fn3768
+func Fn3768(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn3801 github.com/goccy/spidermonkeywasm2go/p0.Fn3801
+func Fn3801(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int64, l4 int32) int32
+
+//go:linkname Fn3897 github.com/goccy/spidermonkeywasm2go/p0.Fn3897
+func Fn3897(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn3914 github.com/goccy/spidermonkeywasm2go/p5.Fn3914
+func Fn3914(m *base.Module, l0 int32, l1 int32, l2 int64, l3 int64, l4 int32) int32
+
+//go:linkname Fn3943 github.com/goccy/spidermonkeywasm2go/p7.Fn3943
+func Fn3943(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn4094 github.com/goccy/spidermonkeywasm2go/p5.Fn4094
+func Fn4094(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname Fn4099 github.com/goccy/spidermonkeywasm2go/p3.Fn4099
 func Fn4099(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4123 github.com/goccy/spidermonkeywasm2go/p5.Fn4123
-func Fn4123(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn4133 github.com/goccy/spidermonkeywasm2go/p5.Fn4133
+func Fn4133(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4124 github.com/goccy/spidermonkeywasm2go/p5.Fn4124
-func Fn4124(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4157 github.com/goccy/spidermonkeywasm2go/p5.Fn4157
+func Fn4157(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn4126 github.com/goccy/spidermonkeywasm2go/p5.Fn4126
-func Fn4126(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn4158 github.com/goccy/spidermonkeywasm2go/p5.Fn4158
+func Fn4158(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4127 github.com/goccy/spidermonkeywasm2go/p4.Fn4127
-func Fn4127(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4160 github.com/goccy/spidermonkeywasm2go/p5.Fn4160
+func Fn4160(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn4130 github.com/goccy/spidermonkeywasm2go/p5.Fn4130
-func Fn4130(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn4161 github.com/goccy/spidermonkeywasm2go/p4.Fn4161
+func Fn4161(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4131 github.com/goccy/spidermonkeywasm2go/p5.Fn4131
-func Fn4131(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4164 github.com/goccy/spidermonkeywasm2go/p5.Fn4164
+func Fn4164(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn4141 github.com/goccy/spidermonkeywasm2go/p0.Fn4141
-func Fn4141(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn4165 github.com/goccy/spidermonkeywasm2go/p5.Fn4165
+func Fn4165(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4198 github.com/goccy/spidermonkeywasm2go/p7.Fn4198
-func Fn4198(m *base.Module, l0 int32)
+//go:linkname Fn4175 github.com/goccy/spidermonkeywasm2go/p0.Fn4175
+func Fn4175(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4199 github.com/goccy/spidermonkeywasm2go/p7.Fn4199
-func Fn4199(m *base.Module, l0 int32)
+//go:linkname Fn4232 github.com/goccy/spidermonkeywasm2go/p7.Fn4232
+func Fn4232(m *base.Module, l0 int32)
 
-//go:linkname Fn4225 github.com/goccy/spidermonkeywasm2go/p6.Fn4225
-func Fn4225(m *base.Module, l0 int32) int32
+//go:linkname Fn4233 github.com/goccy/spidermonkeywasm2go/p7.Fn4233
+func Fn4233(m *base.Module, l0 int32)
 
-//go:linkname Fn4229 github.com/goccy/spidermonkeywasm2go/p7.Fn4229
-func Fn4229(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn4259 github.com/goccy/spidermonkeywasm2go/p6.Fn4259
+func Fn4259(m *base.Module, l0 int32) int32
 
-//go:linkname Fn4240 github.com/goccy/spidermonkeywasm2go/p6.Fn4240
-func Fn4240(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn4263 github.com/goccy/spidermonkeywasm2go/p7.Fn4263
+func Fn4263(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn4244 github.com/goccy/spidermonkeywasm2go/p5.Fn4244
-func Fn4244(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn4274 github.com/goccy/spidermonkeywasm2go/p6.Fn4274
+func Fn4274(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn4245 github.com/goccy/spidermonkeywasm2go/p5.Fn4245
-func Fn4245(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn4246 github.com/goccy/spidermonkeywasm2go/p5.Fn4246
-func Fn4246(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn4247 github.com/goccy/spidermonkeywasm2go/p6.Fn4247
-func Fn4247(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn4249 github.com/goccy/spidermonkeywasm2go/p7.Fn4249
-func Fn4249(m *base.Module, l0 int32)
-
-//go:linkname Fn4250 github.com/goccy/spidermonkeywasm2go/p7.Fn4250
-func Fn4250(m *base.Module, l0 int32)
-
-//go:linkname Fn4251 github.com/goccy/spidermonkeywasm2go/p5.Fn4251
-func Fn4251(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn4252 github.com/goccy/spidermonkeywasm2go/p6.Fn4252
-func Fn4252(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn4276 github.com/goccy/spidermonkeywasm2go/p6.Fn4276
-func Fn4276(m *base.Module, l0 int32) int32
-
-//go:linkname Fn4277 github.com/goccy/spidermonkeywasm2go/p4.Fn4277
-func Fn4277(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn4278 github.com/goccy/spidermonkeywasm2go/p6.Fn4278
+//go:linkname Fn4278 github.com/goccy/spidermonkeywasm2go/p5.Fn4278
 func Fn4278(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4286 github.com/goccy/spidermonkeywasm2go/p4.Fn4286
-func Fn4286(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4279 github.com/goccy/spidermonkeywasm2go/p5.Fn4279
+func Fn4279(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn4300 github.com/goccy/spidermonkeywasm2go/p6.Fn4300
-func Fn4300(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4280 github.com/goccy/spidermonkeywasm2go/p5.Fn4280
+func Fn4280(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn4301 github.com/goccy/spidermonkeywasm2go/p7.Fn4301
-func Fn4301(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4281 github.com/goccy/spidermonkeywasm2go/p6.Fn4281
+func Fn4281(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4302 github.com/goccy/spidermonkeywasm2go/p7.Fn4302
-func Fn4302(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4283 github.com/goccy/spidermonkeywasm2go/p7.Fn4283
+func Fn4283(m *base.Module, l0 int32)
 
-//go:linkname Fn4317 github.com/goccy/spidermonkeywasm2go/p6.Fn4317
-func Fn4317(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn4284 github.com/goccy/spidermonkeywasm2go/p7.Fn4284
+func Fn4284(m *base.Module, l0 int32)
 
-//go:linkname Fn4318 github.com/goccy/spidermonkeywasm2go/p6.Fn4318
-func Fn4318(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4285 github.com/goccy/spidermonkeywasm2go/p5.Fn4285
+func Fn4285(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn4319 github.com/goccy/spidermonkeywasm2go/p6.Fn4319
-func Fn4319(m *base.Module, l0 int32) int32
+//go:linkname Fn4286 github.com/goccy/spidermonkeywasm2go/p6.Fn4286
+func Fn4286(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn4310 github.com/goccy/spidermonkeywasm2go/p6.Fn4310
+func Fn4310(m *base.Module, l0 int32) int32
+
+//go:linkname Fn4311 github.com/goccy/spidermonkeywasm2go/p4.Fn4311
+func Fn4311(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn4312 github.com/goccy/spidermonkeywasm2go/p6.Fn4312
+func Fn4312(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
 //go:linkname Fn4320 github.com/goccy/spidermonkeywasm2go/p4.Fn4320
-func Fn4320(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+func Fn4320(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4321 github.com/goccy/spidermonkeywasm2go/p4.Fn4321
-func Fn4321(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn4334 github.com/goccy/spidermonkeywasm2go/p6.Fn4334
+func Fn4334(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4330 github.com/goccy/spidermonkeywasm2go/p7.Fn4330
-func Fn4330(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4335 github.com/goccy/spidermonkeywasm2go/p7.Fn4335
+func Fn4335(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4335 github.com/goccy/spidermonkeywasm2go/p6.Fn4335
-func Fn4335(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn4336 github.com/goccy/spidermonkeywasm2go/p7.Fn4336
+func Fn4336(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4343 github.com/goccy/spidermonkeywasm2go/p4.Fn4343
-func Fn4343(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname Fn4351 github.com/goccy/spidermonkeywasm2go/p6.Fn4351
+func Fn4351(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4375 github.com/goccy/spidermonkeywasm2go/p4.Fn4375
-func Fn4375(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn4352 github.com/goccy/spidermonkeywasm2go/p6.Fn4352
+func Fn4352(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4403 github.com/goccy/spidermonkeywasm2go/p6.Fn4403
-func Fn4403(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn4353 github.com/goccy/spidermonkeywasm2go/p6.Fn4353
+func Fn4353(m *base.Module, l0 int32) int32
 
-//go:linkname Fn4404 github.com/goccy/spidermonkeywasm2go/p7.Fn4404
-func Fn4404(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn4354 github.com/goccy/spidermonkeywasm2go/p4.Fn4354
+func Fn4354(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4416 github.com/goccy/spidermonkeywasm2go/p3.Fn4416
-func Fn4416(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4355 github.com/goccy/spidermonkeywasm2go/p4.Fn4355
+func Fn4355(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4417 github.com/goccy/spidermonkeywasm2go/p4.Fn4417
-func Fn4417(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn4364 github.com/goccy/spidermonkeywasm2go/p7.Fn4364
+func Fn4364(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4421 github.com/goccy/spidermonkeywasm2go/p5.Fn4421
-func Fn4421(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn4369 github.com/goccy/spidermonkeywasm2go/p6.Fn4369
+func Fn4369(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4422 github.com/goccy/spidermonkeywasm2go/p5.Fn4422
-func Fn4422(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4377 github.com/goccy/spidermonkeywasm2go/p4.Fn4377
+func Fn4377(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn4423 github.com/goccy/spidermonkeywasm2go/p6.Fn4423
-func Fn4423(m *base.Module, l0 int32) int32
-
-//go:linkname Fn4424 github.com/goccy/spidermonkeywasm2go/p7.Fn4424
-func Fn4424(m *base.Module, l0 int32, l1 int32, l2 int32, l3 float64) int32
-
-//go:linkname Fn4425 github.com/goccy/spidermonkeywasm2go/p7.Fn4425
-func Fn4425(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4409 github.com/goccy/spidermonkeywasm2go/p4.Fn4409
+func Fn4409(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
 //go:linkname Fn4437 github.com/goccy/spidermonkeywasm2go/p6.Fn4437
-func Fn4437(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+func Fn4437(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn4438 github.com/goccy/spidermonkeywasm2go/p5.Fn4438
-func Fn4438(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn4438 github.com/goccy/spidermonkeywasm2go/p7.Fn4438
+func Fn4438(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4440 github.com/goccy/spidermonkeywasm2go/p6.Fn4440
-func Fn4440(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4450 github.com/goccy/spidermonkeywasm2go/p3.Fn4450
+func Fn4450(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4460 github.com/goccy/spidermonkeywasm2go/p7.Fn4460
-func Fn4460(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4451 github.com/goccy/spidermonkeywasm2go/p4.Fn4451
+func Fn4451(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4469 github.com/goccy/spidermonkeywasm2go/p5.Fn4469
-func Fn4469(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn4455 github.com/goccy/spidermonkeywasm2go/p5.Fn4455
+func Fn4455(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4470 github.com/goccy/spidermonkeywasm2go/p6.Fn4470
-func Fn4470(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4456 github.com/goccy/spidermonkeywasm2go/p5.Fn4456
+func Fn4456(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4513 github.com/goccy/spidermonkeywasm2go/p4.Fn4513
-func Fn4513(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn4457 github.com/goccy/spidermonkeywasm2go/p6.Fn4457
+func Fn4457(m *base.Module, l0 int32) int32
 
-//go:linkname Fn4514 github.com/goccy/spidermonkeywasm2go/p7.Fn4514
-func Fn4514(m *base.Module, l0 int32)
+//go:linkname Fn4458 github.com/goccy/spidermonkeywasm2go/p7.Fn4458
+func Fn4458(m *base.Module, l0 int32, l1 int32, l2 int32, l3 float64) int32
 
-//go:linkname Fn4518 github.com/goccy/spidermonkeywasm2go/p5.Fn4518
-func Fn4518(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4459 github.com/goccy/spidermonkeywasm2go/p7.Fn4459
+func Fn4459(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4519 github.com/goccy/spidermonkeywasm2go/p4.Fn4519
-func Fn4519(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn4471 github.com/goccy/spidermonkeywasm2go/p6.Fn4471
+func Fn4471(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn4520 github.com/goccy/spidermonkeywasm2go/p5.Fn4520
-func Fn4520(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4472 github.com/goccy/spidermonkeywasm2go/p5.Fn4472
+func Fn4472(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn4521 github.com/goccy/spidermonkeywasm2go/p7.Fn4521
-func Fn4521(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn4474 github.com/goccy/spidermonkeywasm2go/p6.Fn4474
+func Fn4474(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4522 github.com/goccy/spidermonkeywasm2go/p7.Fn4522
-func Fn4522(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn4494 github.com/goccy/spidermonkeywasm2go/p7.Fn4494
+func Fn4494(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4527 github.com/goccy/spidermonkeywasm2go/p4.Fn4527
-func Fn4527(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 float64, l7 int32) int32
+//go:linkname Fn4503 github.com/goccy/spidermonkeywasm2go/p5.Fn4503
+func Fn4503(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn4534 github.com/goccy/spidermonkeywasm2go/p6.Fn4534
-func Fn4534(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4504 github.com/goccy/spidermonkeywasm2go/p6.Fn4504
+func Fn4504(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4548 github.com/goccy/spidermonkeywasm2go/p6.Fn4548
-func Fn4548(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn4547 github.com/goccy/spidermonkeywasm2go/p4.Fn4547
+func Fn4547(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4549 github.com/goccy/spidermonkeywasm2go/p6.Fn4549
-func Fn4549(m *base.Module, l0 int32) int32
+//go:linkname Fn4548 github.com/goccy/spidermonkeywasm2go/p7.Fn4548
+func Fn4548(m *base.Module, l0 int32)
 
-//go:linkname Fn4550 github.com/goccy/spidermonkeywasm2go/p6.Fn4550
-func Fn4550(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn4552 github.com/goccy/spidermonkeywasm2go/p5.Fn4552
+func Fn4552(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4552 github.com/goccy/spidermonkeywasm2go/p3.Fn4552
-func Fn4552(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn4553 github.com/goccy/spidermonkeywasm2go/p4.Fn4553
+func Fn4553(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
 //go:linkname Fn4554 github.com/goccy/spidermonkeywasm2go/p5.Fn4554
-func Fn4554(m *base.Module, l0 int32, l1 int32)
+func Fn4554(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4556 github.com/goccy/spidermonkeywasm2go/p6.Fn4556
-func Fn4556(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn4555 github.com/goccy/spidermonkeywasm2go/p7.Fn4555
+func Fn4555(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4557 github.com/goccy/spidermonkeywasm2go/p6.Fn4557
-func Fn4557(m *base.Module, l0 int32) int32
+//go:linkname Fn4556 github.com/goccy/spidermonkeywasm2go/p7.Fn4556
+func Fn4556(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4561 github.com/goccy/spidermonkeywasm2go/p3.Fn4561
-func Fn4561(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn4561 github.com/goccy/spidermonkeywasm2go/p4.Fn4561
+func Fn4561(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 float64, l7 int32) int32
 
-//go:linkname Fn4562 github.com/goccy/spidermonkeywasm2go/p6.Fn4562
-func Fn4562(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn4568 github.com/goccy/spidermonkeywasm2go/p6.Fn4568
+func Fn4568(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4563 github.com/goccy/spidermonkeywasm2go/p6.Fn4563
-func Fn4563(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn4582 github.com/goccy/spidermonkeywasm2go/p6.Fn4582
+func Fn4582(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn4564 github.com/goccy/spidermonkeywasm2go/p7.Fn4564
-func Fn4564(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn4583 github.com/goccy/spidermonkeywasm2go/p6.Fn4583
+func Fn4583(m *base.Module, l0 int32) int32
 
-//go:linkname Fn4565 github.com/goccy/spidermonkeywasm2go/p6.Fn4565
-func Fn4565(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn4584 github.com/goccy/spidermonkeywasm2go/p6.Fn4584
+func Fn4584(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn4566 github.com/goccy/spidermonkeywasm2go/p6.Fn4566
-func Fn4566(m *base.Module, l0 int32) int32
+//go:linkname Fn4586 github.com/goccy/spidermonkeywasm2go/p3.Fn4586
+func Fn4586(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn4567 github.com/goccy/spidermonkeywasm2go/p6.Fn4567
-func Fn4567(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4588 github.com/goccy/spidermonkeywasm2go/p5.Fn4588
+func Fn4588(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn4569 github.com/goccy/spidermonkeywasm2go/p5.Fn4569
-func Fn4569(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn4590 github.com/goccy/spidermonkeywasm2go/p6.Fn4590
+func Fn4590(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn4570 github.com/goccy/spidermonkeywasm2go/p4.Fn4570
-func Fn4570(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn4591 github.com/goccy/spidermonkeywasm2go/p6.Fn4591
+func Fn4591(m *base.Module, l0 int32) int32
 
-//go:linkname Fn4571 github.com/goccy/spidermonkeywasm2go/p4.Fn4571
-func Fn4571(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname Fn4595 github.com/goccy/spidermonkeywasm2go/p3.Fn4595
+func Fn4595(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn4572 github.com/goccy/spidermonkeywasm2go/p3.Fn4572
-func Fn4572(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname Fn4596 github.com/goccy/spidermonkeywasm2go/p6.Fn4596
+func Fn4596(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4573 github.com/goccy/spidermonkeywasm2go/p4.Fn4573
-func Fn4573(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname Fn4597 github.com/goccy/spidermonkeywasm2go/p6.Fn4597
+func Fn4597(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4596 github.com/goccy/spidermonkeywasm2go/p5.Fn4596
-func Fn4596(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname Fn4598 github.com/goccy/spidermonkeywasm2go/p7.Fn4598
+func Fn4598(m *base.Module, l0 int32, l1 int32)
 
 //go:linkname Fn4599 github.com/goccy/spidermonkeywasm2go/p6.Fn4599
-func Fn4599(m *base.Module, l0 int32, l1 int32) int32
+func Fn4599(m *base.Module, l0 int32, l1 int32, l2 int32)
 
 //go:linkname Fn4600 github.com/goccy/spidermonkeywasm2go/p6.Fn4600
-func Fn4600(m *base.Module, l0 int32, l1 int32) int32
+func Fn4600(m *base.Module, l0 int32) int32
 
 //go:linkname Fn4601 github.com/goccy/spidermonkeywasm2go/p6.Fn4601
 func Fn4601(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4602 github.com/goccy/spidermonkeywasm2go/p5.Fn4602
-func Fn4602(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4603 github.com/goccy/spidermonkeywasm2go/p5.Fn4603
+func Fn4603(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn4603 github.com/goccy/spidermonkeywasm2go/p6.Fn4603
-func Fn4603(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4604 github.com/goccy/spidermonkeywasm2go/p4.Fn4604
+func Fn4604(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn4604 github.com/goccy/spidermonkeywasm2go/p6.Fn4604
-func Fn4604(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4605 github.com/goccy/spidermonkeywasm2go/p4.Fn4605
+func Fn4605(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
 
-//go:linkname Fn4605 github.com/goccy/spidermonkeywasm2go/p6.Fn4605
-func Fn4605(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4606 github.com/goccy/spidermonkeywasm2go/p3.Fn4606
+func Fn4606(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
 
-//go:linkname Fn4606 github.com/goccy/spidermonkeywasm2go/p6.Fn4606
-func Fn4606(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4607 github.com/goccy/spidermonkeywasm2go/p4.Fn4607
+func Fn4607(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
 
-//go:linkname Fn4607 github.com/goccy/spidermonkeywasm2go/p6.Fn4607
-func Fn4607(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4630 github.com/goccy/spidermonkeywasm2go/p5.Fn4630
+func Fn4630(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
 
-//go:linkname Fn4608 github.com/goccy/spidermonkeywasm2go/p6.Fn4608
-func Fn4608(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4633 github.com/goccy/spidermonkeywasm2go/p6.Fn4633
+func Fn4633(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4609 github.com/goccy/spidermonkeywasm2go/p6.Fn4609
-func Fn4609(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4634 github.com/goccy/spidermonkeywasm2go/p6.Fn4634
+func Fn4634(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4610 github.com/goccy/spidermonkeywasm2go/p6.Fn4610
-func Fn4610(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4635 github.com/goccy/spidermonkeywasm2go/p6.Fn4635
+func Fn4635(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4616 github.com/goccy/spidermonkeywasm2go/p4.Fn4616
-func Fn4616(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4636 github.com/goccy/spidermonkeywasm2go/p5.Fn4636
+func Fn4636(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4684 github.com/goccy/spidermonkeywasm2go/p0.Fn4684
-func Fn4684(m *base.Module, l0 int32)
+//go:linkname Fn4637 github.com/goccy/spidermonkeywasm2go/p6.Fn4637
+func Fn4637(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4689 github.com/goccy/spidermonkeywasm2go/p0.Fn4689
-func Fn4689(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn4638 github.com/goccy/spidermonkeywasm2go/p6.Fn4638
+func Fn4638(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4700 github.com/goccy/spidermonkeywasm2go/p0.Fn4700
-func Fn4700(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn4639 github.com/goccy/spidermonkeywasm2go/p6.Fn4639
+func Fn4639(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4703 github.com/goccy/spidermonkeywasm2go/p0.Fn4703
-func Fn4703(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn4640 github.com/goccy/spidermonkeywasm2go/p6.Fn4640
+func Fn4640(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4803 github.com/goccy/spidermonkeywasm2go/p5.Fn4803
-func Fn4803(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4641 github.com/goccy/spidermonkeywasm2go/p6.Fn4641
+func Fn4641(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4808 github.com/goccy/spidermonkeywasm2go/p0.Fn4808
-func Fn4808(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4642 github.com/goccy/spidermonkeywasm2go/p6.Fn4642
+func Fn4642(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4817 github.com/goccy/spidermonkeywasm2go/p6.Fn4817
-func Fn4817(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname Fn4643 github.com/goccy/spidermonkeywasm2go/p6.Fn4643
+func Fn4643(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4825 github.com/goccy/spidermonkeywasm2go/p7.Fn4825
-func Fn4825(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn4644 github.com/goccy/spidermonkeywasm2go/p6.Fn4644
+func Fn4644(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4826 github.com/goccy/spidermonkeywasm2go/p6.Fn4826
-func Fn4826(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4650 github.com/goccy/spidermonkeywasm2go/p4.Fn4650
+func Fn4650(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn4827 github.com/goccy/spidermonkeywasm2go/p0.Fn4827
-func Fn4827(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4718 github.com/goccy/spidermonkeywasm2go/p0.Fn4718
+func Fn4718(m *base.Module, l0 int32)
 
-//go:linkname Fn4830 github.com/goccy/spidermonkeywasm2go/p7.Fn4830
-func Fn4830(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn4723 github.com/goccy/spidermonkeywasm2go/p0.Fn4723
+func Fn4723(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn4877 github.com/goccy/spidermonkeywasm2go/p0.Fn4877
-func Fn4877(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn4734 github.com/goccy/spidermonkeywasm2go/p0.Fn4734
+func Fn4734(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn5067 github.com/goccy/spidermonkeywasm2go/p0.Fn5067
-func Fn5067(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname Fn4737 github.com/goccy/spidermonkeywasm2go/p0.Fn4737
+func Fn4737(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn5137 github.com/goccy/spidermonkeywasm2go/p6.Fn5137
-func Fn5137(m *base.Module, l0 int32) int32
+//go:linkname Fn4837 github.com/goccy/spidermonkeywasm2go/p5.Fn4837
+func Fn4837(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5139 github.com/goccy/spidermonkeywasm2go/p0.Fn5139
-func Fn5139(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn4839 github.com/goccy/spidermonkeywasm2go/p6.Fn4839
+func Fn4839(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn5140 github.com/goccy/spidermonkeywasm2go/p0.Fn5140
-func Fn5140(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn4840 github.com/goccy/spidermonkeywasm2go/p6.Fn4840
+func Fn4840(m *base.Module, l0 int32)
 
-//go:linkname Fn5150 github.com/goccy/spidermonkeywasm2go/p6.Fn5150
-func Fn5150(m *base.Module, l0 int32) int32
+//go:linkname Fn4842 github.com/goccy/spidermonkeywasm2go/p0.Fn4842
+func Fn4842(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5151 github.com/goccy/spidermonkeywasm2go/p3.Fn5151
-func Fn5151(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4851 github.com/goccy/spidermonkeywasm2go/p6.Fn4851
+func Fn4851(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
 
-//go:linkname Fn5152 github.com/goccy/spidermonkeywasm2go/p5.Fn5152
-func Fn5152(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn4859 github.com/goccy/spidermonkeywasm2go/p7.Fn4859
+func Fn4859(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn5153 github.com/goccy/spidermonkeywasm2go/p0.Fn5153
-func Fn5153(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4860 github.com/goccy/spidermonkeywasm2go/p6.Fn4860
+func Fn4860(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5154 github.com/goccy/spidermonkeywasm2go/p4.Fn5154
-func Fn5154(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4861 github.com/goccy/spidermonkeywasm2go/p0.Fn4861
+func Fn4861(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5155 github.com/goccy/spidermonkeywasm2go/p0.Fn5155
-func Fn5155(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn4864 github.com/goccy/spidermonkeywasm2go/p7.Fn4864
+func Fn4864(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn5156 github.com/goccy/spidermonkeywasm2go/p7.Fn5156
-func Fn5156(m *base.Module, l0 int32)
+//go:linkname Fn4904 github.com/goccy/spidermonkeywasm2go/p0.Fn4904
+func Fn4904(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn5158 github.com/goccy/spidermonkeywasm2go/p3.Fn5158
-func Fn5158(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn4911 github.com/goccy/spidermonkeywasm2go/p0.Fn4911
+func Fn4911(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn5159 github.com/goccy/spidermonkeywasm2go/p7.Fn5159
-func Fn5159(m *base.Module, l0 int32)
+//go:linkname Fn4947 github.com/goccy/spidermonkeywasm2go/p5.Fn4947
+func Fn4947(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn5160 github.com/goccy/spidermonkeywasm2go/p6.Fn5160
-func Fn5160(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn4950 github.com/goccy/spidermonkeywasm2go/p0.Fn4950
+func Fn4950(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5165 github.com/goccy/spidermonkeywasm2go/p0.Fn5165
-func Fn5165(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn5101 github.com/goccy/spidermonkeywasm2go/p0.Fn5101
+func Fn5101(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn5278 github.com/goccy/spidermonkeywasm2go/p5.Fn5278
-func Fn5278(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn5171 github.com/goccy/spidermonkeywasm2go/p6.Fn5171
+func Fn5171(m *base.Module, l0 int32) int32
 
-//go:linkname Fn5286 github.com/goccy/spidermonkeywasm2go/p0.Fn5286
-func Fn5286(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn5173 github.com/goccy/spidermonkeywasm2go/p0.Fn5173
+func Fn5173(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn5288 github.com/goccy/spidermonkeywasm2go/p5.Fn5288
-func Fn5288(m *base.Module, l0 int32)
+//go:linkname Fn5174 github.com/goccy/spidermonkeywasm2go/p0.Fn5174
+func Fn5174(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn5289 github.com/goccy/spidermonkeywasm2go/p0.Fn5289
-func Fn5289(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn5184 github.com/goccy/spidermonkeywasm2go/p6.Fn5184
+func Fn5184(m *base.Module, l0 int32) int32
 
-//go:linkname Fn5335 github.com/goccy/spidermonkeywasm2go/p6.Fn5335
-func Fn5335(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn5185 github.com/goccy/spidermonkeywasm2go/p3.Fn5185
+func Fn5185(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5341 github.com/goccy/spidermonkeywasm2go/p6.Fn5341
-func Fn5341(m *base.Module, l0 int32) int32
+//go:linkname Fn5186 github.com/goccy/spidermonkeywasm2go/p5.Fn5186
+func Fn5186(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn5349 github.com/goccy/spidermonkeywasm2go/p4.Fn5349
-func Fn5349(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn5187 github.com/goccy/spidermonkeywasm2go/p0.Fn5187
+func Fn5187(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5357 github.com/goccy/spidermonkeywasm2go/p6.Fn5357
-func Fn5357(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn5188 github.com/goccy/spidermonkeywasm2go/p4.Fn5188
+func Fn5188(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5358 github.com/goccy/spidermonkeywasm2go/p3.Fn5358
-func Fn5358(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn5189 github.com/goccy/spidermonkeywasm2go/p0.Fn5189
+func Fn5189(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn5366 github.com/goccy/spidermonkeywasm2go/p6.Fn5366
-func Fn5366(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn5190 github.com/goccy/spidermonkeywasm2go/p7.Fn5190
+func Fn5190(m *base.Module, l0 int32)
 
-//go:linkname Fn5389 github.com/goccy/spidermonkeywasm2go/p6.Fn5389
-func Fn5389(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn5193 github.com/goccy/spidermonkeywasm2go/p3.Fn5193
+func Fn5193(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5403 github.com/goccy/spidermonkeywasm2go/p1.Fn5403
-func Fn5403(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname Fn5194 github.com/goccy/spidermonkeywasm2go/p7.Fn5194
+func Fn5194(m *base.Module, l0 int32)
 
-//go:linkname Fn5405 github.com/goccy/spidermonkeywasm2go/p7.Fn5405
-func Fn5405(m *base.Module, l0 int32) int32
+//go:linkname Fn5195 github.com/goccy/spidermonkeywasm2go/p6.Fn5195
+func Fn5195(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn5406 github.com/goccy/spidermonkeywasm2go/p5.Fn5406
-func Fn5406(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn5200 github.com/goccy/spidermonkeywasm2go/p0.Fn5200
+func Fn5200(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5408 github.com/goccy/spidermonkeywasm2go/p6.Fn5408
-func Fn5408(m *base.Module, l0 int32) int32
+//go:linkname Fn5313 github.com/goccy/spidermonkeywasm2go/p5.Fn5313
+func Fn5313(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn5415 github.com/goccy/spidermonkeywasm2go/p6.Fn5415
-func Fn5415(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn5321 github.com/goccy/spidermonkeywasm2go/p0.Fn5321
+func Fn5321(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5418 github.com/goccy/spidermonkeywasm2go/p3.Fn5418
-func Fn5418(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname Fn5323 github.com/goccy/spidermonkeywasm2go/p5.Fn5323
+func Fn5323(m *base.Module, l0 int32)
 
-//go:linkname Fn5420 github.com/goccy/spidermonkeywasm2go/p7.Fn5420
-func Fn5420(m *base.Module, l0 int32)
+//go:linkname Fn5324 github.com/goccy/spidermonkeywasm2go/p0.Fn5324
+func Fn5324(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn5423 github.com/goccy/spidermonkeywasm2go/p5.Fn5423
-func Fn5423(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn5364 github.com/goccy/spidermonkeywasm2go/p0.Fn5364
+func Fn5364(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+
+//go:linkname Fn5370 github.com/goccy/spidermonkeywasm2go/p6.Fn5370
+func Fn5370(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn5376 github.com/goccy/spidermonkeywasm2go/p6.Fn5376
+func Fn5376(m *base.Module, l0 int32) int32
+
+//go:linkname Fn5384 github.com/goccy/spidermonkeywasm2go/p4.Fn5384
+func Fn5384(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn5392 github.com/goccy/spidermonkeywasm2go/p6.Fn5392
+func Fn5392(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn5393 github.com/goccy/spidermonkeywasm2go/p3.Fn5393
+func Fn5393(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn5400 github.com/goccy/spidermonkeywasm2go/p4.Fn5400
+func Fn5400(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn5401 github.com/goccy/spidermonkeywasm2go/p6.Fn5401
+func Fn5401(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
 //go:linkname Fn5424 github.com/goccy/spidermonkeywasm2go/p6.Fn5424
 func Fn5424(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5425 github.com/goccy/spidermonkeywasm2go/p0.Fn5425
-func Fn5425(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn5438 github.com/goccy/spidermonkeywasm2go/p1.Fn5438
+func Fn5438(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn5431 github.com/goccy/spidermonkeywasm2go/p6.Fn5431
-func Fn5431(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn5440 github.com/goccy/spidermonkeywasm2go/p7.Fn5440
+func Fn5440(m *base.Module, l0 int32) int32
 
-//go:linkname Fn5434 github.com/goccy/spidermonkeywasm2go/p6.Fn5434
-func Fn5434(m *base.Module, l0 int32) int32
-
-//go:linkname Fn5436 github.com/goccy/spidermonkeywasm2go/p7.Fn5436
-func Fn5436(m *base.Module, l0 int32)
-
-//go:linkname Fn5440 github.com/goccy/spidermonkeywasm2go/p5.Fn5440
-func Fn5440(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn5441 github.com/goccy/spidermonkeywasm2go/p6.Fn5441
+//go:linkname Fn5441 github.com/goccy/spidermonkeywasm2go/p5.Fn5441
 func Fn5441(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn5510 github.com/goccy/spidermonkeywasm2go/p0.Fn5510
-func Fn5510(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn5443 github.com/goccy/spidermonkeywasm2go/p6.Fn5443
+func Fn5443(m *base.Module, l0 int32) int32
 
-//go:linkname Fn5537 github.com/goccy/spidermonkeywasm2go/p0.Fn5537
-func Fn5537(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn5450 github.com/goccy/spidermonkeywasm2go/p6.Fn5450
+func Fn5450(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5569 github.com/goccy/spidermonkeywasm2go/p6.Fn5569
-func Fn5569(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn5453 github.com/goccy/spidermonkeywasm2go/p3.Fn5453
+func Fn5453(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn5570 github.com/goccy/spidermonkeywasm2go/p7.Fn5570
-func Fn5570(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn5455 github.com/goccy/spidermonkeywasm2go/p7.Fn5455
+func Fn5455(m *base.Module, l0 int32)
 
-//go:linkname Fn5575 github.com/goccy/spidermonkeywasm2go/p4.Fn5575
-func Fn5575(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn5458 github.com/goccy/spidermonkeywasm2go/p5.Fn5458
+func Fn5458(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn5577 github.com/goccy/spidermonkeywasm2go/p0.Fn5577
-func Fn5577(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn5459 github.com/goccy/spidermonkeywasm2go/p6.Fn5459
+func Fn5459(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5589 github.com/goccy/spidermonkeywasm2go/p4.Fn5589
-func Fn5589(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn5460 github.com/goccy/spidermonkeywasm2go/p0.Fn5460
+func Fn5460(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn5607 github.com/goccy/spidermonkeywasm2go/p5.Fn5607
-func Fn5607(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn5466 github.com/goccy/spidermonkeywasm2go/p6.Fn5466
+func Fn5466(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5608 github.com/goccy/spidermonkeywasm2go/p6.Fn5608
-func Fn5608(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn5469 github.com/goccy/spidermonkeywasm2go/p6.Fn5469
+func Fn5469(m *base.Module, l0 int32) int32
 
-//go:linkname Fn5628 github.com/goccy/spidermonkeywasm2go/p4.Fn5628
-func Fn5628(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn5471 github.com/goccy/spidermonkeywasm2go/p7.Fn5471
+func Fn5471(m *base.Module, l0 int32)
 
-//go:linkname Fn5629 github.com/goccy/spidermonkeywasm2go/p4.Fn5629
-func Fn5629(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn5475 github.com/goccy/spidermonkeywasm2go/p6.Fn5475
+func Fn5475(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5630 github.com/goccy/spidermonkeywasm2go/p6.Fn5630
-func Fn5630(m *base.Module, l0 int32, l1 int64)
+//go:linkname Fn5476 github.com/goccy/spidermonkeywasm2go/p6.Fn5476
+func Fn5476(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn5631 github.com/goccy/spidermonkeywasm2go/p6.Fn5631
-func Fn5631(m *base.Module, l0 int32, l1 int64)
+//go:linkname Fn5545 github.com/goccy/spidermonkeywasm2go/p0.Fn5545
+func Fn5545(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn5637 github.com/goccy/spidermonkeywasm2go/p5.Fn5637
-func Fn5637(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn5572 github.com/goccy/spidermonkeywasm2go/p0.Fn5572
+func Fn5572(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn5651 github.com/goccy/spidermonkeywasm2go/p7.Fn5651
-func Fn5651(m *base.Module, l0 float64) int32
+//go:linkname Fn5604 github.com/goccy/spidermonkeywasm2go/p6.Fn5604
+func Fn5604(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5657 github.com/goccy/spidermonkeywasm2go/p7.Fn5657
-func Fn5657(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn5605 github.com/goccy/spidermonkeywasm2go/p7.Fn5605
+func Fn5605(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn5659 github.com/goccy/spidermonkeywasm2go/p5.Fn5659
-func Fn5659(m *base.Module, l0 int32)
+//go:linkname Fn5610 github.com/goccy/spidermonkeywasm2go/p4.Fn5610
+func Fn5610(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn5660 github.com/goccy/spidermonkeywasm2go/p5.Fn5660
-func Fn5660(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn5612 github.com/goccy/spidermonkeywasm2go/p0.Fn5612
+func Fn5612(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5662 github.com/goccy/spidermonkeywasm2go/p7.Fn5662
-func Fn5662(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn5624 github.com/goccy/spidermonkeywasm2go/p4.Fn5624
+func Fn5624(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn5667 github.com/goccy/spidermonkeywasm2go/p7.Fn5667
-func Fn5667(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn5642 github.com/goccy/spidermonkeywasm2go/p5.Fn5642
+func Fn5642(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn5668 github.com/goccy/spidermonkeywasm2go/p6.Fn5668
-func Fn5668(m *base.Module, l0 int32)
+//go:linkname Fn5643 github.com/goccy/spidermonkeywasm2go/p6.Fn5643
+func Fn5643(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn5671 github.com/goccy/spidermonkeywasm2go/p6.Fn5671
-func Fn5671(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn5663 github.com/goccy/spidermonkeywasm2go/p4.Fn5663
+func Fn5663(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn5675 github.com/goccy/spidermonkeywasm2go/p0.Fn5675
-func Fn5675(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn5664 github.com/goccy/spidermonkeywasm2go/p4.Fn5664
+func Fn5664(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn5665 github.com/goccy/spidermonkeywasm2go/p6.Fn5665
+func Fn5665(m *base.Module, l0 int32, l1 int64)
+
+//go:linkname Fn5666 github.com/goccy/spidermonkeywasm2go/p6.Fn5666
+func Fn5666(m *base.Module, l0 int32, l1 int64)
+
+//go:linkname Fn5672 github.com/goccy/spidermonkeywasm2go/p5.Fn5672
+func Fn5672(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn5686 github.com/goccy/spidermonkeywasm2go/p7.Fn5686
+func Fn5686(m *base.Module, l0 float64) int32
+
+//go:linkname Fn5692 github.com/goccy/spidermonkeywasm2go/p7.Fn5692
+func Fn5692(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn5694 github.com/goccy/spidermonkeywasm2go/p5.Fn5694
+func Fn5694(m *base.Module, l0 int32)
 
 //go:linkname Fn5695 github.com/goccy/spidermonkeywasm2go/p5.Fn5695
 func Fn5695(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn5700 github.com/goccy/spidermonkeywasm2go/p5.Fn5700
-func Fn5700(m *base.Module, l0 int32)
+//go:linkname Fn5697 github.com/goccy/spidermonkeywasm2go/p7.Fn5697
+func Fn5697(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn5704 github.com/goccy/spidermonkeywasm2go/p7.Fn5704
-func Fn5704(m *base.Module, l0 int32)
+//go:linkname Fn5702 github.com/goccy/spidermonkeywasm2go/p7.Fn5702
+func Fn5702(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname Fn5703 github.com/goccy/spidermonkeywasm2go/p6.Fn5703
+func Fn5703(m *base.Module, l0 int32)
 
 //go:linkname Fn5706 github.com/goccy/spidermonkeywasm2go/p6.Fn5706
-func Fn5706(m *base.Module, l0 int32)
+func Fn5706(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn5708 github.com/goccy/spidermonkeywasm2go/p7.Fn5708
-func Fn5708(m *base.Module, l0 int32) int32
+//go:linkname Fn5710 github.com/goccy/spidermonkeywasm2go/p0.Fn5710
+func Fn5710(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn5720 github.com/goccy/spidermonkeywasm2go/p5.Fn5720
-func Fn5720(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn5730 github.com/goccy/spidermonkeywasm2go/p5.Fn5730
+func Fn5730(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn5734 github.com/goccy/spidermonkeywasm2go/p7.Fn5734
-func Fn5734(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn5735 github.com/goccy/spidermonkeywasm2go/p6.Fn5735
-func Fn5735(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn5735 github.com/goccy/spidermonkeywasm2go/p5.Fn5735
+func Fn5735(m *base.Module, l0 int32)
 
 //go:linkname Fn5739 github.com/goccy/spidermonkeywasm2go/p7.Fn5739
 func Fn5739(m *base.Module, l0 int32)
 
-//go:linkname Fn5740 github.com/goccy/spidermonkeywasm2go/p7.Fn5740
-func Fn5740(m *base.Module, l0 int32)
-
 //go:linkname Fn5741 github.com/goccy/spidermonkeywasm2go/p6.Fn5741
-func Fn5741(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+func Fn5741(m *base.Module, l0 int32)
 
-//go:linkname Fn5746 github.com/goccy/spidermonkeywasm2go/p6.Fn5746
-func Fn5746(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn5743 github.com/goccy/spidermonkeywasm2go/p7.Fn5743
+func Fn5743(m *base.Module, l0 int32) int32
 
-//go:linkname Fn5747 github.com/goccy/spidermonkeywasm2go/p6.Fn5747
-func Fn5747(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn5749 github.com/goccy/spidermonkeywasm2go/p4.Fn5749
+func Fn5749(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn5748 github.com/goccy/spidermonkeywasm2go/p6.Fn5748
-func Fn5748(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn5755 github.com/goccy/spidermonkeywasm2go/p5.Fn5755
+func Fn5755(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn5753 github.com/goccy/spidermonkeywasm2go/p6.Fn5753
-func Fn5753(m *base.Module, l0 int32)
+//go:linkname Fn5769 github.com/goccy/spidermonkeywasm2go/p7.Fn5769
+func Fn5769(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5757 github.com/goccy/spidermonkeywasm2go/p6.Fn5757
-func Fn5757(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn5770 github.com/goccy/spidermonkeywasm2go/p6.Fn5770
+func Fn5770(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn5781 github.com/goccy/spidermonkeywasm2go/p5.Fn5781
+//go:linkname Fn5774 github.com/goccy/spidermonkeywasm2go/p7.Fn5774
+func Fn5774(m *base.Module, l0 int32)
+
+//go:linkname Fn5775 github.com/goccy/spidermonkeywasm2go/p7.Fn5775
+func Fn5775(m *base.Module, l0 int32)
+
+//go:linkname Fn5776 github.com/goccy/spidermonkeywasm2go/p6.Fn5776
+func Fn5776(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn5781 github.com/goccy/spidermonkeywasm2go/p6.Fn5781
 func Fn5781(m *base.Module, l0 int32, l1 int32)
 
 //go:linkname Fn5782 github.com/goccy/spidermonkeywasm2go/p6.Fn5782
@@ -1825,1658 +1846,1676 @@ func Fn5782(m *base.Module, l0 int32, l1 int32)
 //go:linkname Fn5783 github.com/goccy/spidermonkeywasm2go/p6.Fn5783
 func Fn5783(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn5784 github.com/goccy/spidermonkeywasm2go/p5.Fn5784
-func Fn5784(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn5788 github.com/goccy/spidermonkeywasm2go/p6.Fn5788
+func Fn5788(m *base.Module, l0 int32)
 
-//go:linkname Fn5785 github.com/goccy/spidermonkeywasm2go/p6.Fn5785
-func Fn5785(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn5792 github.com/goccy/spidermonkeywasm2go/p6.Fn5792
+func Fn5792(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn5849 github.com/goccy/spidermonkeywasm2go/p7.Fn5849
-func Fn5849(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn5816 github.com/goccy/spidermonkeywasm2go/p5.Fn5816
+func Fn5816(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn5852 github.com/goccy/spidermonkeywasm2go/p4.Fn5852
-func Fn5852(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn5817 github.com/goccy/spidermonkeywasm2go/p6.Fn5817
+func Fn5817(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn5858 github.com/goccy/spidermonkeywasm2go/p5.Fn5858
-func Fn5858(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn5818 github.com/goccy/spidermonkeywasm2go/p6.Fn5818
+func Fn5818(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn5859 github.com/goccy/spidermonkeywasm2go/p5.Fn5859
-func Fn5859(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn5819 github.com/goccy/spidermonkeywasm2go/p5.Fn5819
+func Fn5819(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn5860 github.com/goccy/spidermonkeywasm2go/p5.Fn5860
-func Fn5860(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn5820 github.com/goccy/spidermonkeywasm2go/p6.Fn5820
+func Fn5820(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn5861 github.com/goccy/spidermonkeywasm2go/p5.Fn5861
-func Fn5861(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn5884 github.com/goccy/spidermonkeywasm2go/p7.Fn5884
+func Fn5884(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn5862 github.com/goccy/spidermonkeywasm2go/p5.Fn5862
-func Fn5862(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn5887 github.com/goccy/spidermonkeywasm2go/p4.Fn5887
+func Fn5887(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn5863 github.com/goccy/spidermonkeywasm2go/p6.Fn5863
-func Fn5863(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn5893 github.com/goccy/spidermonkeywasm2go/p5.Fn5893
+func Fn5893(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5864 github.com/goccy/spidermonkeywasm2go/p5.Fn5864
-func Fn5864(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn5894 github.com/goccy/spidermonkeywasm2go/p5.Fn5894
+func Fn5894(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5865 github.com/goccy/spidermonkeywasm2go/p5.Fn5865
-func Fn5865(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn5895 github.com/goccy/spidermonkeywasm2go/p5.Fn5895
+func Fn5895(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5866 github.com/goccy/spidermonkeywasm2go/p5.Fn5866
-func Fn5866(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn5896 github.com/goccy/spidermonkeywasm2go/p5.Fn5896
+func Fn5896(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5869 github.com/goccy/spidermonkeywasm2go/p6.Fn5869
-func Fn5869(m *base.Module, l0 int32)
+//go:linkname Fn5897 github.com/goccy/spidermonkeywasm2go/p5.Fn5897
+func Fn5897(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5891 github.com/goccy/spidermonkeywasm2go/p6.Fn5891
-func Fn5891(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn5898 github.com/goccy/spidermonkeywasm2go/p6.Fn5898
+func Fn5898(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5892 github.com/goccy/spidermonkeywasm2go/p6.Fn5892
-func Fn5892(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn5899 github.com/goccy/spidermonkeywasm2go/p5.Fn5899
+func Fn5899(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5945 github.com/goccy/spidermonkeywasm2go/p4.Fn5945
-func Fn5945(m *base.Module, l0 int32)
+//go:linkname Fn5900 github.com/goccy/spidermonkeywasm2go/p5.Fn5900
+func Fn5900(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5946 github.com/goccy/spidermonkeywasm2go/p7.Fn5946
-func Fn5946(m *base.Module, l0 int32)
+//go:linkname Fn5901 github.com/goccy/spidermonkeywasm2go/p5.Fn5901
+func Fn5901(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn5955 github.com/goccy/spidermonkeywasm2go/p7.Fn5955
-func Fn5955(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn5904 github.com/goccy/spidermonkeywasm2go/p6.Fn5904
+func Fn5904(m *base.Module, l0 int32)
 
-//go:linkname Fn5956 github.com/goccy/spidermonkeywasm2go/p3.Fn5956
-func Fn5956(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn5926 github.com/goccy/spidermonkeywasm2go/p6.Fn5926
+func Fn5926(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn5957 github.com/goccy/spidermonkeywasm2go/p3.Fn5957
-func Fn5957(m *base.Module, l0 int32) int32
+//go:linkname Fn5927 github.com/goccy/spidermonkeywasm2go/p6.Fn5927
+func Fn5927(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn5958 github.com/goccy/spidermonkeywasm2go/p6.Fn5958
-func Fn5958(m *base.Module, l0 int32) int32
+//go:linkname Fn5980 github.com/goccy/spidermonkeywasm2go/p4.Fn5980
+func Fn5980(m *base.Module, l0 int32)
 
-//go:linkname Fn5979 github.com/goccy/spidermonkeywasm2go/p5.Fn5979
-func Fn5979(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn5981 github.com/goccy/spidermonkeywasm2go/p7.Fn5981
+func Fn5981(m *base.Module, l0 int32)
 
-//go:linkname Fn5983 github.com/goccy/spidermonkeywasm2go/p7.Fn5983
-func Fn5983(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn5990 github.com/goccy/spidermonkeywasm2go/p7.Fn5990
+func Fn5990(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn5985 github.com/goccy/spidermonkeywasm2go/p7.Fn5985
-func Fn5985(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn5991 github.com/goccy/spidermonkeywasm2go/p3.Fn5991
+func Fn5991(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn5986 github.com/goccy/spidermonkeywasm2go/p7.Fn5986
-func Fn5986(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn5992 github.com/goccy/spidermonkeywasm2go/p3.Fn5992
+func Fn5992(m *base.Module, l0 int32) int32
 
-//go:linkname Fn6032 github.com/goccy/spidermonkeywasm2go/p6.Fn6032
-func Fn6032(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn5993 github.com/goccy/spidermonkeywasm2go/p6.Fn5993
+func Fn5993(m *base.Module, l0 int32) int32
 
-//go:linkname Fn6033 github.com/goccy/spidermonkeywasm2go/p6.Fn6033
-func Fn6033(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn6014 github.com/goccy/spidermonkeywasm2go/p5.Fn6014
+func Fn6014(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn6034 github.com/goccy/spidermonkeywasm2go/p6.Fn6034
-func Fn6034(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn6018 github.com/goccy/spidermonkeywasm2go/p7.Fn6018
+func Fn6018(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn6035 github.com/goccy/spidermonkeywasm2go/p6.Fn6035
-func Fn6035(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn6020 github.com/goccy/spidermonkeywasm2go/p7.Fn6020
+func Fn6020(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn6036 github.com/goccy/spidermonkeywasm2go/p7.Fn6036
-func Fn6036(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn6021 github.com/goccy/spidermonkeywasm2go/p7.Fn6021
+func Fn6021(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn6037 github.com/goccy/spidermonkeywasm2go/p6.Fn6037
-func Fn6037(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn6067 github.com/goccy/spidermonkeywasm2go/p6.Fn6067
+func Fn6067(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn6038 github.com/goccy/spidermonkeywasm2go/p6.Fn6038
-func Fn6038(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn6068 github.com/goccy/spidermonkeywasm2go/p6.Fn6068
+func Fn6068(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn6039 github.com/goccy/spidermonkeywasm2go/p6.Fn6039
-func Fn6039(m *base.Module, l0 int32) int32
+//go:linkname Fn6069 github.com/goccy/spidermonkeywasm2go/p6.Fn6069
+func Fn6069(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn6040 github.com/goccy/spidermonkeywasm2go/p4.Fn6040
-func Fn6040(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn6070 github.com/goccy/spidermonkeywasm2go/p6.Fn6070
+func Fn6070(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn6041 github.com/goccy/spidermonkeywasm2go/p4.Fn6041
-func Fn6041(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn6071 github.com/goccy/spidermonkeywasm2go/p7.Fn6071
+func Fn6071(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn6043 github.com/goccy/spidermonkeywasm2go/p6.Fn6043
-func Fn6043(m *base.Module, l0 int32)
+//go:linkname Fn6072 github.com/goccy/spidermonkeywasm2go/p6.Fn6072
+func Fn6072(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn6045 github.com/goccy/spidermonkeywasm2go/p5.Fn6045
-func Fn6045(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn6073 github.com/goccy/spidermonkeywasm2go/p6.Fn6073
+func Fn6073(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn6046 github.com/goccy/spidermonkeywasm2go/p5.Fn6046
-func Fn6046(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn6074 github.com/goccy/spidermonkeywasm2go/p6.Fn6074
+func Fn6074(m *base.Module, l0 int32) int32
 
-//go:linkname Fn6047 github.com/goccy/spidermonkeywasm2go/p4.Fn6047
-func Fn6047(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn6075 github.com/goccy/spidermonkeywasm2go/p4.Fn6075
+func Fn6075(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn6048 github.com/goccy/spidermonkeywasm2go/p5.Fn6048
-func Fn6048(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn6076 github.com/goccy/spidermonkeywasm2go/p4.Fn6076
+func Fn6076(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn6058 github.com/goccy/spidermonkeywasm2go/p7.Fn6058
-func Fn6058(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn6078 github.com/goccy/spidermonkeywasm2go/p6.Fn6078
+func Fn6078(m *base.Module, l0 int32)
 
-//go:linkname Fn6061 github.com/goccy/spidermonkeywasm2go/p3.Fn6061
-func Fn6061(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn6080 github.com/goccy/spidermonkeywasm2go/p5.Fn6080
+func Fn6080(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn6062 github.com/goccy/spidermonkeywasm2go/p7.Fn6062
-func Fn6062(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn6081 github.com/goccy/spidermonkeywasm2go/p5.Fn6081
+func Fn6081(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn6079 github.com/goccy/spidermonkeywasm2go/p6.Fn6079
-func Fn6079(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn6082 github.com/goccy/spidermonkeywasm2go/p4.Fn6082
+func Fn6082(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn6094 github.com/goccy/spidermonkeywasm2go/p7.Fn6094
-func Fn6094(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn6083 github.com/goccy/spidermonkeywasm2go/p5.Fn6083
+func Fn6083(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn6104 github.com/goccy/spidermonkeywasm2go/p5.Fn6104
-func Fn6104(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn6093 github.com/goccy/spidermonkeywasm2go/p7.Fn6093
+func Fn6093(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn6106 github.com/goccy/spidermonkeywasm2go/p7.Fn6106
-func Fn6106(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn6096 github.com/goccy/spidermonkeywasm2go/p3.Fn6096
+func Fn6096(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn6108 github.com/goccy/spidermonkeywasm2go/p7.Fn6108
-func Fn6108(m *base.Module)
+//go:linkname Fn6097 github.com/goccy/spidermonkeywasm2go/p7.Fn6097
+func Fn6097(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn6109 github.com/goccy/spidermonkeywasm2go/p7.Fn6109
-func Fn6109(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn6114 github.com/goccy/spidermonkeywasm2go/p6.Fn6114
+func Fn6114(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn6110 github.com/goccy/spidermonkeywasm2go/p6.Fn6110
-func Fn6110(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn6129 github.com/goccy/spidermonkeywasm2go/p7.Fn6129
+func Fn6129(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn6111 github.com/goccy/spidermonkeywasm2go/p6.Fn6111
-func Fn6111(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn6139 github.com/goccy/spidermonkeywasm2go/p5.Fn6139
+func Fn6139(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn6112 github.com/goccy/spidermonkeywasm2go/p6.Fn6112
-func Fn6112(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn6141 github.com/goccy/spidermonkeywasm2go/p7.Fn6141
+func Fn6141(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn6118 github.com/goccy/spidermonkeywasm2go/p4.Fn6118
-func Fn6118(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname Fn6143 github.com/goccy/spidermonkeywasm2go/p7.Fn6143
+func Fn6143(m *base.Module)
 
-//go:linkname Fn6119 github.com/goccy/spidermonkeywasm2go/p6.Fn6119
-func Fn6119(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn6144 github.com/goccy/spidermonkeywasm2go/p7.Fn6144
+func Fn6144(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn6121 github.com/goccy/spidermonkeywasm2go/p5.Fn6121
-func Fn6121(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32)
+//go:linkname Fn6145 github.com/goccy/spidermonkeywasm2go/p6.Fn6145
+func Fn6145(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn6122 github.com/goccy/spidermonkeywasm2go/p7.Fn6122
-func Fn6122(m *base.Module)
+//go:linkname Fn6146 github.com/goccy/spidermonkeywasm2go/p6.Fn6146
+func Fn6146(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn6127 github.com/goccy/spidermonkeywasm2go/p7.Fn6127
-func Fn6127(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn6147 github.com/goccy/spidermonkeywasm2go/p6.Fn6147
+func Fn6147(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn6169 github.com/goccy/spidermonkeywasm2go/p5.Fn6169
-func Fn6169(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn6153 github.com/goccy/spidermonkeywasm2go/p4.Fn6153
+func Fn6153(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
 
-//go:linkname Fn6189 github.com/goccy/spidermonkeywasm2go/p6.Fn6189
-func Fn6189(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn6154 github.com/goccy/spidermonkeywasm2go/p6.Fn6154
+func Fn6154(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn6191 github.com/goccy/spidermonkeywasm2go/p6.Fn6191
-func Fn6191(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn6156 github.com/goccy/spidermonkeywasm2go/p5.Fn6156
+func Fn6156(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32)
 
-//go:linkname Fn6194 github.com/goccy/spidermonkeywasm2go/p6.Fn6194
-func Fn6194(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn6157 github.com/goccy/spidermonkeywasm2go/p7.Fn6157
+func Fn6157(m *base.Module)
 
-//go:linkname Fn6195 github.com/goccy/spidermonkeywasm2go/p6.Fn6195
-func Fn6195(m *base.Module, l0 int32) int32
+//go:linkname Fn6162 github.com/goccy/spidermonkeywasm2go/p7.Fn6162
+func Fn6162(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn6196 github.com/goccy/spidermonkeywasm2go/p6.Fn6196
-func Fn6196(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn6197 github.com/goccy/spidermonkeywasm2go/p5.Fn6197
-func Fn6197(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
-
-//go:linkname Fn6198 github.com/goccy/spidermonkeywasm2go/p6.Fn6198
-func Fn6198(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
-
-//go:linkname Fn6199 github.com/goccy/spidermonkeywasm2go/p6.Fn6199
-func Fn6199(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
-
-//go:linkname Fn6201 github.com/goccy/spidermonkeywasm2go/p7.Fn6201
-func Fn6201(m *base.Module, l0 int32, l1 int32, l2 int32)
-
-//go:linkname Fn6204 github.com/goccy/spidermonkeywasm2go/p6.Fn6204
+//go:linkname Fn6204 github.com/goccy/spidermonkeywasm2go/p5.Fn6204
 func Fn6204(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn6212 github.com/goccy/spidermonkeywasm2go/p6.Fn6212
-func Fn6212(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
 //go:linkname Fn6224 github.com/goccy/spidermonkeywasm2go/p6.Fn6224
 func Fn6224(m *base.Module, l0 int32, l1 int32) int32
 
+//go:linkname Fn6226 github.com/goccy/spidermonkeywasm2go/p6.Fn6226
+func Fn6226(m *base.Module, l0 int32, l1 int32)
+
 //go:linkname Fn6229 github.com/goccy/spidermonkeywasm2go/p6.Fn6229
-func Fn6229(m *base.Module, l0 int32) int32
+func Fn6229(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn6230 github.com/goccy/spidermonkeywasm2go/p5.Fn6230
-func Fn6230(m *base.Module, l0 int32)
+//go:linkname Fn6230 github.com/goccy/spidermonkeywasm2go/p6.Fn6230
+func Fn6230(m *base.Module, l0 int32) int32
 
-//go:linkname Fn6231 github.com/goccy/spidermonkeywasm2go/p5.Fn6231
-func Fn6231(m *base.Module, l0 int32)
+//go:linkname Fn6231 github.com/goccy/spidermonkeywasm2go/p6.Fn6231
+func Fn6231(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn6232 github.com/goccy/spidermonkeywasm2go/p6.Fn6232
-func Fn6232(m *base.Module, l0 int32) int32
+//go:linkname Fn6232 github.com/goccy/spidermonkeywasm2go/p5.Fn6232
+func Fn6232(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
 //go:linkname Fn6233 github.com/goccy/spidermonkeywasm2go/p6.Fn6233
-func Fn6233(m *base.Module, l0 int32, l1 int32)
+func Fn6233(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn6236 github.com/goccy/spidermonkeywasm2go/p3.Fn6236
-func Fn6236(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname Fn6234 github.com/goccy/spidermonkeywasm2go/p6.Fn6234
+func Fn6234(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn6237 github.com/goccy/spidermonkeywasm2go/p6.Fn6237
-func Fn6237(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn6236 github.com/goccy/spidermonkeywasm2go/p6.Fn6236
+func Fn6236(m *base.Module, l0 int32, l1 int32, l2 int32)
 
 //go:linkname Fn6239 github.com/goccy/spidermonkeywasm2go/p6.Fn6239
 func Fn6239(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn6240 github.com/goccy/spidermonkeywasm2go/p7.Fn6240
-func Fn6240(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn6242 github.com/goccy/spidermonkeywasm2go/p7.Fn6242
-func Fn6242(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn6243 github.com/goccy/spidermonkeywasm2go/p6.Fn6243
-func Fn6243(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn6245 github.com/goccy/spidermonkeywasm2go/p5.Fn6245
-func Fn6245(m *base.Module, l0 int32)
-
-//go:linkname Fn6246 github.com/goccy/spidermonkeywasm2go/p4.Fn6246
-func Fn6246(m *base.Module, l0 int32, l1 int32)
-
 //go:linkname Fn6247 github.com/goccy/spidermonkeywasm2go/p6.Fn6247
-func Fn6247(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+func Fn6247(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn6249 github.com/goccy/spidermonkeywasm2go/p6.Fn6249
-func Fn6249(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname Fn6259 github.com/goccy/spidermonkeywasm2go/p6.Fn6259
+func Fn6259(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn6250 github.com/goccy/spidermonkeywasm2go/p5.Fn6250
-func Fn6250(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn6264 github.com/goccy/spidermonkeywasm2go/p6.Fn6264
+func Fn6264(m *base.Module, l0 int32) int32
 
-//go:linkname Fn6253 github.com/goccy/spidermonkeywasm2go/p6.Fn6253
-func Fn6253(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn6265 github.com/goccy/spidermonkeywasm2go/p5.Fn6265
+func Fn6265(m *base.Module, l0 int32)
 
-//go:linkname Fn6254 github.com/goccy/spidermonkeywasm2go/p5.Fn6254
-func Fn6254(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname Fn6266 github.com/goccy/spidermonkeywasm2go/p5.Fn6266
+func Fn6266(m *base.Module, l0 int32)
 
-//go:linkname Fn6256 github.com/goccy/spidermonkeywasm2go/p5.Fn6256
-func Fn6256(m *base.Module, l0 int32, l1 int32, l2 int64)
+//go:linkname Fn6267 github.com/goccy/spidermonkeywasm2go/p6.Fn6267
+func Fn6267(m *base.Module, l0 int32) int32
 
-//go:linkname Fn6257 github.com/goccy/spidermonkeywasm2go/p6.Fn6257
-func Fn6257(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn6268 github.com/goccy/spidermonkeywasm2go/p6.Fn6268
+func Fn6268(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn6258 github.com/goccy/spidermonkeywasm2go/p7.Fn6258
-func Fn6258(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn6271 github.com/goccy/spidermonkeywasm2go/p3.Fn6271
+func Fn6271(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn6259 github.com/goccy/spidermonkeywasm2go/p7.Fn6259
-func Fn6259(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn6272 github.com/goccy/spidermonkeywasm2go/p6.Fn6272
+func Fn6272(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn6260 github.com/goccy/spidermonkeywasm2go/p6.Fn6260
-func Fn6260(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn6274 github.com/goccy/spidermonkeywasm2go/p6.Fn6274
+func Fn6274(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn6270 github.com/goccy/spidermonkeywasm2go/p6.Fn6270
-func Fn6270(m *base.Module, l0 int32) int32
+//go:linkname Fn6275 github.com/goccy/spidermonkeywasm2go/p7.Fn6275
+func Fn6275(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn6271 github.com/goccy/spidermonkeywasm2go/p5.Fn6271
-func Fn6271(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn6277 github.com/goccy/spidermonkeywasm2go/p7.Fn6277
+func Fn6277(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn6272 github.com/goccy/spidermonkeywasm2go/p4.Fn6272
-func Fn6272(m *base.Module, l0 int32) int32
+//go:linkname Fn6278 github.com/goccy/spidermonkeywasm2go/p6.Fn6278
+func Fn6278(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn6275 github.com/goccy/spidermonkeywasm2go/p5.Fn6275
-func Fn6275(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn6280 github.com/goccy/spidermonkeywasm2go/p5.Fn6280
+func Fn6280(m *base.Module, l0 int32)
 
-//go:linkname Fn6276 github.com/goccy/spidermonkeywasm2go/p5.Fn6276
-func Fn6276(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn6281 github.com/goccy/spidermonkeywasm2go/p4.Fn6281
+func Fn6281(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn6277 github.com/goccy/spidermonkeywasm2go/p4.Fn6277
-func Fn6277(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname Fn6282 github.com/goccy/spidermonkeywasm2go/p6.Fn6282
+func Fn6282(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn6278 github.com/goccy/spidermonkeywasm2go/p5.Fn6278
-func Fn6278(m *base.Module, l0 int32) int32
+//go:linkname Fn6284 github.com/goccy/spidermonkeywasm2go/p6.Fn6284
+func Fn6284(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
 
-//go:linkname Fn6279 github.com/goccy/spidermonkeywasm2go/p4.Fn6279
-func Fn6279(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn6285 github.com/goccy/spidermonkeywasm2go/p5.Fn6285
+func Fn6285(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn6281 github.com/goccy/spidermonkeywasm2go/p6.Fn6281
-func Fn6281(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname Fn6288 github.com/goccy/spidermonkeywasm2go/p6.Fn6288
+func Fn6288(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn6285 github.com/goccy/spidermonkeywasm2go/p4.Fn6285
-func Fn6285(m *base.Module, l0 int32) int32
+//go:linkname Fn6289 github.com/goccy/spidermonkeywasm2go/p5.Fn6289
+func Fn6289(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
 
-//go:linkname Fn6294 github.com/goccy/spidermonkeywasm2go/p5.Fn6294
-func Fn6294(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn6291 github.com/goccy/spidermonkeywasm2go/p5.Fn6291
+func Fn6291(m *base.Module, l0 int32, l1 int32, l2 int64)
 
-//go:linkname Fn6295 github.com/goccy/spidermonkeywasm2go/p7.Fn6295
-func Fn6295(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn6292 github.com/goccy/spidermonkeywasm2go/p6.Fn6292
+func Fn6292(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn6296 github.com/goccy/spidermonkeywasm2go/p3.Fn6296
-func Fn6296(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn6293 github.com/goccy/spidermonkeywasm2go/p7.Fn6293
+func Fn6293(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn6349 github.com/goccy/spidermonkeywasm2go/p5.Fn6349
-func Fn6349(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn6294 github.com/goccy/spidermonkeywasm2go/p7.Fn6294
+func Fn6294(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn6362 github.com/goccy/spidermonkeywasm2go/p3.Fn6362
-func Fn6362(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn6295 github.com/goccy/spidermonkeywasm2go/p6.Fn6295
+func Fn6295(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn6666 github.com/goccy/spidermonkeywasm2go/p5.Fn6666
-func Fn6666(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn6305 github.com/goccy/spidermonkeywasm2go/p6.Fn6305
+func Fn6305(m *base.Module, l0 int32) int32
 
-//go:linkname Fn6668 github.com/goccy/spidermonkeywasm2go/p7.Fn6668
-func Fn6668(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn6306 github.com/goccy/spidermonkeywasm2go/p5.Fn6306
+func Fn6306(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn6669 github.com/goccy/spidermonkeywasm2go/p6.Fn6669
-func Fn6669(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn6307 github.com/goccy/spidermonkeywasm2go/p4.Fn6307
+func Fn6307(m *base.Module, l0 int32) int32
 
-//go:linkname Fn6670 github.com/goccy/spidermonkeywasm2go/p6.Fn6670
-func Fn6670(m *base.Module, l0 int32) int32
+//go:linkname Fn6310 github.com/goccy/spidermonkeywasm2go/p5.Fn6310
+func Fn6310(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn6688 github.com/goccy/spidermonkeywasm2go/p6.Fn6688
-func Fn6688(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn6311 github.com/goccy/spidermonkeywasm2go/p5.Fn6311
+func Fn6311(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn6689 github.com/goccy/spidermonkeywasm2go/p7.Fn6689
-func Fn6689(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn6312 github.com/goccy/spidermonkeywasm2go/p4.Fn6312
+func Fn6312(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn6695 github.com/goccy/spidermonkeywasm2go/p6.Fn6695
-func Fn6695(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn6313 github.com/goccy/spidermonkeywasm2go/p5.Fn6313
+func Fn6313(m *base.Module, l0 int32) int32
 
-//go:linkname Fn6696 github.com/goccy/spidermonkeywasm2go/p5.Fn6696
-func Fn6696(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn6314 github.com/goccy/spidermonkeywasm2go/p4.Fn6314
+func Fn6314(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn6697 github.com/goccy/spidermonkeywasm2go/p4.Fn6697
-func Fn6697(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn6316 github.com/goccy/spidermonkeywasm2go/p6.Fn6316
+func Fn6316(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
 
-//go:linkname Fn6698 github.com/goccy/spidermonkeywasm2go/p7.Fn6698
-func Fn6698(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn6320 github.com/goccy/spidermonkeywasm2go/p4.Fn6320
+func Fn6320(m *base.Module, l0 int32) int32
 
-//go:linkname Fn6700 github.com/goccy/spidermonkeywasm2go/p6.Fn6700
-func Fn6700(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn6329 github.com/goccy/spidermonkeywasm2go/p5.Fn6329
+func Fn6329(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn6702 github.com/goccy/spidermonkeywasm2go/p6.Fn6702
-func Fn6702(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn6330 github.com/goccy/spidermonkeywasm2go/p7.Fn6330
+func Fn6330(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn6703 github.com/goccy/spidermonkeywasm2go/p6.Fn6703
-func Fn6703(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn6331 github.com/goccy/spidermonkeywasm2go/p3.Fn6331
+func Fn6331(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn6708 github.com/goccy/spidermonkeywasm2go/p4.Fn6708
-func Fn6708(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn6384 github.com/goccy/spidermonkeywasm2go/p5.Fn6384
+func Fn6384(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn6714 github.com/goccy/spidermonkeywasm2go/p5.Fn6714
-func Fn6714(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn6397 github.com/goccy/spidermonkeywasm2go/p3.Fn6397
+func Fn6397(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn6717 github.com/goccy/spidermonkeywasm2go/p7.Fn6717
-func Fn6717(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn6701 github.com/goccy/spidermonkeywasm2go/p5.Fn6701
+func Fn6701(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn6721 github.com/goccy/spidermonkeywasm2go/p6.Fn6721
-func Fn6721(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn6703 github.com/goccy/spidermonkeywasm2go/p7.Fn6703
+func Fn6703(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn6723 github.com/goccy/spidermonkeywasm2go/p5.Fn6723
-func Fn6723(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname Fn6704 github.com/goccy/spidermonkeywasm2go/p6.Fn6704
+func Fn6704(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn6705 github.com/goccy/spidermonkeywasm2go/p6.Fn6705
+func Fn6705(m *base.Module, l0 int32) int32
+
+//go:linkname Fn6723 github.com/goccy/spidermonkeywasm2go/p6.Fn6723
+func Fn6723(m *base.Module, l0 int32, l1 int32)
 
 //go:linkname Fn6724 github.com/goccy/spidermonkeywasm2go/p7.Fn6724
-func Fn6724(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+func Fn6724(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn6725 github.com/goccy/spidermonkeywasm2go/p7.Fn6725
-func Fn6725(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn6730 github.com/goccy/spidermonkeywasm2go/p6.Fn6730
+func Fn6730(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn6728 github.com/goccy/spidermonkeywasm2go/p4.Fn6728
-func Fn6728(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32)
+//go:linkname Fn6731 github.com/goccy/spidermonkeywasm2go/p5.Fn6731
+func Fn6731(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn6729 github.com/goccy/spidermonkeywasm2go/p7.Fn6729
-func Fn6729(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn6732 github.com/goccy/spidermonkeywasm2go/p4.Fn6732
+func Fn6732(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn6731 github.com/goccy/spidermonkeywasm2go/p6.Fn6731
-func Fn6731(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn6732 github.com/goccy/spidermonkeywasm2go/p6.Fn6732
-func Fn6732(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn6733 github.com/goccy/spidermonkeywasm2go/p4.Fn6733
-func Fn6733(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
-
-//go:linkname Fn6734 github.com/goccy/spidermonkeywasm2go/p7.Fn6734
-func Fn6734(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn6733 github.com/goccy/spidermonkeywasm2go/p7.Fn6733
+func Fn6733(m *base.Module, l0 int32, l1 int32, l2 int32)
 
 //go:linkname Fn6735 github.com/goccy/spidermonkeywasm2go/p6.Fn6735
-func Fn6735(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+func Fn6735(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn6739 github.com/goccy/spidermonkeywasm2go/p7.Fn6739
-func Fn6739(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn6737 github.com/goccy/spidermonkeywasm2go/p6.Fn6737
+func Fn6737(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn6762 github.com/goccy/spidermonkeywasm2go/p7.Fn6762
-func Fn6762(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn6738 github.com/goccy/spidermonkeywasm2go/p6.Fn6738
+func Fn6738(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn6743 github.com/goccy/spidermonkeywasm2go/p4.Fn6743
+func Fn6743(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+
+//go:linkname Fn6749 github.com/goccy/spidermonkeywasm2go/p5.Fn6749
+func Fn6749(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname Fn6752 github.com/goccy/spidermonkeywasm2go/p7.Fn6752
+func Fn6752(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname Fn6756 github.com/goccy/spidermonkeywasm2go/p6.Fn6756
+func Fn6756(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname Fn6758 github.com/goccy/spidermonkeywasm2go/p5.Fn6758
+func Fn6758(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+
+//go:linkname Fn6759 github.com/goccy/spidermonkeywasm2go/p7.Fn6759
+func Fn6759(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn6760 github.com/goccy/spidermonkeywasm2go/p7.Fn6760
+func Fn6760(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
 //go:linkname Fn6763 github.com/goccy/spidermonkeywasm2go/p4.Fn6763
-func Fn6763(m *base.Module, l0 int32, l1 int32) int32
+func Fn6763(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32)
 
-//go:linkname Fn6764 github.com/goccy/spidermonkeywasm2go/p6.Fn6764
-func Fn6764(m *base.Module, l0 int32) int32
-
-//go:linkname Fn6765 github.com/goccy/spidermonkeywasm2go/p7.Fn6765
-func Fn6765(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn6764 github.com/goccy/spidermonkeywasm2go/p7.Fn6764
+func Fn6764(m *base.Module, l0 int32, l1 int32) int32
 
 //go:linkname Fn6766 github.com/goccy/spidermonkeywasm2go/p6.Fn6766
-func Fn6766(m *base.Module, l0 int32, l1 int32, l2 int32)
+func Fn6766(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn6775 github.com/goccy/spidermonkeywasm2go/p7.Fn6775
-func Fn6775(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn6767 github.com/goccy/spidermonkeywasm2go/p6.Fn6767
+func Fn6767(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn6816 github.com/goccy/spidermonkeywasm2go/p7.Fn6816
-func Fn6816(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn6768 github.com/goccy/spidermonkeywasm2go/p4.Fn6768
+func Fn6768(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn6820 github.com/goccy/spidermonkeywasm2go/p7.Fn6820
-func Fn6820(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn6769 github.com/goccy/spidermonkeywasm2go/p7.Fn6769
+func Fn6769(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn6821 github.com/goccy/spidermonkeywasm2go/p7.Fn6821
-func Fn6821(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn6770 github.com/goccy/spidermonkeywasm2go/p6.Fn6770
+func Fn6770(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn6822 github.com/goccy/spidermonkeywasm2go/p7.Fn6822
-func Fn6822(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn6774 github.com/goccy/spidermonkeywasm2go/p7.Fn6774
+func Fn6774(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn6823 github.com/goccy/spidermonkeywasm2go/p7.Fn6823
-func Fn6823(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn6797 github.com/goccy/spidermonkeywasm2go/p7.Fn6797
+func Fn6797(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn6824 github.com/goccy/spidermonkeywasm2go/p7.Fn6824
-func Fn6824(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn6798 github.com/goccy/spidermonkeywasm2go/p4.Fn6798
+func Fn6798(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn6825 github.com/goccy/spidermonkeywasm2go/p7.Fn6825
-func Fn6825(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn6799 github.com/goccy/spidermonkeywasm2go/p6.Fn6799
+func Fn6799(m *base.Module, l0 int32) int32
 
-//go:linkname Fn6826 github.com/goccy/spidermonkeywasm2go/p7.Fn6826
-func Fn6826(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn6800 github.com/goccy/spidermonkeywasm2go/p7.Fn6800
+func Fn6800(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn6842 github.com/goccy/spidermonkeywasm2go/p6.Fn6842
-func Fn6842(m *base.Module, l0 int32, l1 int32, l2 int64) int32
+//go:linkname Fn6801 github.com/goccy/spidermonkeywasm2go/p6.Fn6801
+func Fn6801(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn6843 github.com/goccy/spidermonkeywasm2go/p5.Fn6843
-func Fn6843(m *base.Module, l0 int32, l1 int32, l2 int64) int32
-
-//go:linkname Fn6844 github.com/goccy/spidermonkeywasm2go/p7.Fn6844
-func Fn6844(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
-
-//go:linkname Fn6845 github.com/goccy/spidermonkeywasm2go/p6.Fn6845
-func Fn6845(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
-
-//go:linkname Fn6846 github.com/goccy/spidermonkeywasm2go/p5.Fn6846
-func Fn6846(m *base.Module, l0 int32, l1 int64, l2 int32)
-
-//go:linkname Fn6847 github.com/goccy/spidermonkeywasm2go/p7.Fn6847
-func Fn6847(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
-
-//go:linkname Fn6848 github.com/goccy/spidermonkeywasm2go/p7.Fn6848
-func Fn6848(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
-
-//go:linkname Fn6849 github.com/goccy/spidermonkeywasm2go/p7.Fn6849
-func Fn6849(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
-
-//go:linkname Fn6850 github.com/goccy/spidermonkeywasm2go/p5.Fn6850
-func Fn6850(m *base.Module, l0 int32, l1 int32, l2 int64) int32
+//go:linkname Fn6810 github.com/goccy/spidermonkeywasm2go/p7.Fn6810
+func Fn6810(m *base.Module, l0 int32, l1 int32) int32
 
 //go:linkname Fn6851 github.com/goccy/spidermonkeywasm2go/p7.Fn6851
 func Fn6851(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn6863 github.com/goccy/spidermonkeywasm2go/p6.Fn6863
-func Fn6863(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn6855 github.com/goccy/spidermonkeywasm2go/p7.Fn6855
+func Fn6855(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn6864 github.com/goccy/spidermonkeywasm2go/p7.Fn6864
-func Fn6864(m *base.Module, l0 int32, l1 int32, l2 int64)
+//go:linkname Fn6856 github.com/goccy/spidermonkeywasm2go/p7.Fn6856
+func Fn6856(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn6865 github.com/goccy/spidermonkeywasm2go/p6.Fn6865
-func Fn6865(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn6857 github.com/goccy/spidermonkeywasm2go/p7.Fn6857
+func Fn6857(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn6876 github.com/goccy/spidermonkeywasm2go/p4.Fn6876
-func Fn6876(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn6858 github.com/goccy/spidermonkeywasm2go/p7.Fn6858
+func Fn6858(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn6877 github.com/goccy/spidermonkeywasm2go/p5.Fn6877
-func Fn6877(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn6859 github.com/goccy/spidermonkeywasm2go/p7.Fn6859
+func Fn6859(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn6878 github.com/goccy/spidermonkeywasm2go/p4.Fn6878
-func Fn6878(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn6860 github.com/goccy/spidermonkeywasm2go/p7.Fn6860
+func Fn6860(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn6889 github.com/goccy/spidermonkeywasm2go/p6.Fn6889
-func Fn6889(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn6861 github.com/goccy/spidermonkeywasm2go/p7.Fn6861
+func Fn6861(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn6890 github.com/goccy/spidermonkeywasm2go/p6.Fn6890
-func Fn6890(m *base.Module, l0 int32) int32
+//go:linkname Fn6877 github.com/goccy/spidermonkeywasm2go/p6.Fn6877
+func Fn6877(m *base.Module, l0 int32, l1 int32, l2 int64) int32
 
-//go:linkname Fn6899 github.com/goccy/spidermonkeywasm2go/p3.Fn6899
-func Fn6899(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn6878 github.com/goccy/spidermonkeywasm2go/p5.Fn6878
+func Fn6878(m *base.Module, l0 int32, l1 int32, l2 int64) int32
 
-//go:linkname Fn6903 github.com/goccy/spidermonkeywasm2go/p5.Fn6903
-func Fn6903(m *base.Module, l0 int32, l1 int32, l2 int32) int64
+//go:linkname Fn6879 github.com/goccy/spidermonkeywasm2go/p7.Fn6879
+func Fn6879(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn6904 github.com/goccy/spidermonkeywasm2go/p4.Fn6904
-func Fn6904(m *base.Module, l0 int32)
+//go:linkname Fn6880 github.com/goccy/spidermonkeywasm2go/p6.Fn6880
+func Fn6880(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn6920 github.com/goccy/spidermonkeywasm2go/p6.Fn6920
-func Fn6920(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn6881 github.com/goccy/spidermonkeywasm2go/p5.Fn6881
+func Fn6881(m *base.Module, l0 int32, l1 int64, l2 int32)
 
-//go:linkname Fn6921 github.com/goccy/spidermonkeywasm2go/p6.Fn6921
-func Fn6921(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn6882 github.com/goccy/spidermonkeywasm2go/p7.Fn6882
+func Fn6882(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn6922 github.com/goccy/spidermonkeywasm2go/p7.Fn6922
-func Fn6922(m *base.Module, l0 int32) int32
+//go:linkname Fn6883 github.com/goccy/spidermonkeywasm2go/p7.Fn6883
+func Fn6883(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn6923 github.com/goccy/spidermonkeywasm2go/p6.Fn6923
-func Fn6923(m *base.Module, l0 int32) int32
+//go:linkname Fn6884 github.com/goccy/spidermonkeywasm2go/p7.Fn6884
+func Fn6884(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname Fn6885 github.com/goccy/spidermonkeywasm2go/p5.Fn6885
+func Fn6885(m *base.Module, l0 int32, l1 int32, l2 int64) int32
+
+//go:linkname Fn6886 github.com/goccy/spidermonkeywasm2go/p7.Fn6886
+func Fn6886(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn6898 github.com/goccy/spidermonkeywasm2go/p6.Fn6898
+func Fn6898(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname Fn6899 github.com/goccy/spidermonkeywasm2go/p7.Fn6899
+func Fn6899(m *base.Module, l0 int32, l1 int32, l2 int64)
+
+//go:linkname Fn6900 github.com/goccy/spidermonkeywasm2go/p6.Fn6900
+func Fn6900(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn6911 github.com/goccy/spidermonkeywasm2go/p4.Fn6911
+func Fn6911(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn6912 github.com/goccy/spidermonkeywasm2go/p5.Fn6912
+func Fn6912(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn6913 github.com/goccy/spidermonkeywasm2go/p4.Fn6913
+func Fn6913(m *base.Module, l0 int32, l1 int32)
 
 //go:linkname Fn6924 github.com/goccy/spidermonkeywasm2go/p6.Fn6924
-func Fn6924(m *base.Module, l0 int32)
+func Fn6924(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn6926 github.com/goccy/spidermonkeywasm2go/p5.Fn6926
-func Fn6926(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn6925 github.com/goccy/spidermonkeywasm2go/p6.Fn6925
+func Fn6925(m *base.Module, l0 int32) int32
 
-//go:linkname Fn6927 github.com/goccy/spidermonkeywasm2go/p5.Fn6927
-func Fn6927(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn6934 github.com/goccy/spidermonkeywasm2go/p3.Fn6934
+func Fn6934(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn6928 github.com/goccy/spidermonkeywasm2go/p6.Fn6928
-func Fn6928(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn6938 github.com/goccy/spidermonkeywasm2go/p5.Fn6938
+func Fn6938(m *base.Module, l0 int32, l1 int32, l2 int32) int64
 
-//go:linkname Fn6929 github.com/goccy/spidermonkeywasm2go/p6.Fn6929
-func Fn6929(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn6939 github.com/goccy/spidermonkeywasm2go/p4.Fn6939
+func Fn6939(m *base.Module, l0 int32)
 
-//go:linkname Fn6933 github.com/goccy/spidermonkeywasm2go/p6.Fn6933
-func Fn6933(m *base.Module, l0 int32)
+//go:linkname Fn6955 github.com/goccy/spidermonkeywasm2go/p6.Fn6955
+func Fn6955(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn6941 github.com/goccy/spidermonkeywasm2go/p6.Fn6941
-func Fn6941(m *base.Module, l0 int32)
+//go:linkname Fn6956 github.com/goccy/spidermonkeywasm2go/p6.Fn6956
+func Fn6956(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn6943 github.com/goccy/spidermonkeywasm2go/p6.Fn6943
-func Fn6943(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn6957 github.com/goccy/spidermonkeywasm2go/p7.Fn6957
+func Fn6957(m *base.Module, l0 int32) int32
 
-//go:linkname Fn6950 github.com/goccy/spidermonkeywasm2go/p7.Fn6950
-func Fn6950(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn6958 github.com/goccy/spidermonkeywasm2go/p6.Fn6958
+func Fn6958(m *base.Module, l0 int32) int32
 
-//go:linkname Fn6952 github.com/goccy/spidermonkeywasm2go/p0.Fn6952
-func Fn6952(m *base.Module, l0 int32) int32
+//go:linkname Fn6959 github.com/goccy/spidermonkeywasm2go/p6.Fn6959
+func Fn6959(m *base.Module, l0 int32)
 
-//go:linkname Fn6955 github.com/goccy/spidermonkeywasm2go/p0.Fn6955
-func Fn6955(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn6961 github.com/goccy/spidermonkeywasm2go/p5.Fn6961
+func Fn6961(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn6956 github.com/goccy/spidermonkeywasm2go/p0.Fn6956
-func Fn6956(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn6962 github.com/goccy/spidermonkeywasm2go/p5.Fn6962
+func Fn6962(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn6970 github.com/goccy/spidermonkeywasm2go/p7.Fn6970
-func Fn6970(m *base.Module, l0 int32)
+//go:linkname Fn6963 github.com/goccy/spidermonkeywasm2go/p6.Fn6963
+func Fn6963(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn6982 github.com/goccy/spidermonkeywasm2go/p7.Fn6982
-func Fn6982(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn6964 github.com/goccy/spidermonkeywasm2go/p6.Fn6964
+func Fn6964(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn6984 github.com/goccy/spidermonkeywasm2go/p7.Fn6984
-func Fn6984(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn6968 github.com/goccy/spidermonkeywasm2go/p6.Fn6968
+func Fn6968(m *base.Module, l0 int32)
+
+//go:linkname Fn6976 github.com/goccy/spidermonkeywasm2go/p6.Fn6976
+func Fn6976(m *base.Module, l0 int32)
+
+//go:linkname Fn6978 github.com/goccy/spidermonkeywasm2go/p6.Fn6978
+func Fn6978(m *base.Module, l0 int32, l1 int32) int32
 
 //go:linkname Fn6985 github.com/goccy/spidermonkeywasm2go/p7.Fn6985
-func Fn6985(m *base.Module, l0 int32, l1 int32, l2 int32)
+func Fn6985(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn6988 github.com/goccy/spidermonkeywasm2go/p4.Fn6988
-func Fn6988(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn6987 github.com/goccy/spidermonkeywasm2go/p0.Fn6987
+func Fn6987(m *base.Module, l0 int32) int32
 
-//go:linkname Fn6989 github.com/goccy/spidermonkeywasm2go/p4.Fn6989
-func Fn6989(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
-
-//go:linkname Fn6990 github.com/goccy/spidermonkeywasm2go/p6.Fn6990
+//go:linkname Fn6990 github.com/goccy/spidermonkeywasm2go/p0.Fn6990
 func Fn6990(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn6991 github.com/goccy/spidermonkeywasm2go/p7.Fn6991
-func Fn6991(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn6991 github.com/goccy/spidermonkeywasm2go/p0.Fn6991
+func Fn6991(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn7087 github.com/goccy/spidermonkeywasm2go/p6.Fn7087
-func Fn7087(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn7005 github.com/goccy/spidermonkeywasm2go/p7.Fn7005
+func Fn7005(m *base.Module, l0 int32)
 
-//go:linkname Fn7119 github.com/goccy/spidermonkeywasm2go/p6.Fn7119
-func Fn7119(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn7017 github.com/goccy/spidermonkeywasm2go/p7.Fn7017
+func Fn7017(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn7143 github.com/goccy/spidermonkeywasm2go/p6.Fn7143
-func Fn7143(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn7019 github.com/goccy/spidermonkeywasm2go/p7.Fn7019
+func Fn7019(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn7180 github.com/goccy/spidermonkeywasm2go/p3.Fn7180
-func Fn7180(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn7020 github.com/goccy/spidermonkeywasm2go/p7.Fn7020
+func Fn7020(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn7193 github.com/goccy/spidermonkeywasm2go/p6.Fn7193
-func Fn7193(m *base.Module, l0 int32) int32
+//go:linkname Fn7023 github.com/goccy/spidermonkeywasm2go/p4.Fn7023
+func Fn7023(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn7194 github.com/goccy/spidermonkeywasm2go/p5.Fn7194
-func Fn7194(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn7024 github.com/goccy/spidermonkeywasm2go/p4.Fn7024
+func Fn7024(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn7195 github.com/goccy/spidermonkeywasm2go/p5.Fn7195
-func Fn7195(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn7025 github.com/goccy/spidermonkeywasm2go/p6.Fn7025
+func Fn7025(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn7196 github.com/goccy/spidermonkeywasm2go/p4.Fn7196
-func Fn7196(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn7026 github.com/goccy/spidermonkeywasm2go/p7.Fn7026
+func Fn7026(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7197 github.com/goccy/spidermonkeywasm2go/p6.Fn7197
-func Fn7197(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn7122 github.com/goccy/spidermonkeywasm2go/p6.Fn7122
+func Fn7122(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn7365 github.com/goccy/spidermonkeywasm2go/p7.Fn7365
-func Fn7365(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn7154 github.com/goccy/spidermonkeywasm2go/p6.Fn7154
+func Fn7154(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn7371 github.com/goccy/spidermonkeywasm2go/p6.Fn7371
-func Fn7371(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn7178 github.com/goccy/spidermonkeywasm2go/p6.Fn7178
+func Fn7178(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn7379 github.com/goccy/spidermonkeywasm2go/p6.Fn7379
-func Fn7379(m *base.Module, l0 int32)
+//go:linkname Fn7215 github.com/goccy/spidermonkeywasm2go/p3.Fn7215
+func Fn7215(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn7380 github.com/goccy/spidermonkeywasm2go/p6.Fn7380
-func Fn7380(m *base.Module, l0 int32)
+//go:linkname Fn7228 github.com/goccy/spidermonkeywasm2go/p6.Fn7228
+func Fn7228(m *base.Module, l0 int32) int32
 
-//go:linkname Fn7397 github.com/goccy/spidermonkeywasm2go/p5.Fn7397
-func Fn7397(m *base.Module, l0 int32) int32
+//go:linkname Fn7229 github.com/goccy/spidermonkeywasm2go/p5.Fn7229
+func Fn7229(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn7398 github.com/goccy/spidermonkeywasm2go/p4.Fn7398
-func Fn7398(m *base.Module, l0 int32) int32
+//go:linkname Fn7230 github.com/goccy/spidermonkeywasm2go/p5.Fn7230
+func Fn7230(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn7443 github.com/goccy/spidermonkeywasm2go/p3.Fn7443
-func Fn7443(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn7231 github.com/goccy/spidermonkeywasm2go/p4.Fn7231
+func Fn7231(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn7445 github.com/goccy/spidermonkeywasm2go/p5.Fn7445
-func Fn7445(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn7232 github.com/goccy/spidermonkeywasm2go/p6.Fn7232
+func Fn7232(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn7452 github.com/goccy/spidermonkeywasm2go/p4.Fn7452
-func Fn7452(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn7400 github.com/goccy/spidermonkeywasm2go/p7.Fn7400
+func Fn7400(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7455 github.com/goccy/spidermonkeywasm2go/p6.Fn7455
-func Fn7455(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn7406 github.com/goccy/spidermonkeywasm2go/p6.Fn7406
+func Fn7406(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn7479 github.com/goccy/spidermonkeywasm2go/p7.Fn7479
-func Fn7479(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn7414 github.com/goccy/spidermonkeywasm2go/p6.Fn7414
+func Fn7414(m *base.Module, l0 int32)
 
-//go:linkname Fn7491 github.com/goccy/spidermonkeywasm2go/p6.Fn7491
-func Fn7491(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn7415 github.com/goccy/spidermonkeywasm2go/p6.Fn7415
+func Fn7415(m *base.Module, l0 int32)
 
-//go:linkname Fn7497 github.com/goccy/spidermonkeywasm2go/p3.Fn7497
-func Fn7497(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname Fn7432 github.com/goccy/spidermonkeywasm2go/p5.Fn7432
+func Fn7432(m *base.Module, l0 int32) int32
 
-//go:linkname Fn7504 github.com/goccy/spidermonkeywasm2go/p3.Fn7504
-func Fn7504(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn7433 github.com/goccy/spidermonkeywasm2go/p4.Fn7433
+func Fn7433(m *base.Module, l0 int32) int32
 
-//go:linkname Fn7509 github.com/goccy/spidermonkeywasm2go/p6.Fn7509
-func Fn7509(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn7478 github.com/goccy/spidermonkeywasm2go/p3.Fn7478
+func Fn7478(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn7698 github.com/goccy/spidermonkeywasm2go/p6.Fn7698
-func Fn7698(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn7480 github.com/goccy/spidermonkeywasm2go/p5.Fn7480
+func Fn7480(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn7941 github.com/goccy/spidermonkeywasm2go/p7.Fn7941
-func Fn7941(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn7487 github.com/goccy/spidermonkeywasm2go/p4.Fn7487
+func Fn7487(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn7943 github.com/goccy/spidermonkeywasm2go/p7.Fn7943
-func Fn7943(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn7490 github.com/goccy/spidermonkeywasm2go/p6.Fn7490
+func Fn7490(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn7947 github.com/goccy/spidermonkeywasm2go/p5.Fn7947
-func Fn7947(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn7514 github.com/goccy/spidermonkeywasm2go/p7.Fn7514
+func Fn7514(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn7948 github.com/goccy/spidermonkeywasm2go/p6.Fn7948
-func Fn7948(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn7526 github.com/goccy/spidermonkeywasm2go/p6.Fn7526
+func Fn7526(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7950 github.com/goccy/spidermonkeywasm2go/p5.Fn7950
-func Fn7950(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn7532 github.com/goccy/spidermonkeywasm2go/p3.Fn7532
+func Fn7532(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn7951 github.com/goccy/spidermonkeywasm2go/p6.Fn7951
-func Fn7951(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn7539 github.com/goccy/spidermonkeywasm2go/p3.Fn7539
+func Fn7539(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn7956 github.com/goccy/spidermonkeywasm2go/p6.Fn7956
-func Fn7956(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn7544 github.com/goccy/spidermonkeywasm2go/p6.Fn7544
+func Fn7544(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn7958 github.com/goccy/spidermonkeywasm2go/p6.Fn7958
-func Fn7958(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn7733 github.com/goccy/spidermonkeywasm2go/p6.Fn7733
+func Fn7733(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn7962 github.com/goccy/spidermonkeywasm2go/p5.Fn7962
-func Fn7962(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn7976 github.com/goccy/spidermonkeywasm2go/p7.Fn7976
+func Fn7976(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn7980 github.com/goccy/spidermonkeywasm2go/p4.Fn7980
-func Fn7980(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
+//go:linkname Fn7978 github.com/goccy/spidermonkeywasm2go/p7.Fn7978
+func Fn7978(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn8100 github.com/goccy/spidermonkeywasm2go/p7.Fn8100
-func Fn8100(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn7982 github.com/goccy/spidermonkeywasm2go/p5.Fn7982
+func Fn7982(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn8113 github.com/goccy/spidermonkeywasm2go/p5.Fn8113
-func Fn8113(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
+//go:linkname Fn7983 github.com/goccy/spidermonkeywasm2go/p6.Fn7983
+func Fn7983(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn8116 github.com/goccy/spidermonkeywasm2go/p7.Fn8116
-func Fn8116(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn7985 github.com/goccy/spidermonkeywasm2go/p5.Fn7985
+func Fn7985(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn8117 github.com/goccy/spidermonkeywasm2go/p6.Fn8117
-func Fn8117(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn7986 github.com/goccy/spidermonkeywasm2go/p6.Fn7986
+func Fn7986(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn8118 github.com/goccy/spidermonkeywasm2go/p6.Fn8118
-func Fn8118(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn7991 github.com/goccy/spidermonkeywasm2go/p6.Fn7991
+func Fn7991(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn8119 github.com/goccy/spidermonkeywasm2go/p7.Fn8119
-func Fn8119(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn7993 github.com/goccy/spidermonkeywasm2go/p6.Fn7993
+func Fn7993(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn8120 github.com/goccy/spidermonkeywasm2go/p6.Fn8120
-func Fn8120(m *base.Module, l0 int32, l1 int64, l2 int32) int32
+//go:linkname Fn7997 github.com/goccy/spidermonkeywasm2go/p5.Fn7997
+func Fn7997(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8121 github.com/goccy/spidermonkeywasm2go/p6.Fn8121
-func Fn8121(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn8015 github.com/goccy/spidermonkeywasm2go/p4.Fn8015
+func Fn8015(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
 
-//go:linkname Fn8122 github.com/goccy/spidermonkeywasm2go/p6.Fn8122
-func Fn8122(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn8135 github.com/goccy/spidermonkeywasm2go/p7.Fn8135
+func Fn8135(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8124 github.com/goccy/spidermonkeywasm2go/p6.Fn8124
-func Fn8124(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn8148 github.com/goccy/spidermonkeywasm2go/p5.Fn8148
+func Fn8148(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
 
-//go:linkname Fn8125 github.com/goccy/spidermonkeywasm2go/p6.Fn8125
-func Fn8125(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn8151 github.com/goccy/spidermonkeywasm2go/p7.Fn8151
+func Fn8151(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn8132 github.com/goccy/spidermonkeywasm2go/p6.Fn8132
-func Fn8132(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn8152 github.com/goccy/spidermonkeywasm2go/p6.Fn8152
+func Fn8152(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn8133 github.com/goccy/spidermonkeywasm2go/p6.Fn8133
-func Fn8133(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn8153 github.com/goccy/spidermonkeywasm2go/p6.Fn8153
+func Fn8153(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn8157 github.com/goccy/spidermonkeywasm2go/p1.Fn8157
-func Fn8157(m *base.Module, l0 int32) int32
+//go:linkname Fn8154 github.com/goccy/spidermonkeywasm2go/p7.Fn8154
+func Fn8154(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn8155 github.com/goccy/spidermonkeywasm2go/p6.Fn8155
+func Fn8155(m *base.Module, l0 int32, l1 int64, l2 int32) int32
+
+//go:linkname Fn8156 github.com/goccy/spidermonkeywasm2go/p6.Fn8156
+func Fn8156(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn8157 github.com/goccy/spidermonkeywasm2go/p6.Fn8157
+func Fn8157(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn8159 github.com/goccy/spidermonkeywasm2go/p6.Fn8159
+func Fn8159(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
 //go:linkname Fn8160 github.com/goccy/spidermonkeywasm2go/p6.Fn8160
-func Fn8160(m *base.Module, l0 int32, l1 int32)
+func Fn8160(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn8162 github.com/goccy/spidermonkeywasm2go/p1.Fn8162
-func Fn8162(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn8165 github.com/goccy/spidermonkeywasm2go/p7.Fn8165
-func Fn8165(m *base.Module, l0 int32) int32
-
-//go:linkname Fn8167 github.com/goccy/spidermonkeywasm2go/p1.Fn8167
-func Fn8167(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn8167 github.com/goccy/spidermonkeywasm2go/p6.Fn8167
+func Fn8167(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
 //go:linkname Fn8168 github.com/goccy/spidermonkeywasm2go/p6.Fn8168
-func Fn8168(m *base.Module, l0 int32, l1 int32) int32
+func Fn8168(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn8172 github.com/goccy/spidermonkeywasm2go/p1.Fn8172
-func Fn8172(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn8192 github.com/goccy/spidermonkeywasm2go/p1.Fn8192
+func Fn8192(m *base.Module, l0 int32) int32
 
-//go:linkname Fn8177 github.com/goccy/spidermonkeywasm2go/p6.Fn8177
-func Fn8177(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn8178 github.com/goccy/spidermonkeywasm2go/p6.Fn8178
-func Fn8178(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
-
-//go:linkname Fn8180 github.com/goccy/spidermonkeywasm2go/p7.Fn8180
-func Fn8180(m *base.Module, l0 int32) int32
+//go:linkname Fn8195 github.com/goccy/spidermonkeywasm2go/p6.Fn8195
+func Fn8195(m *base.Module, l0 int32, l1 int32)
 
 //go:linkname Fn8197 github.com/goccy/spidermonkeywasm2go/p1.Fn8197
-func Fn8197(m *base.Module, l0 int32, l1 int32, l2 int32)
+func Fn8197(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn8200 github.com/goccy/spidermonkeywasm2go/p5.Fn8200
-func Fn8200(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn8200 github.com/goccy/spidermonkeywasm2go/p7.Fn8200
+func Fn8200(m *base.Module, l0 int32) int32
 
-//go:linkname Fn8223 github.com/goccy/spidermonkeywasm2go/p6.Fn8223
-func Fn8223(m *base.Module, l0 int32) int32
+//go:linkname Fn8202 github.com/goccy/spidermonkeywasm2go/p1.Fn8202
+func Fn8202(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn8296 github.com/goccy/spidermonkeywasm2go/p6.Fn8296
-func Fn8296(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn8203 github.com/goccy/spidermonkeywasm2go/p6.Fn8203
+func Fn8203(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8297 github.com/goccy/spidermonkeywasm2go/p5.Fn8297
-func Fn8297(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn8207 github.com/goccy/spidermonkeywasm2go/p1.Fn8207
+func Fn8207(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn8299 github.com/goccy/spidermonkeywasm2go/p6.Fn8299
-func Fn8299(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn8212 github.com/goccy/spidermonkeywasm2go/p6.Fn8212
+func Fn8212(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8300 github.com/goccy/spidermonkeywasm2go/p6.Fn8300
-func Fn8300(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn8213 github.com/goccy/spidermonkeywasm2go/p6.Fn8213
+func Fn8213(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn8304 github.com/goccy/spidermonkeywasm2go/p7.Fn8304
-func Fn8304(m *base.Module, l0 int32) int32
+//go:linkname Fn8215 github.com/goccy/spidermonkeywasm2go/p7.Fn8215
+func Fn8215(m *base.Module, l0 int32) int32
 
-//go:linkname Fn8305 github.com/goccy/spidermonkeywasm2go/p5.Fn8305
-func Fn8305(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn8232 github.com/goccy/spidermonkeywasm2go/p1.Fn8232
+func Fn8232(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn8306 github.com/goccy/spidermonkeywasm2go/p6.Fn8306
-func Fn8306(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn8235 github.com/goccy/spidermonkeywasm2go/p5.Fn8235
+func Fn8235(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn8307 github.com/goccy/spidermonkeywasm2go/p5.Fn8307
-func Fn8307(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn8258 github.com/goccy/spidermonkeywasm2go/p6.Fn8258
+func Fn8258(m *base.Module, l0 int32) int32
 
-//go:linkname Fn8308 github.com/goccy/spidermonkeywasm2go/p6.Fn8308
-func Fn8308(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
-
-//go:linkname Fn8327 github.com/goccy/spidermonkeywasm2go/p4.Fn8327
-func Fn8327(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn8328 github.com/goccy/spidermonkeywasm2go/p4.Fn8328
-func Fn8328(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn8331 github.com/goccy/spidermonkeywasm2go/p6.Fn8331
+func Fn8331(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
 //go:linkname Fn8332 github.com/goccy/spidermonkeywasm2go/p5.Fn8332
-func Fn8332(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32)
+func Fn8332(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn8333 github.com/goccy/spidermonkeywasm2go/p6.Fn8333
-func Fn8333(m *base.Module, l0 int32)
-
-//go:linkname Fn8334 github.com/goccy/spidermonkeywasm2go/p3.Fn8334
-func Fn8334(m *base.Module) int32
+//go:linkname Fn8334 github.com/goccy/spidermonkeywasm2go/p6.Fn8334
+func Fn8334(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
 //go:linkname Fn8335 github.com/goccy/spidermonkeywasm2go/p6.Fn8335
-func Fn8335(m *base.Module, l0 int32) int32
+func Fn8335(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8337 github.com/goccy/spidermonkeywasm2go/p7.Fn8337
-func Fn8337(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn8339 github.com/goccy/spidermonkeywasm2go/p7.Fn8339
+func Fn8339(m *base.Module, l0 int32) int32
 
-//go:linkname Fn8338 github.com/goccy/spidermonkeywasm2go/p5.Fn8338
-func Fn8338(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn8340 github.com/goccy/spidermonkeywasm2go/p5.Fn8340
+func Fn8340(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn8355 github.com/goccy/spidermonkeywasm2go/p3.Fn8355
-func Fn8355(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname Fn8341 github.com/goccy/spidermonkeywasm2go/p6.Fn8341
+func Fn8341(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn8365 github.com/goccy/spidermonkeywasm2go/p6.Fn8365
-func Fn8365(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn8342 github.com/goccy/spidermonkeywasm2go/p5.Fn8342
+func Fn8342(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+
+//go:linkname Fn8343 github.com/goccy/spidermonkeywasm2go/p6.Fn8343
+func Fn8343(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+
+//go:linkname Fn8362 github.com/goccy/spidermonkeywasm2go/p4.Fn8362
+func Fn8362(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn8363 github.com/goccy/spidermonkeywasm2go/p4.Fn8363
+func Fn8363(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn8367 github.com/goccy/spidermonkeywasm2go/p5.Fn8367
+func Fn8367(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32)
 
 //go:linkname Fn8368 github.com/goccy/spidermonkeywasm2go/p6.Fn8368
 func Fn8368(m *base.Module, l0 int32)
 
+//go:linkname Fn8369 github.com/goccy/spidermonkeywasm2go/p3.Fn8369
+func Fn8369(m *base.Module) int32
+
 //go:linkname Fn8370 github.com/goccy/spidermonkeywasm2go/p6.Fn8370
-func Fn8370(m *base.Module, l0 int32, l1 int32) int32
+func Fn8370(m *base.Module, l0 int32) int32
 
-//go:linkname Fn8371 github.com/goccy/spidermonkeywasm2go/p5.Fn8371
-func Fn8371(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname Fn8372 github.com/goccy/spidermonkeywasm2go/p7.Fn8372
+func Fn8372(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn8393 github.com/goccy/spidermonkeywasm2go/p1.Fn8393
-func Fn8393(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn8373 github.com/goccy/spidermonkeywasm2go/p5.Fn8373
+func Fn8373(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8395 github.com/goccy/spidermonkeywasm2go/p3.Fn8395
-func Fn8395(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32)
+//go:linkname Fn8390 github.com/goccy/spidermonkeywasm2go/p3.Fn8390
+func Fn8390(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn8401 github.com/goccy/spidermonkeywasm2go/p6.Fn8401
-func Fn8401(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn8400 github.com/goccy/spidermonkeywasm2go/p6.Fn8400
+func Fn8400(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn8402 github.com/goccy/spidermonkeywasm2go/p1.Fn8402
-func Fn8402(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn8403 github.com/goccy/spidermonkeywasm2go/p6.Fn8403
+func Fn8403(m *base.Module, l0 int32)
 
-//go:linkname Fn8403 github.com/goccy/spidermonkeywasm2go/p1.Fn8403
-func Fn8403(m *base.Module) int32
+//go:linkname Fn8405 github.com/goccy/spidermonkeywasm2go/p6.Fn8405
+func Fn8405(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8404 github.com/goccy/spidermonkeywasm2go/p6.Fn8404
-func Fn8404(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn8406 github.com/goccy/spidermonkeywasm2go/p5.Fn8406
+func Fn8406(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
 
-//go:linkname Fn8405 github.com/goccy/spidermonkeywasm2go/p1.Fn8405
-func Fn8405(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn8428 github.com/goccy/spidermonkeywasm2go/p1.Fn8428
+func Fn8428(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn8406 github.com/goccy/spidermonkeywasm2go/p7.Fn8406
-func Fn8406(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn8430 github.com/goccy/spidermonkeywasm2go/p3.Fn8430
+func Fn8430(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32)
 
-//go:linkname Fn8430 github.com/goccy/spidermonkeywasm2go/p6.Fn8430
-func Fn8430(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn8436 github.com/goccy/spidermonkeywasm2go/p6.Fn8436
+func Fn8436(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn8431 github.com/goccy/spidermonkeywasm2go/p5.Fn8431
-func Fn8431(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn8437 github.com/goccy/spidermonkeywasm2go/p1.Fn8437
+func Fn8437(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8437 github.com/goccy/spidermonkeywasm2go/p6.Fn8437
-func Fn8437(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn8438 github.com/goccy/spidermonkeywasm2go/p1.Fn8438
+func Fn8438(m *base.Module) int32
 
-//go:linkname Fn8440 github.com/goccy/spidermonkeywasm2go/p6.Fn8440
-func Fn8440(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn8439 github.com/goccy/spidermonkeywasm2go/p6.Fn8439
+func Fn8439(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn8441 github.com/goccy/spidermonkeywasm2go/p4.Fn8441
-func Fn8441(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn8440 github.com/goccy/spidermonkeywasm2go/p1.Fn8440
+func Fn8440(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn8445 github.com/goccy/spidermonkeywasm2go/p6.Fn8445
-func Fn8445(m *base.Module, l0 int32) int32
+//go:linkname Fn8441 github.com/goccy/spidermonkeywasm2go/p7.Fn8441
+func Fn8441(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8450 github.com/goccy/spidermonkeywasm2go/p7.Fn8450
-func Fn8450(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn8465 github.com/goccy/spidermonkeywasm2go/p6.Fn8465
+func Fn8465(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn8459 github.com/goccy/spidermonkeywasm2go/p6.Fn8459
-func Fn8459(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn8461 github.com/goccy/spidermonkeywasm2go/p5.Fn8461
-func Fn8461(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn8462 github.com/goccy/spidermonkeywasm2go/p7.Fn8462
-func Fn8462(m *base.Module, l0 int32) int32
-
-//go:linkname Fn8464 github.com/goccy/spidermonkeywasm2go/p6.Fn8464
-func Fn8464(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn8467 github.com/goccy/spidermonkeywasm2go/p6.Fn8467
-func Fn8467(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn8468 github.com/goccy/spidermonkeywasm2go/p5.Fn8468
-func Fn8468(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
-
-//go:linkname Fn8469 github.com/goccy/spidermonkeywasm2go/p7.Fn8469
-func Fn8469(m *base.Module, l0 int32)
-
-//go:linkname Fn8470 github.com/goccy/spidermonkeywasm2go/p7.Fn8470
-func Fn8470(m *base.Module, l0 int32) int32
+//go:linkname Fn8466 github.com/goccy/spidermonkeywasm2go/p5.Fn8466
+func Fn8466(m *base.Module, l0 int32, l1 int32) int32
 
 //go:linkname Fn8472 github.com/goccy/spidermonkeywasm2go/p6.Fn8472
-func Fn8472(m *base.Module, l0 int32, l1 int32, l2 int32)
+func Fn8472(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn8473 github.com/goccy/spidermonkeywasm2go/p6.Fn8473
-func Fn8473(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn8475 github.com/goccy/spidermonkeywasm2go/p6.Fn8475
+func Fn8475(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8474 github.com/goccy/spidermonkeywasm2go/p5.Fn8474
-func Fn8474(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn8476 github.com/goccy/spidermonkeywasm2go/p4.Fn8476
+func Fn8476(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn8477 github.com/goccy/spidermonkeywasm2go/p1.Fn8477
-func Fn8477(m *base.Module, l0 int32) int32
+//go:linkname Fn8480 github.com/goccy/spidermonkeywasm2go/p6.Fn8480
+func Fn8480(m *base.Module, l0 int32) int32
 
-//go:linkname Fn8483 github.com/goccy/spidermonkeywasm2go/p3.Fn8483
-func Fn8483(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn8485 github.com/goccy/spidermonkeywasm2go/p7.Fn8485
+func Fn8485(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8488 github.com/goccy/spidermonkeywasm2go/p4.Fn8488
-func Fn8488(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn8494 github.com/goccy/spidermonkeywasm2go/p6.Fn8494
+func Fn8494(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8491 github.com/goccy/spidermonkeywasm2go/p4.Fn8491
-func Fn8491(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn8496 github.com/goccy/spidermonkeywasm2go/p5.Fn8496
+func Fn8496(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn8502 github.com/goccy/spidermonkeywasm2go/p5.Fn8502
+//go:linkname Fn8497 github.com/goccy/spidermonkeywasm2go/p7.Fn8497
+func Fn8497(m *base.Module, l0 int32) int32
+
+//go:linkname Fn8499 github.com/goccy/spidermonkeywasm2go/p6.Fn8499
+func Fn8499(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn8502 github.com/goccy/spidermonkeywasm2go/p6.Fn8502
 func Fn8502(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8504 github.com/goccy/spidermonkeywasm2go/p6.Fn8504
-func Fn8504(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn8503 github.com/goccy/spidermonkeywasm2go/p5.Fn8503
+func Fn8503(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname Fn8504 github.com/goccy/spidermonkeywasm2go/p7.Fn8504
+func Fn8504(m *base.Module, l0 int32)
+
+//go:linkname Fn8505 github.com/goccy/spidermonkeywasm2go/p7.Fn8505
+func Fn8505(m *base.Module, l0 int32) int32
 
 //go:linkname Fn8507 github.com/goccy/spidermonkeywasm2go/p6.Fn8507
-func Fn8507(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+func Fn8507(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn8508 github.com/goccy/spidermonkeywasm2go/p4.Fn8508
-func Fn8508(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn8508 github.com/goccy/spidermonkeywasm2go/p6.Fn8508
+func Fn8508(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn8525 github.com/goccy/spidermonkeywasm2go/p5.Fn8525
-func Fn8525(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn8509 github.com/goccy/spidermonkeywasm2go/p5.Fn8509
+func Fn8509(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn8526 github.com/goccy/spidermonkeywasm2go/p5.Fn8526
-func Fn8526(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn8512 github.com/goccy/spidermonkeywasm2go/p1.Fn8512
+func Fn8512(m *base.Module, l0 int32) int32
 
-//go:linkname Fn8527 github.com/goccy/spidermonkeywasm2go/p7.Fn8527
-func Fn8527(m *base.Module, l0 int32)
+//go:linkname Fn8518 github.com/goccy/spidermonkeywasm2go/p3.Fn8518
+func Fn8518(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn8530 github.com/goccy/spidermonkeywasm2go/p5.Fn8530
-func Fn8530(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname Fn8523 github.com/goccy/spidermonkeywasm2go/p4.Fn8523
+func Fn8523(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn8532 github.com/goccy/spidermonkeywasm2go/p6.Fn8532
-func Fn8532(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn8526 github.com/goccy/spidermonkeywasm2go/p4.Fn8526
+func Fn8526(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8533 github.com/goccy/spidermonkeywasm2go/p6.Fn8533
-func Fn8533(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn8537 github.com/goccy/spidermonkeywasm2go/p5.Fn8537
+func Fn8537(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8534 github.com/goccy/spidermonkeywasm2go/p3.Fn8534
-func Fn8534(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn8539 github.com/goccy/spidermonkeywasm2go/p6.Fn8539
+func Fn8539(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn8535 github.com/goccy/spidermonkeywasm2go/p5.Fn8535
-func Fn8535(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname Fn8542 github.com/goccy/spidermonkeywasm2go/p6.Fn8542
+func Fn8542(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn8537 github.com/goccy/spidermonkeywasm2go/p7.Fn8537
-func Fn8537(m *base.Module, l0 int32) int32
+//go:linkname Fn8543 github.com/goccy/spidermonkeywasm2go/p4.Fn8543
+func Fn8543(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn8538 github.com/goccy/spidermonkeywasm2go/p7.Fn8538
-func Fn8538(m *base.Module, l0 int32)
-
-//go:linkname Fn8539 github.com/goccy/spidermonkeywasm2go/p7.Fn8539
-func Fn8539(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn8554 github.com/goccy/spidermonkeywasm2go/p6.Fn8554
-func Fn8554(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn8556 github.com/goccy/spidermonkeywasm2go/p6.Fn8556
-func Fn8556(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
-
-//go:linkname Fn8557 github.com/goccy/spidermonkeywasm2go/p7.Fn8557
-func Fn8557(m *base.Module, l0 int32) int32
-
-//go:linkname Fn8560 github.com/goccy/spidermonkeywasm2go/p7.Fn8560
+//go:linkname Fn8560 github.com/goccy/spidermonkeywasm2go/p5.Fn8560
 func Fn8560(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn8561 github.com/goccy/spidermonkeywasm2go/p7.Fn8561
-func Fn8561(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn8561 github.com/goccy/spidermonkeywasm2go/p5.Fn8561
+func Fn8561(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn8564 github.com/goccy/spidermonkeywasm2go/p6.Fn8564
-func Fn8564(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn8562 github.com/goccy/spidermonkeywasm2go/p7.Fn8562
+func Fn8562(m *base.Module, l0 int32)
 
-//go:linkname Fn8572 github.com/goccy/spidermonkeywasm2go/p5.Fn8572
-func Fn8572(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn8565 github.com/goccy/spidermonkeywasm2go/p5.Fn8565
+func Fn8565(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn8629 github.com/goccy/spidermonkeywasm2go/p7.Fn8629
-func Fn8629(m *base.Module, l0 int32)
+//go:linkname Fn8567 github.com/goccy/spidermonkeywasm2go/p6.Fn8567
+func Fn8567(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn8633 github.com/goccy/spidermonkeywasm2go/p6.Fn8633
-func Fn8633(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn8568 github.com/goccy/spidermonkeywasm2go/p6.Fn8568
+func Fn8568(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn8635 github.com/goccy/spidermonkeywasm2go/p6.Fn8635
-func Fn8635(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn8569 github.com/goccy/spidermonkeywasm2go/p3.Fn8569
+func Fn8569(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8636 github.com/goccy/spidermonkeywasm2go/p1.Fn8636
-func Fn8636(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn8570 github.com/goccy/spidermonkeywasm2go/p5.Fn8570
+func Fn8570(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn8638 github.com/goccy/spidermonkeywasm2go/p6.Fn8638
-func Fn8638(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn8572 github.com/goccy/spidermonkeywasm2go/p7.Fn8572
+func Fn8572(m *base.Module, l0 int32) int32
 
-//go:linkname Fn8639 github.com/goccy/spidermonkeywasm2go/p1.Fn8639
-func Fn8639(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn8573 github.com/goccy/spidermonkeywasm2go/p7.Fn8573
+func Fn8573(m *base.Module, l0 int32)
 
-//go:linkname Fn8640 github.com/goccy/spidermonkeywasm2go/p6.Fn8640
-func Fn8640(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn8574 github.com/goccy/spidermonkeywasm2go/p7.Fn8574
+func Fn8574(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8641 github.com/goccy/spidermonkeywasm2go/p1.Fn8641
-func Fn8641(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn8589 github.com/goccy/spidermonkeywasm2go/p6.Fn8589
+func Fn8589(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn8643 github.com/goccy/spidermonkeywasm2go/p6.Fn8643
-func Fn8643(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn8591 github.com/goccy/spidermonkeywasm2go/p6.Fn8591
+func Fn8591(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
 
-//go:linkname Fn8645 github.com/goccy/spidermonkeywasm2go/p6.Fn8645
-func Fn8645(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn8592 github.com/goccy/spidermonkeywasm2go/p7.Fn8592
+func Fn8592(m *base.Module, l0 int32) int32
 
-//go:linkname Fn8646 github.com/goccy/spidermonkeywasm2go/p1.Fn8646
-func Fn8646(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn8595 github.com/goccy/spidermonkeywasm2go/p7.Fn8595
+func Fn8595(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn8648 github.com/goccy/spidermonkeywasm2go/p1.Fn8648
-func Fn8648(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn8596 github.com/goccy/spidermonkeywasm2go/p7.Fn8596
+func Fn8596(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn8656 github.com/goccy/spidermonkeywasm2go/p6.Fn8656
-func Fn8656(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn8599 github.com/goccy/spidermonkeywasm2go/p6.Fn8599
+func Fn8599(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn8658 github.com/goccy/spidermonkeywasm2go/p6.Fn8658
-func Fn8658(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn8607 github.com/goccy/spidermonkeywasm2go/p5.Fn8607
+func Fn8607(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn8692 github.com/goccy/spidermonkeywasm2go/p3.Fn8692
-func Fn8692(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname Fn8664 github.com/goccy/spidermonkeywasm2go/p7.Fn8664
+func Fn8664(m *base.Module, l0 int32)
 
-//go:linkname Fn8694 github.com/goccy/spidermonkeywasm2go/p4.Fn8694
-func Fn8694(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname Fn8668 github.com/goccy/spidermonkeywasm2go/p6.Fn8668
+func Fn8668(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn8696 github.com/goccy/spidermonkeywasm2go/p6.Fn8696
-func Fn8696(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname Fn8670 github.com/goccy/spidermonkeywasm2go/p6.Fn8670
+func Fn8670(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn8708 github.com/goccy/spidermonkeywasm2go/p4.Fn8708
-func Fn8708(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn8671 github.com/goccy/spidermonkeywasm2go/p1.Fn8671
+func Fn8671(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn8720 github.com/goccy/spidermonkeywasm2go/p5.Fn8720
-func Fn8720(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn8673 github.com/goccy/spidermonkeywasm2go/p6.Fn8673
+func Fn8673(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn8723 github.com/goccy/spidermonkeywasm2go/p7.Fn8723
-func Fn8723(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn8674 github.com/goccy/spidermonkeywasm2go/p1.Fn8674
+func Fn8674(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn8729 github.com/goccy/spidermonkeywasm2go/p6.Fn8729
-func Fn8729(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn8675 github.com/goccy/spidermonkeywasm2go/p6.Fn8675
+func Fn8675(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn8676 github.com/goccy/spidermonkeywasm2go/p1.Fn8676
+func Fn8676(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn8678 github.com/goccy/spidermonkeywasm2go/p6.Fn8678
+func Fn8678(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname Fn8680 github.com/goccy/spidermonkeywasm2go/p6.Fn8680
+func Fn8680(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname Fn8681 github.com/goccy/spidermonkeywasm2go/p1.Fn8681
+func Fn8681(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn8683 github.com/goccy/spidermonkeywasm2go/p1.Fn8683
+func Fn8683(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn8691 github.com/goccy/spidermonkeywasm2go/p6.Fn8691
+func Fn8691(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn8693 github.com/goccy/spidermonkeywasm2go/p6.Fn8693
+func Fn8693(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname Fn8727 github.com/goccy/spidermonkeywasm2go/p3.Fn8727
+func Fn8727(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+
+//go:linkname Fn8729 github.com/goccy/spidermonkeywasm2go/p4.Fn8729
+func Fn8729(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
 //go:linkname Fn8731 github.com/goccy/spidermonkeywasm2go/p6.Fn8731
-func Fn8731(m *base.Module, l0 int32, l1 int32)
+func Fn8731(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn8737 github.com/goccy/spidermonkeywasm2go/p7.Fn8737
-func Fn8737(m *base.Module, l0 int32)
+//go:linkname Fn8743 github.com/goccy/spidermonkeywasm2go/p4.Fn8743
+func Fn8743(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn8761 github.com/goccy/spidermonkeywasm2go/p6.Fn8761
-func Fn8761(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn8755 github.com/goccy/spidermonkeywasm2go/p5.Fn8755
+func Fn8755(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn8764 github.com/goccy/spidermonkeywasm2go/p7.Fn8764
-func Fn8764(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn8758 github.com/goccy/spidermonkeywasm2go/p7.Fn8758
+func Fn8758(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn8766 github.com/goccy/spidermonkeywasm2go/p7.Fn8766
-func Fn8766(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn8764 github.com/goccy/spidermonkeywasm2go/p6.Fn8764
+func Fn8764(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn8917 github.com/goccy/spidermonkeywasm2go/p6.Fn8917
-func Fn8917(m *base.Module, l0 int32) int32
+//go:linkname Fn8766 github.com/goccy/spidermonkeywasm2go/p6.Fn8766
+func Fn8766(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn8924 github.com/goccy/spidermonkeywasm2go/p4.Fn8924
-func Fn8924(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn8772 github.com/goccy/spidermonkeywasm2go/p7.Fn8772
+func Fn8772(m *base.Module, l0 int32)
 
-//go:linkname Fn8997 github.com/goccy/spidermonkeywasm2go/p7.Fn8997
-func Fn8997(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn8796 github.com/goccy/spidermonkeywasm2go/p6.Fn8796
+func Fn8796(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn8999 github.com/goccy/spidermonkeywasm2go/p3.Fn8999
-func Fn8999(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname Fn8799 github.com/goccy/spidermonkeywasm2go/p7.Fn8799
+func Fn8799(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn9029 github.com/goccy/spidermonkeywasm2go/p4.Fn9029
-func Fn9029(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn8801 github.com/goccy/spidermonkeywasm2go/p7.Fn8801
+func Fn8801(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn9057 github.com/goccy/spidermonkeywasm2go/p6.Fn9057
-func Fn9057(m *base.Module, l0 int32)
+//go:linkname Fn8952 github.com/goccy/spidermonkeywasm2go/p6.Fn8952
+func Fn8952(m *base.Module, l0 int32) int32
 
-//go:linkname Fn9072 github.com/goccy/spidermonkeywasm2go/p3.Fn9072
-func Fn9072(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname Fn8959 github.com/goccy/spidermonkeywasm2go/p4.Fn8959
+func Fn8959(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn9073 github.com/goccy/spidermonkeywasm2go/p6.Fn9073
-func Fn9073(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn9032 github.com/goccy/spidermonkeywasm2go/p7.Fn9032
+func Fn9032(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn9075 github.com/goccy/spidermonkeywasm2go/p6.Fn9075
-func Fn9075(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn9034 github.com/goccy/spidermonkeywasm2go/p3.Fn9034
+func Fn9034(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn9104 github.com/goccy/spidermonkeywasm2go/p4.Fn9104
-func Fn9104(m *base.Module, l0 int32)
+//go:linkname Fn9064 github.com/goccy/spidermonkeywasm2go/p4.Fn9064
+func Fn9064(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn9105 github.com/goccy/spidermonkeywasm2go/p4.Fn9105
-func Fn9105(m *base.Module, l0 int32, l1 int32, l2 int32)
-
-//go:linkname Fn9106 github.com/goccy/spidermonkeywasm2go/p5.Fn9106
-func Fn9106(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn9092 github.com/goccy/spidermonkeywasm2go/p6.Fn9092
+func Fn9092(m *base.Module, l0 int32)
 
 //go:linkname Fn9107 github.com/goccy/spidermonkeywasm2go/p3.Fn9107
-func Fn9107(m *base.Module, l0 int32) int32
+func Fn9107(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
 
-//go:linkname Fn9109 github.com/goccy/spidermonkeywasm2go/p4.Fn9109
-func Fn9109(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn9108 github.com/goccy/spidermonkeywasm2go/p6.Fn9108
+func Fn9108(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn9128 github.com/goccy/spidermonkeywasm2go/p6.Fn9128
-func Fn9128(m *base.Module, l0 int32)
+//go:linkname Fn9110 github.com/goccy/spidermonkeywasm2go/p6.Fn9110
+func Fn9110(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn9129 github.com/goccy/spidermonkeywasm2go/p5.Fn9129
-func Fn9129(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn9139 github.com/goccy/spidermonkeywasm2go/p4.Fn9139
+func Fn9139(m *base.Module, l0 int32)
 
-//go:linkname Fn9138 github.com/goccy/spidermonkeywasm2go/p6.Fn9138
-func Fn9138(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn9140 github.com/goccy/spidermonkeywasm2go/p4.Fn9140
+func Fn9140(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn9143 github.com/goccy/spidermonkeywasm2go/p6.Fn9143
-func Fn9143(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn9141 github.com/goccy/spidermonkeywasm2go/p5.Fn9141
+func Fn9141(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn9295 github.com/goccy/spidermonkeywasm2go/p5.Fn9295
-func Fn9295(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn9142 github.com/goccy/spidermonkeywasm2go/p3.Fn9142
+func Fn9142(m *base.Module, l0 int32) int32
 
-//go:linkname Fn9300 github.com/goccy/spidermonkeywasm2go/p6.Fn9300
-func Fn9300(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn9144 github.com/goccy/spidermonkeywasm2go/p4.Fn9144
+func Fn9144(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn9302 github.com/goccy/spidermonkeywasm2go/p7.Fn9302
-func Fn9302(m *base.Module, l0 int32) int32
+//go:linkname Fn9163 github.com/goccy/spidermonkeywasm2go/p6.Fn9163
+func Fn9163(m *base.Module, l0 int32)
 
-//go:linkname Fn9303 github.com/goccy/spidermonkeywasm2go/p6.Fn9303
-func Fn9303(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn9164 github.com/goccy/spidermonkeywasm2go/p5.Fn9164
+func Fn9164(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn9304 github.com/goccy/spidermonkeywasm2go/p7.Fn9304
-func Fn9304(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn9173 github.com/goccy/spidermonkeywasm2go/p6.Fn9173
+func Fn9173(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn9308 github.com/goccy/spidermonkeywasm2go/p5.Fn9308
-func Fn9308(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn9178 github.com/goccy/spidermonkeywasm2go/p6.Fn9178
+func Fn9178(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn9311 github.com/goccy/spidermonkeywasm2go/p6.Fn9311
-func Fn9311(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn9330 github.com/goccy/spidermonkeywasm2go/p5.Fn9330
+func Fn9330(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn9312 github.com/goccy/spidermonkeywasm2go/p6.Fn9312
-func Fn9312(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn9335 github.com/goccy/spidermonkeywasm2go/p6.Fn9335
+func Fn9335(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn9313 github.com/goccy/spidermonkeywasm2go/p5.Fn9313
-func Fn9313(m *base.Module, l0 int32)
+//go:linkname Fn9337 github.com/goccy/spidermonkeywasm2go/p7.Fn9337
+func Fn9337(m *base.Module, l0 int32) int32
 
-//go:linkname Fn9314 github.com/goccy/spidermonkeywasm2go/p6.Fn9314
-func Fn9314(m *base.Module, l0 int32, l1 int64)
+//go:linkname Fn9338 github.com/goccy/spidermonkeywasm2go/p6.Fn9338
+func Fn9338(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn9319 github.com/goccy/spidermonkeywasm2go/p6.Fn9319
-func Fn9319(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn9321 github.com/goccy/spidermonkeywasm2go/p5.Fn9321
-func Fn9321(m *base.Module, l0 int32) float64
-
-//go:linkname Fn9326 github.com/goccy/spidermonkeywasm2go/p6.Fn9326
-func Fn9326(m *base.Module, l0 int32, l1 float64)
-
-//go:linkname Fn9329 github.com/goccy/spidermonkeywasm2go/p6.Fn9329
-func Fn9329(m *base.Module, l0 int32) int32
-
-//go:linkname Fn9331 github.com/goccy/spidermonkeywasm2go/p6.Fn9331
-func Fn9331(m *base.Module, l0 int32)
-
-//go:linkname Fn9332 github.com/goccy/spidermonkeywasm2go/p6.Fn9332
-func Fn9332(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn9334 github.com/goccy/spidermonkeywasm2go/p6.Fn9334
-func Fn9334(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn9335 github.com/goccy/spidermonkeywasm2go/p5.Fn9335
-func Fn9335(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn9336 github.com/goccy/spidermonkeywasm2go/p6.Fn9336
-func Fn9336(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn9337 github.com/goccy/spidermonkeywasm2go/p6.Fn9337
-func Fn9337(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn9339 github.com/goccy/spidermonkeywasm2go/p6.Fn9339
-func Fn9339(m *base.Module, l0 int32) int32
-
-//go:linkname Fn9340 github.com/goccy/spidermonkeywasm2go/p3.Fn9340
-func Fn9340(m *base.Module, l0 int32) int32
-
-//go:linkname Fn9342 github.com/goccy/spidermonkeywasm2go/p5.Fn9342
-func Fn9342(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn9339 github.com/goccy/spidermonkeywasm2go/p7.Fn9339
+func Fn9339(m *base.Module, l0 int32, l1 int32) int32
 
 //go:linkname Fn9343 github.com/goccy/spidermonkeywasm2go/p5.Fn9343
-func Fn9343(m *base.Module, l0 int32)
+func Fn9343(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn9349 github.com/goccy/spidermonkeywasm2go/p1.Fn9349
-func Fn9349(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn9346 github.com/goccy/spidermonkeywasm2go/p6.Fn9346
+func Fn9346(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn9350 github.com/goccy/spidermonkeywasm2go/p4.Fn9350
-func Fn9350(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn9347 github.com/goccy/spidermonkeywasm2go/p6.Fn9347
+func Fn9347(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn9359 github.com/goccy/spidermonkeywasm2go/p4.Fn9359
-func Fn9359(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn9348 github.com/goccy/spidermonkeywasm2go/p5.Fn9348
+func Fn9348(m *base.Module, l0 int32)
 
-//go:linkname Fn9360 github.com/goccy/spidermonkeywasm2go/p5.Fn9360
-func Fn9360(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn9349 github.com/goccy/spidermonkeywasm2go/p6.Fn9349
+func Fn9349(m *base.Module, l0 int32, l1 int64)
+
+//go:linkname Fn9354 github.com/goccy/spidermonkeywasm2go/p6.Fn9354
+func Fn9354(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn9356 github.com/goccy/spidermonkeywasm2go/p5.Fn9356
+func Fn9356(m *base.Module, l0 int32) float64
+
+//go:linkname Fn9361 github.com/goccy/spidermonkeywasm2go/p6.Fn9361
+func Fn9361(m *base.Module, l0 int32, l1 float64)
+
+//go:linkname Fn9364 github.com/goccy/spidermonkeywasm2go/p6.Fn9364
+func Fn9364(m *base.Module, l0 int32) int32
+
+//go:linkname Fn9366 github.com/goccy/spidermonkeywasm2go/p6.Fn9366
+func Fn9366(m *base.Module, l0 int32)
 
 //go:linkname Fn9367 github.com/goccy/spidermonkeywasm2go/p6.Fn9367
-func Fn9367(m *base.Module, l0 int32, l1 int32, l2 int32)
+func Fn9367(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn9369 github.com/goccy/spidermonkeywasm2go/p6.Fn9369
+func Fn9369(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn9370 github.com/goccy/spidermonkeywasm2go/p5.Fn9370
+func Fn9370(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
 //go:linkname Fn9371 github.com/goccy/spidermonkeywasm2go/p6.Fn9371
-func Fn9371(m *base.Module, l0 int32, l1 int32, l2 int32)
+func Fn9371(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn9375 github.com/goccy/spidermonkeywasm2go/p7.Fn9375
-func Fn9375(m *base.Module, l0 int32, l1 int32) int64
+//go:linkname Fn9372 github.com/goccy/spidermonkeywasm2go/p6.Fn9372
+func Fn9372(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn9376 github.com/goccy/spidermonkeywasm2go/p5.Fn9376
-func Fn9376(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn9374 github.com/goccy/spidermonkeywasm2go/p6.Fn9374
+func Fn9374(m *base.Module, l0 int32) int32
+
+//go:linkname Fn9375 github.com/goccy/spidermonkeywasm2go/p3.Fn9375
+func Fn9375(m *base.Module, l0 int32) int32
 
 //go:linkname Fn9377 github.com/goccy/spidermonkeywasm2go/p5.Fn9377
-func Fn9377(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+func Fn9377(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn9432 github.com/goccy/spidermonkeywasm2go/p3.Fn9432
-func Fn9432(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname Fn9378 github.com/goccy/spidermonkeywasm2go/p5.Fn9378
+func Fn9378(m *base.Module, l0 int32)
 
-//go:linkname Fn9433 github.com/goccy/spidermonkeywasm2go/p4.Fn9433
-func Fn9433(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn9384 github.com/goccy/spidermonkeywasm2go/p1.Fn9384
+func Fn9384(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn9434 github.com/goccy/spidermonkeywasm2go/p5.Fn9434
-func Fn9434(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn9385 github.com/goccy/spidermonkeywasm2go/p4.Fn9385
+func Fn9385(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn9435 github.com/goccy/spidermonkeywasm2go/p6.Fn9435
-func Fn9435(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn9394 github.com/goccy/spidermonkeywasm2go/p4.Fn9394
+func Fn9394(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn9436 github.com/goccy/spidermonkeywasm2go/p4.Fn9436
-func Fn9436(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn9395 github.com/goccy/spidermonkeywasm2go/p5.Fn9395
+func Fn9395(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn9438 github.com/goccy/spidermonkeywasm2go/p5.Fn9438
-func Fn9438(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn9402 github.com/goccy/spidermonkeywasm2go/p6.Fn9402
+func Fn9402(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn9439 github.com/goccy/spidermonkeywasm2go/p6.Fn9439
-func Fn9439(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname Fn9406 github.com/goccy/spidermonkeywasm2go/p6.Fn9406
+func Fn9406(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn9441 github.com/goccy/spidermonkeywasm2go/p5.Fn9441
-func Fn9441(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn9410 github.com/goccy/spidermonkeywasm2go/p7.Fn9410
+func Fn9410(m *base.Module, l0 int32, l1 int32) int64
 
-//go:linkname Fn9442 github.com/goccy/spidermonkeywasm2go/p6.Fn9442
-func Fn9442(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn9411 github.com/goccy/spidermonkeywasm2go/p5.Fn9411
+func Fn9411(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn9443 github.com/goccy/spidermonkeywasm2go/p7.Fn9443
-func Fn9443(m *base.Module, l0 int32)
+//go:linkname Fn9412 github.com/goccy/spidermonkeywasm2go/p5.Fn9412
+func Fn9412(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn9490 github.com/goccy/spidermonkeywasm2go/p4.Fn9490
-func Fn9490(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn9467 github.com/goccy/spidermonkeywasm2go/p3.Fn9467
+func Fn9467(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
 
-//go:linkname Fn9491 github.com/goccy/spidermonkeywasm2go/p3.Fn9491
-func Fn9491(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn9468 github.com/goccy/spidermonkeywasm2go/p4.Fn9468
+func Fn9468(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn9501 github.com/goccy/spidermonkeywasm2go/p5.Fn9501
-func Fn9501(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn9469 github.com/goccy/spidermonkeywasm2go/p5.Fn9469
+func Fn9469(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn9502 github.com/goccy/spidermonkeywasm2go/p5.Fn9502
-func Fn9502(m *base.Module, l0 int32)
+//go:linkname Fn9470 github.com/goccy/spidermonkeywasm2go/p6.Fn9470
+func Fn9470(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn9527 github.com/goccy/spidermonkeywasm2go/p6.Fn9527
-func Fn9527(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn9471 github.com/goccy/spidermonkeywasm2go/p4.Fn9471
+func Fn9471(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn9534 github.com/goccy/spidermonkeywasm2go/p6.Fn9534
-func Fn9534(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn9473 github.com/goccy/spidermonkeywasm2go/p5.Fn9473
+func Fn9473(m *base.Module, l0 int32, l1 int64, l2 int32, l3 int32, l4 int32)
+
+//go:linkname Fn9474 github.com/goccy/spidermonkeywasm2go/p6.Fn9474
+func Fn9474(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+
+//go:linkname Fn9476 github.com/goccy/spidermonkeywasm2go/p5.Fn9476
+func Fn9476(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname Fn9477 github.com/goccy/spidermonkeywasm2go/p6.Fn9477
+func Fn9477(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname Fn9478 github.com/goccy/spidermonkeywasm2go/p7.Fn9478
+func Fn9478(m *base.Module, l0 int32)
+
+//go:linkname Fn9525 github.com/goccy/spidermonkeywasm2go/p4.Fn9525
+func Fn9525(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname Fn9526 github.com/goccy/spidermonkeywasm2go/p3.Fn9526
+func Fn9526(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
 //go:linkname Fn9536 github.com/goccy/spidermonkeywasm2go/p5.Fn9536
 func Fn9536(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn9539 github.com/goccy/spidermonkeywasm2go/p6.Fn9539
-func Fn9539(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn9537 github.com/goccy/spidermonkeywasm2go/p5.Fn9537
+func Fn9537(m *base.Module, l0 int32)
 
-//go:linkname Fn9567 github.com/goccy/spidermonkeywasm2go/p6.Fn9567
-func Fn9567(m *base.Module, l0 int32, l1 float64)
+//go:linkname Fn9562 github.com/goccy/spidermonkeywasm2go/p6.Fn9562
+func Fn9562(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn9568 github.com/goccy/spidermonkeywasm2go/p6.Fn9568
-func Fn9568(m *base.Module, l0 int32, l1 float64, l2 int32)
+//go:linkname Fn9569 github.com/goccy/spidermonkeywasm2go/p6.Fn9569
+func Fn9569(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn9580 github.com/goccy/spidermonkeywasm2go/p5.Fn9580
-func Fn9580(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname Fn9571 github.com/goccy/spidermonkeywasm2go/p5.Fn9571
+func Fn9571(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn9627 github.com/goccy/spidermonkeywasm2go/p5.Fn9627
-func Fn9627(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn9574 github.com/goccy/spidermonkeywasm2go/p6.Fn9574
+func Fn9574(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn9632 github.com/goccy/spidermonkeywasm2go/p5.Fn9632
-func Fn9632(m *base.Module, l0 int32)
+//go:linkname Fn9602 github.com/goccy/spidermonkeywasm2go/p6.Fn9602
+func Fn9602(m *base.Module, l0 int32, l1 float64)
 
-//go:linkname Fn9633 github.com/goccy/spidermonkeywasm2go/p5.Fn9633
-func Fn9633(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn9603 github.com/goccy/spidermonkeywasm2go/p6.Fn9603
+func Fn9603(m *base.Module, l0 int32, l1 float64, l2 int32)
 
-//go:linkname Fn9636 github.com/goccy/spidermonkeywasm2go/p5.Fn9636
-func Fn9636(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn9615 github.com/goccy/spidermonkeywasm2go/p5.Fn9615
+func Fn9615(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn9648 github.com/goccy/spidermonkeywasm2go/p6.Fn9648
-func Fn9648(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn9662 github.com/goccy/spidermonkeywasm2go/p5.Fn9662
+func Fn9662(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn9649 github.com/goccy/spidermonkeywasm2go/p1.Fn9649
-func Fn9649(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn9667 github.com/goccy/spidermonkeywasm2go/p5.Fn9667
+func Fn9667(m *base.Module, l0 int32)
 
-//go:linkname Fn9653 github.com/goccy/spidermonkeywasm2go/p7.Fn9653
-func Fn9653(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn9668 github.com/goccy/spidermonkeywasm2go/p5.Fn9668
+func Fn9668(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn9657 github.com/goccy/spidermonkeywasm2go/p6.Fn9657
-func Fn9657(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn9671 github.com/goccy/spidermonkeywasm2go/p5.Fn9671
+func Fn9671(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn9658 github.com/goccy/spidermonkeywasm2go/p5.Fn9658
-func Fn9658(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn9683 github.com/goccy/spidermonkeywasm2go/p6.Fn9683
+func Fn9683(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn9676 github.com/goccy/spidermonkeywasm2go/p7.Fn9676
-func Fn9676(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn9684 github.com/goccy/spidermonkeywasm2go/p1.Fn9684
+func Fn9684(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn9703 github.com/goccy/spidermonkeywasm2go/p6.Fn9703
-func Fn9703(m *base.Module, l0 int32) int32
+//go:linkname Fn9688 github.com/goccy/spidermonkeywasm2go/p7.Fn9688
+func Fn9688(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn9707 github.com/goccy/spidermonkeywasm2go/p5.Fn9707
-func Fn9707(m *base.Module, l0 int32)
+//go:linkname Fn9692 github.com/goccy/spidermonkeywasm2go/p6.Fn9692
+func Fn9692(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn9708 github.com/goccy/spidermonkeywasm2go/p7.Fn9708
-func Fn9708(m *base.Module, l0 int32)
+//go:linkname Fn9693 github.com/goccy/spidermonkeywasm2go/p5.Fn9693
+func Fn9693(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn9710 github.com/goccy/spidermonkeywasm2go/p3.Fn9710
-func Fn9710(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn9711 github.com/goccy/spidermonkeywasm2go/p7.Fn9711
+func Fn9711(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn9713 github.com/goccy/spidermonkeywasm2go/p4.Fn9713
-func Fn9713(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn9738 github.com/goccy/spidermonkeywasm2go/p6.Fn9738
+func Fn9738(m *base.Module, l0 int32) int32
 
-//go:linkname Fn9757 github.com/goccy/spidermonkeywasm2go/p6.Fn9757
-func Fn9757(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn9742 github.com/goccy/spidermonkeywasm2go/p5.Fn9742
+func Fn9742(m *base.Module, l0 int32)
 
-//go:linkname Fn9769 github.com/goccy/spidermonkeywasm2go/p4.Fn9769
-func Fn9769(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn9743 github.com/goccy/spidermonkeywasm2go/p7.Fn9743
+func Fn9743(m *base.Module, l0 int32)
 
-//go:linkname Fn9771 github.com/goccy/spidermonkeywasm2go/p7.Fn9771
-func Fn9771(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn9745 github.com/goccy/spidermonkeywasm2go/p3.Fn9745
+func Fn9745(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn9803 github.com/goccy/spidermonkeywasm2go/p6.Fn9803
-func Fn9803(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn9748 github.com/goccy/spidermonkeywasm2go/p4.Fn9748
+func Fn9748(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn9831 github.com/goccy/spidermonkeywasm2go/p7.Fn9831
-func Fn9831(m *base.Module, l0 int32)
+//go:linkname Fn9792 github.com/goccy/spidermonkeywasm2go/p6.Fn9792
+func Fn9792(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn9844 github.com/goccy/spidermonkeywasm2go/p4.Fn9844
-func Fn9844(m *base.Module, l0 int32, l1 float64, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn9804 github.com/goccy/spidermonkeywasm2go/p4.Fn9804
+func Fn9804(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn9845 github.com/goccy/spidermonkeywasm2go/p6.Fn9845
-func Fn9845(m *base.Module, l0 int32, l1 float64, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn9806 github.com/goccy/spidermonkeywasm2go/p7.Fn9806
+func Fn9806(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn9947 github.com/goccy/spidermonkeywasm2go/p7.Fn9947
-func Fn9947(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn9838 github.com/goccy/spidermonkeywasm2go/p6.Fn9838
+func Fn9838(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn9962 github.com/goccy/spidermonkeywasm2go/p7.Fn9962
-func Fn9962(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn9866 github.com/goccy/spidermonkeywasm2go/p7.Fn9866
+func Fn9866(m *base.Module, l0 int32)
 
-//go:linkname Fn9973 github.com/goccy/spidermonkeywasm2go/p5.Fn9973
-func Fn9973(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn9879 github.com/goccy/spidermonkeywasm2go/p4.Fn9879
+func Fn9879(m *base.Module, l0 int32, l1 float64, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn9974 github.com/goccy/spidermonkeywasm2go/p5.Fn9974
-func Fn9974(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn9880 github.com/goccy/spidermonkeywasm2go/p6.Fn9880
+func Fn9880(m *base.Module, l0 int32, l1 float64, l2 int32, l3 int32, l4 int32)
+
+//go:linkname Fn9982 github.com/goccy/spidermonkeywasm2go/p7.Fn9982
+func Fn9982(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn9997 github.com/goccy/spidermonkeywasm2go/p7.Fn9997
+func Fn9997(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
 //go:linkname Fn10008 github.com/goccy/spidermonkeywasm2go/p5.Fn10008
-func Fn10008(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+func Fn10008(m *base.Module, l0 int32, l1 int32)
 
 //go:linkname Fn10009 github.com/goccy/spidermonkeywasm2go/p5.Fn10009
 func Fn10009(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn10015 github.com/goccy/spidermonkeywasm2go/p3.Fn10015
-func Fn10015(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn10043 github.com/goccy/spidermonkeywasm2go/p5.Fn10043
+func Fn10043(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn10016 github.com/goccy/spidermonkeywasm2go/p4.Fn10016
-func Fn10016(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn10044 github.com/goccy/spidermonkeywasm2go/p5.Fn10044
+func Fn10044(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn10017 github.com/goccy/spidermonkeywasm2go/p6.Fn10017
-func Fn10017(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn10050 github.com/goccy/spidermonkeywasm2go/p3.Fn10050
+func Fn10050(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn10018 github.com/goccy/spidermonkeywasm2go/p7.Fn10018
-func Fn10018(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn10051 github.com/goccy/spidermonkeywasm2go/p4.Fn10051
+func Fn10051(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn10019 github.com/goccy/spidermonkeywasm2go/p7.Fn10019
-func Fn10019(m *base.Module, l0 int32)
+//go:linkname Fn10052 github.com/goccy/spidermonkeywasm2go/p6.Fn10052
+func Fn10052(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn10088 github.com/goccy/spidermonkeywasm2go/p4.Fn10088
-func Fn10088(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 float64, l5 int32) int32
+//go:linkname Fn10053 github.com/goccy/spidermonkeywasm2go/p7.Fn10053
+func Fn10053(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn10104 github.com/goccy/spidermonkeywasm2go/p5.Fn10104
-func Fn10104(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname Fn10054 github.com/goccy/spidermonkeywasm2go/p7.Fn10054
+func Fn10054(m *base.Module, l0 int32)
 
-//go:linkname Fn10108 github.com/goccy/spidermonkeywasm2go/p6.Fn10108
-func Fn10108(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn10123 github.com/goccy/spidermonkeywasm2go/p4.Fn10123
+func Fn10123(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 float64, l5 int32) int32
 
-//go:linkname Fn10112 github.com/goccy/spidermonkeywasm2go/p5.Fn10112
-func Fn10112(m *base.Module, l0 int32, l1 int32) int64
-
-//go:linkname Fn10115 github.com/goccy/spidermonkeywasm2go/p6.Fn10115
-func Fn10115(m *base.Module, l0 int32) int32
-
-//go:linkname Fn10126 github.com/goccy/spidermonkeywasm2go/p6.Fn10126
-func Fn10126(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
-
-//go:linkname Fn10127 github.com/goccy/spidermonkeywasm2go/p5.Fn10127
-func Fn10127(m *base.Module, l0 int32, l1 int32, l2 int32)
-
-//go:linkname Fn10133 github.com/goccy/spidermonkeywasm2go/p3.Fn10133
-func Fn10133(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn10139 github.com/goccy/spidermonkeywasm2go/p5.Fn10139
+func Fn10139(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
 
 //go:linkname Fn10143 github.com/goccy/spidermonkeywasm2go/p6.Fn10143
-func Fn10143(m *base.Module, l0 int32)
+func Fn10143(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn10148 github.com/goccy/spidermonkeywasm2go/p6.Fn10148
-func Fn10148(m *base.Module, l0 int32) int32
+//go:linkname Fn10147 github.com/goccy/spidermonkeywasm2go/p5.Fn10147
+func Fn10147(m *base.Module, l0 int32, l1 int32) int64
 
-//go:linkname Fn10149 github.com/goccy/spidermonkeywasm2go/p6.Fn10149
-func Fn10149(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn10150 github.com/goccy/spidermonkeywasm2go/p6.Fn10150
+func Fn10150(m *base.Module, l0 int32) int32
 
-//go:linkname Fn10152 github.com/goccy/spidermonkeywasm2go/p6.Fn10152
-func Fn10152(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn10161 github.com/goccy/spidermonkeywasm2go/p6.Fn10161
+func Fn10161(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn10169 github.com/goccy/spidermonkeywasm2go/p5.Fn10169
-func Fn10169(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn10162 github.com/goccy/spidermonkeywasm2go/p5.Fn10162
+func Fn10162(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn10170 github.com/goccy/spidermonkeywasm2go/p6.Fn10170
-func Fn10170(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32) int32
+//go:linkname Fn10168 github.com/goccy/spidermonkeywasm2go/p3.Fn10168
+func Fn10168(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn10171 github.com/goccy/spidermonkeywasm2go/p6.Fn10171
-func Fn10171(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn10178 github.com/goccy/spidermonkeywasm2go/p6.Fn10178
+func Fn10178(m *base.Module, l0 int32)
 
-//go:linkname Fn10172 github.com/goccy/spidermonkeywasm2go/p6.Fn10172
-func Fn10172(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn10183 github.com/goccy/spidermonkeywasm2go/p6.Fn10183
+func Fn10183(m *base.Module, l0 int32) int32
 
-//go:linkname Fn10175 github.com/goccy/spidermonkeywasm2go/p7.Fn10175
-func Fn10175(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname Fn10184 github.com/goccy/spidermonkeywasm2go/p6.Fn10184
+func Fn10184(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn10182 github.com/goccy/spidermonkeywasm2go/p1.Fn10182
-func Fn10182(m *base.Module, l0 int32, l1 int32, l2 int32)
-
-//go:linkname Fn10187 github.com/goccy/spidermonkeywasm2go/p7.Fn10187
+//go:linkname Fn10187 github.com/goccy/spidermonkeywasm2go/p6.Fn10187
 func Fn10187(m *base.Module, l0 int32, l1 int32) int32
 
 //go:linkname Fn10204 github.com/goccy/spidermonkeywasm2go/p5.Fn10204
 func Fn10204(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn10207 github.com/goccy/spidermonkeywasm2go/p3.Fn10207
-func Fn10207(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn10205 github.com/goccy/spidermonkeywasm2go/p6.Fn10205
+func Fn10205(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32) int32
 
-//go:linkname Fn10210 github.com/goccy/spidermonkeywasm2go/p3.Fn10210
-func Fn10210(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn10206 github.com/goccy/spidermonkeywasm2go/p6.Fn10206
+func Fn10206(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname Fn10207 github.com/goccy/spidermonkeywasm2go/p6.Fn10207
+func Fn10207(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn10210 github.com/goccy/spidermonkeywasm2go/p7.Fn10210
+func Fn10210(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
 //go:linkname Fn10211 github.com/goccy/spidermonkeywasm2go/p3.Fn10211
-func Fn10211(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+func Fn10211(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32)
 
-//go:linkname Fn10221 github.com/goccy/spidermonkeywasm2go/p6.Fn10221
-func Fn10221(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn10217 github.com/goccy/spidermonkeywasm2go/p1.Fn10217
+func Fn10217(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn10222 github.com/goccy/spidermonkeywasm2go/p5.Fn10222
-func Fn10222(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn10222 github.com/goccy/spidermonkeywasm2go/p7.Fn10222
+func Fn10222(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn10227 github.com/goccy/spidermonkeywasm2go/p6.Fn10227
-func Fn10227(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn10239 github.com/goccy/spidermonkeywasm2go/p5.Fn10239
+func Fn10239(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn10242 github.com/goccy/spidermonkeywasm2go/p6.Fn10242
-func Fn10242(m *base.Module, l0 int32)
+//go:linkname Fn10242 github.com/goccy/spidermonkeywasm2go/p3.Fn10242
+func Fn10242(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn10243 github.com/goccy/spidermonkeywasm2go/p3.Fn10243
-func Fn10243(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn10245 github.com/goccy/spidermonkeywasm2go/p3.Fn10245
+func Fn10245(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn10244 github.com/goccy/spidermonkeywasm2go/p4.Fn10244
-func Fn10244(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn10246 github.com/goccy/spidermonkeywasm2go/p3.Fn10246
+func Fn10246(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn10247 github.com/goccy/spidermonkeywasm2go/p6.Fn10247
-func Fn10247(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn10256 github.com/goccy/spidermonkeywasm2go/p6.Fn10256
+func Fn10256(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn10249 github.com/goccy/spidermonkeywasm2go/p3.Fn10249
-func Fn10249(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn10257 github.com/goccy/spidermonkeywasm2go/p5.Fn10257
+func Fn10257(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn10382 github.com/goccy/spidermonkeywasm2go/p6.Fn10382
-func Fn10382(m *base.Module, l0 int32) int32
+//go:linkname Fn10262 github.com/goccy/spidermonkeywasm2go/p6.Fn10262
+func Fn10262(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn10393 github.com/goccy/spidermonkeywasm2go/p5.Fn10393
-func Fn10393(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn10277 github.com/goccy/spidermonkeywasm2go/p6.Fn10277
+func Fn10277(m *base.Module, l0 int32)
 
-//go:linkname Fn10439 github.com/goccy/spidermonkeywasm2go/p7.Fn10439
-func Fn10439(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn10278 github.com/goccy/spidermonkeywasm2go/p3.Fn10278
+func Fn10278(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn10467 github.com/goccy/spidermonkeywasm2go/p6.Fn10467
-func Fn10467(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn10279 github.com/goccy/spidermonkeywasm2go/p4.Fn10279
+func Fn10279(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn10478 github.com/goccy/spidermonkeywasm2go/p5.Fn10478
-func Fn10478(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname Fn10284 github.com/goccy/spidermonkeywasm2go/p3.Fn10284
+func Fn10284(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn10479 github.com/goccy/spidermonkeywasm2go/p7.Fn10479
-func Fn10479(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn10417 github.com/goccy/spidermonkeywasm2go/p6.Fn10417
+func Fn10417(m *base.Module, l0 int32) int32
 
-//go:linkname Fn10480 github.com/goccy/spidermonkeywasm2go/p6.Fn10480
-func Fn10480(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname Fn10428 github.com/goccy/spidermonkeywasm2go/p5.Fn10428
+func Fn10428(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn10481 github.com/goccy/spidermonkeywasm2go/p7.Fn10481
-func Fn10481(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn10474 github.com/goccy/spidermonkeywasm2go/p7.Fn10474
+func Fn10474(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn10485 github.com/goccy/spidermonkeywasm2go/p6.Fn10485
-func Fn10485(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn10502 github.com/goccy/spidermonkeywasm2go/p6.Fn10502
+func Fn10502(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn10486 github.com/goccy/spidermonkeywasm2go/p5.Fn10486
-func Fn10486(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn10513 github.com/goccy/spidermonkeywasm2go/p5.Fn10513
+func Fn10513(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
 
-//go:linkname Fn10487 github.com/goccy/spidermonkeywasm2go/p5.Fn10487
-func Fn10487(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
-
-//go:linkname Fn10488 github.com/goccy/spidermonkeywasm2go/p6.Fn10488
-func Fn10488(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
-
-//go:linkname Fn10489 github.com/goccy/spidermonkeywasm2go/p6.Fn10489
-func Fn10489(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
-
-//go:linkname Fn10490 github.com/goccy/spidermonkeywasm2go/p7.Fn10490
-func Fn10490(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
-
-//go:linkname Fn10508 github.com/goccy/spidermonkeywasm2go/p5.Fn10508
-func Fn10508(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn10514 github.com/goccy/spidermonkeywasm2go/p7.Fn10514
+func Fn10514(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
 //go:linkname Fn10515 github.com/goccy/spidermonkeywasm2go/p6.Fn10515
-func Fn10515(m *base.Module, l0 int32) int32
+func Fn10515(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
 
-//go:linkname Fn10538 github.com/goccy/spidermonkeywasm2go/p6.Fn10538
-func Fn10538(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn10516 github.com/goccy/spidermonkeywasm2go/p7.Fn10516
+func Fn10516(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn10539 github.com/goccy/spidermonkeywasm2go/p6.Fn10539
-func Fn10539(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn10520 github.com/goccy/spidermonkeywasm2go/p6.Fn10520
+func Fn10520(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn10562 github.com/goccy/spidermonkeywasm2go/p6.Fn10562
-func Fn10562(m *base.Module, l0 int32) int32
+//go:linkname Fn10521 github.com/goccy/spidermonkeywasm2go/p5.Fn10521
+func Fn10521(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn10567 github.com/goccy/spidermonkeywasm2go/p6.Fn10567
-func Fn10567(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn10522 github.com/goccy/spidermonkeywasm2go/p5.Fn10522
+func Fn10522(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn10577 github.com/goccy/spidermonkeywasm2go/p5.Fn10577
-func Fn10577(m *base.Module) int32
+//go:linkname Fn10523 github.com/goccy/spidermonkeywasm2go/p6.Fn10523
+func Fn10523(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn10581 github.com/goccy/spidermonkeywasm2go/p7.Fn10581
-func Fn10581(m *base.Module, l0 int32) int32
+//go:linkname Fn10524 github.com/goccy/spidermonkeywasm2go/p7.Fn10524
+func Fn10524(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn10582 github.com/goccy/spidermonkeywasm2go/p3.Fn10582
-func Fn10582(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn10525 github.com/goccy/spidermonkeywasm2go/p7.Fn10525
+func Fn10525(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn10583 github.com/goccy/spidermonkeywasm2go/p6.Fn10583
-func Fn10583(m *base.Module, l0 int32) int32
+//go:linkname Fn10543 github.com/goccy/spidermonkeywasm2go/p5.Fn10543
+func Fn10543(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn10609 github.com/goccy/spidermonkeywasm2go/p6.Fn10609
-func Fn10609(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn10550 github.com/goccy/spidermonkeywasm2go/p6.Fn10550
+func Fn10550(m *base.Module, l0 int32) int32
 
-//go:linkname Fn10610 github.com/goccy/spidermonkeywasm2go/p4.Fn10610
-func Fn10610(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn10573 github.com/goccy/spidermonkeywasm2go/p6.Fn10573
+func Fn10573(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
-//go:linkname Fn10611 github.com/goccy/spidermonkeywasm2go/p4.Fn10611
-func Fn10611(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn10574 github.com/goccy/spidermonkeywasm2go/p6.Fn10574
+func Fn10574(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname Fn10597 github.com/goccy/spidermonkeywasm2go/p6.Fn10597
+func Fn10597(m *base.Module, l0 int32) int32
+
+//go:linkname Fn10602 github.com/goccy/spidermonkeywasm2go/p6.Fn10602
+func Fn10602(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
 //go:linkname Fn10612 github.com/goccy/spidermonkeywasm2go/p5.Fn10612
-func Fn10612(m *base.Module, l0 int32, l1 int32)
+func Fn10612(m *base.Module) int32
 
-//go:linkname Fn10625 github.com/goccy/spidermonkeywasm2go/p5.Fn10625
-func Fn10625(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn10616 github.com/goccy/spidermonkeywasm2go/p7.Fn10616
+func Fn10616(m *base.Module, l0 int32) int32
 
-//go:linkname Fn10626 github.com/goccy/spidermonkeywasm2go/p6.Fn10626
-func Fn10626(m *base.Module, l0 int32) int32
+//go:linkname Fn10617 github.com/goccy/spidermonkeywasm2go/p3.Fn10617
+func Fn10617(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn10628 github.com/goccy/spidermonkeywasm2go/p5.Fn10628
-func Fn10628(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn10618 github.com/goccy/spidermonkeywasm2go/p6.Fn10618
+func Fn10618(m *base.Module, l0 int32) int32
 
-//go:linkname Fn10629 github.com/goccy/spidermonkeywasm2go/p5.Fn10629
-func Fn10629(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn10644 github.com/goccy/spidermonkeywasm2go/p6.Fn10644
+func Fn10644(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn10630 github.com/goccy/spidermonkeywasm2go/p6.Fn10630
-func Fn10630(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn10645 github.com/goccy/spidermonkeywasm2go/p4.Fn10645
+func Fn10645(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn10651 github.com/goccy/spidermonkeywasm2go/p4.Fn10651
-func Fn10651(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname Fn10646 github.com/goccy/spidermonkeywasm2go/p4.Fn10646
+func Fn10646(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn10654 github.com/goccy/spidermonkeywasm2go/p3.Fn10654
-func Fn10654(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn10647 github.com/goccy/spidermonkeywasm2go/p5.Fn10647
+func Fn10647(m *base.Module, l0 int32, l1 int32)
 
 //go:linkname Fn10660 github.com/goccy/spidermonkeywasm2go/p5.Fn10660
-func Fn10660(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+func Fn10660(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn10728 github.com/goccy/spidermonkeywasm2go/p5.Fn10728
-func Fn10728(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn10661 github.com/goccy/spidermonkeywasm2go/p6.Fn10661
+func Fn10661(m *base.Module, l0 int32) int32
 
-//go:linkname Fn10777 github.com/goccy/spidermonkeywasm2go/p4.Fn10777
-func Fn10777(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn10663 github.com/goccy/spidermonkeywasm2go/p5.Fn10663
+func Fn10663(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn10792 github.com/goccy/spidermonkeywasm2go/p4.Fn10792
-func Fn10792(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname Fn10664 github.com/goccy/spidermonkeywasm2go/p5.Fn10664
+func Fn10664(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn10798 github.com/goccy/spidermonkeywasm2go/p6.Fn10798
-func Fn10798(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn10665 github.com/goccy/spidermonkeywasm2go/p6.Fn10665
+func Fn10665(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn10893 github.com/goccy/spidermonkeywasm2go/p5.Fn10893
-func Fn10893(m *base.Module, l0 int32) int32
+//go:linkname Fn10686 github.com/goccy/spidermonkeywasm2go/p4.Fn10686
+func Fn10686(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn10920 github.com/goccy/spidermonkeywasm2go/p5.Fn10920
-func Fn10920(m *base.Module, l0 int32)
+//go:linkname Fn10689 github.com/goccy/spidermonkeywasm2go/p3.Fn10689
+func Fn10689(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn10922 github.com/goccy/spidermonkeywasm2go/p4.Fn10922
-func Fn10922(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn10695 github.com/goccy/spidermonkeywasm2go/p5.Fn10695
+func Fn10695(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn10928 github.com/goccy/spidermonkeywasm2go/p6.Fn10928
-func Fn10928(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn10763 github.com/goccy/spidermonkeywasm2go/p5.Fn10763
+func Fn10763(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn10934 github.com/goccy/spidermonkeywasm2go/p3.Fn10934
-func Fn10934(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn10812 github.com/goccy/spidermonkeywasm2go/p4.Fn10812
+func Fn10812(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn10941 github.com/goccy/spidermonkeywasm2go/p7.Fn10941
-func Fn10941(m *base.Module)
+//go:linkname Fn10827 github.com/goccy/spidermonkeywasm2go/p4.Fn10827
+func Fn10827(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
 
-//go:linkname Fn10947 github.com/goccy/spidermonkeywasm2go/p5.Fn10947
-func Fn10947(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn10833 github.com/goccy/spidermonkeywasm2go/p6.Fn10833
+func Fn10833(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn10948 github.com/goccy/spidermonkeywasm2go/p6.Fn10948
-func Fn10948(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+//go:linkname Fn10928 github.com/goccy/spidermonkeywasm2go/p5.Fn10928
+func Fn10928(m *base.Module, l0 int32) int32
+
+//go:linkname Fn10955 github.com/goccy/spidermonkeywasm2go/p5.Fn10955
+func Fn10955(m *base.Module, l0 int32)
 
 //go:linkname Fn10957 github.com/goccy/spidermonkeywasm2go/p4.Fn10957
-func Fn10957(m *base.Module, l0 int32, l1 float64, l2 int32, l3 int32) int32
+func Fn10957(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn10958 github.com/goccy/spidermonkeywasm2go/p5.Fn10958
-func Fn10958(m *base.Module, l0 int32, l1 float64, l2 int32, l3 int32) int32
+//go:linkname Fn10963 github.com/goccy/spidermonkeywasm2go/p6.Fn10963
+func Fn10963(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn10959 github.com/goccy/spidermonkeywasm2go/p5.Fn10959
-func Fn10959(m *base.Module, l0 int32, l1 float64, l2 int32, l3 int32) int32
+//go:linkname Fn10964 github.com/goccy/spidermonkeywasm2go/p1.Fn10964
+func Fn10964(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn10964 github.com/goccy/spidermonkeywasm2go/p6.Fn10964
-func Fn10964(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn10969 github.com/goccy/spidermonkeywasm2go/p3.Fn10969
+func Fn10969(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn10966 github.com/goccy/spidermonkeywasm2go/p3.Fn10966
-func Fn10966(m *base.Module, l0 int32, l1 int32) float64
+//go:linkname Fn10976 github.com/goccy/spidermonkeywasm2go/p7.Fn10976
+func Fn10976(m *base.Module)
 
-//go:linkname Fn10967 github.com/goccy/spidermonkeywasm2go/p4.Fn10967
-func Fn10967(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 float64, l6 int32) float64
+//go:linkname Fn10982 github.com/goccy/spidermonkeywasm2go/p5.Fn10982
+func Fn10982(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn10969 github.com/goccy/spidermonkeywasm2go/p6.Fn10969
-func Fn10969(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn10983 github.com/goccy/spidermonkeywasm2go/p6.Fn10983
+func Fn10983(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
 
-//go:linkname Fn10971 github.com/goccy/spidermonkeywasm2go/p6.Fn10971
-func Fn10971(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname Fn10992 github.com/goccy/spidermonkeywasm2go/p4.Fn10992
+func Fn10992(m *base.Module, l0 int32, l1 float64, l2 int32, l3 int32) int32
 
-//go:linkname Fn10975 github.com/goccy/spidermonkeywasm2go/p6.Fn10975
-func Fn10975(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn10993 github.com/goccy/spidermonkeywasm2go/p5.Fn10993
+func Fn10993(m *base.Module, l0 int32, l1 float64, l2 int32, l3 int32) int32
 
-//go:linkname Fn10977 github.com/goccy/spidermonkeywasm2go/p7.Fn10977
-func Fn10977(m *base.Module, l0 int32)
+//go:linkname Fn10994 github.com/goccy/spidermonkeywasm2go/p5.Fn10994
+func Fn10994(m *base.Module, l0 int32, l1 float64, l2 int32, l3 int32) int32
 
-//go:linkname Fn10978 github.com/goccy/spidermonkeywasm2go/p7.Fn10978
-func Fn10978(m *base.Module, l0 int32)
+//go:linkname Fn10999 github.com/goccy/spidermonkeywasm2go/p6.Fn10999
+func Fn10999(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn11001 github.com/goccy/spidermonkeywasm2go/p3.Fn11001
+func Fn11001(m *base.Module, l0 int32, l1 int32) float64
+
+//go:linkname Fn11002 github.com/goccy/spidermonkeywasm2go/p4.Fn11002
+func Fn11002(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 float64, l6 int32) float64
+
+//go:linkname Fn11004 github.com/goccy/spidermonkeywasm2go/p6.Fn11004
+func Fn11004(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn11006 github.com/goccy/spidermonkeywasm2go/p6.Fn11006
+func Fn11006(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+
+//go:linkname Fn11010 github.com/goccy/spidermonkeywasm2go/p6.Fn11010
+func Fn11010(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname Fn11012 github.com/goccy/spidermonkeywasm2go/p7.Fn11012
+func Fn11012(m *base.Module, l0 int32)
+
+//go:linkname Fn11013 github.com/goccy/spidermonkeywasm2go/p7.Fn11013
+func Fn11013(m *base.Module, l0 int32)
