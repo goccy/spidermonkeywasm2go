@@ -1,0 +1,12 @@
+package p37
+
+import (
+	base "github.com/goccy/spidermonkeywasm2go/base"
+	_ "github.com/goccy/spidermonkeywasm2go/p36"
+)
+
+var _consts = [28]uintptr{7304, 7308, 25377072, 25959628, 25400192, 25928848, 25398780, 25391800, 21530828, 25316551, 25316423, 25320763, 25312020, 25312022, 25353324, 25349928, 7524, 25488192, 6844, 6848, 6840, 25358628, 7300, 25489336, 25438688, 25439712, 25451424, 25339088}
+
+func InitElemSeg_37_0(m *base.Module) {
+	m.T0[608] = Fn1180
+}

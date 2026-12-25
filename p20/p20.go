@@ -1,0 +1,5 @@
+package p20
+
+import _ "github.com/goccy/spidermonkeywasm2go/p19"
+
+var _consts = [10]uintptr{25399108, 25959628, 25928848, 25398780, 25396392, 25399172, 25399144, 25954058, 25353324, 25954059}
