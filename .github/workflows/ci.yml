@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       # make verify checks every in-tree file against the release sha256
-      # manifest AND its upstream SLSA build-provenance attestation (fetched
+      # manifest AND the manifest's SLSA build-provenance attestation (fetched
       # anonymously from the public attestation API — no token needed; the
       # Makefile unsets GH_TOKEN/GITHUB_TOKEN). gh, jq, curl and shasum are
       # preinstalled on ubuntu-latest.
